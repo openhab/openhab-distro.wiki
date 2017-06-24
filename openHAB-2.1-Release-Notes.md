@@ -9,11 +9,67 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 
 ### New Add-ons 
 
-list of all new bindings and other addons that didn't exist in 2.0
+The following add-ons are newly introduced with the 2.1 release:
+
+* [#3653](https://github.com/eclipse/smarthome/pull/3653) - IKEA Trådfri Binding
+* [#2134](https://github.com/openhab/openhab2-addons/pull/2134) - BigAss Fan Binding
+* [#2085](https://github.com/openhab/openhab2-addons/pull/2085) - OneBusAway Binding
+* [#2035](https://github.com/openhab/openhab2-addons/pull/2035) - D-Link Smart Home Binding
+* [#2009](https://github.com/openhab/openhab2-addons/pull/2009) - SleepIQ Binding
+* [#1812](https://github.com/openhab/openhab2-addons/pull/1812) - ZoneMinder Binding
+* [#1738](https://github.com/openhab/openhab2-addons/pull/1738) - AirQuality Binding
+* [#1703](https://github.com/openhab/openhab2-addons/pull/1703) - Tankerkönig Binding
+* [#1589](https://github.com/openhab/openhab2-addons/pull/1589) - Niko Home Control Binding
+* [#1573](https://github.com/openhab/openhab2-addons/pull/1573) - Synop Message Analyzer Binding
+* [#1543](https://github.com/openhab/openhab2-addons/pull/1543) - SenseBox Binding
+* [#1535](https://github.com/openhab/openhab2-addons/pull/1535) - Windcentrale Binding
+* [#1367](https://github.com/openhab/openhab2-addons/pull/1367) - Gardena Binding
+* [#1329](https://github.com/openhab/openhab2-addons/pull/1329) - Folding@home Binding
+* [#1252](https://github.com/openhab/openhab2-addons/pull/1252) - Atlona PRO3 Binding
+* [#1242](https://github.com/openhab/openhab2-addons/pull/1242) - LG TVs serial Binding
+* [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - Bosch Indego Connect Binding
+
+### Enhancements:
+* [#2330](https://github.com/openhab/openhab2-addons/pull/2330) - [RFXCOM] Add support for UV sensors (@mjagdis)
+* [#2329](https://github.com/openhab/openhab2-addons/pull/2329) - [RFXCOM] Support all data from wind sensors (@mjagdis)
+* [#2328](https://github.com/openhab/openhab2-addons/pull/2328) - [RFXCOM] Enhance Somfy RTS support (@mjagdis)
+* [#2311](https://github.com/openhab/openhab2-addons/pull/2311) - [globalcache] Implement bi-directional support for serial devices (@mhilbush)
+* [#2307](https://github.com/openhab/openhab2-addons/pull/2307) - Tesla : Move Event Stream to a separate Thread to speed up processing… (@kgoderis)
+* [#2260](https://github.com/openhab/openhab2-addons/pull/2260) - [RFXCOM] Add chime devices (@mjagdis)
+* [#2211](https://github.com/openhab/openhab2-addons/pull/2211) - Z-Way: Update Z-Way library and add new device types (@pathec)
+* [#2189](https://github.com/openhab/openhab2-addons/pull/2189) - VoiceRSS TTS: add support for AAC format (@lolodomo)
+* [#2181](https://github.com/openhab/openhab2-addons/pull/2181) - Update ImperiHome binding (@pdegeus)
+* [#2171](https://github.com/openhab/openhab2-addons/pull/2171) - VoiceRSS TTS: add support for OGG format (@lolodomo)
+* [#2164](https://github.com/openhab/openhab2-addons/pull/2164) - Freebox binding: add audio sink for AirPlay devices (@lolodomo)
+* [#2135](https://github.com/openhab/openhab2-addons/pull/2135) - 1974 Russound Discovery (@tmrobert8)
+* [#2130](https://github.com/openhab/openhab2-addons/pull/2130) - [squeezebox] Add duration channel for now playing track (@mhilbush)
+* [#2112](https://github.com/openhab/openhab2-addons/pull/2112) - Freebox binding: hotfix for compatibility with firmware 3.4.0 (@lolodomo)
+* [#2084](https://github.com/openhab/openhab2-addons/pull/2084) - [kodi] Added channels for opening PVR TV or Radio streams (@cweitkamp)
+* [#2070](https://github.com/openhab/openhab2-addons/pull/2070) - Harmony Binding improvements (@wborn)
+* [#2063](https://github.com/openhab/openhab2-addons/pull/2063) - [Tesla] Support for not persisting Tesla credentials (@ngrodum)
+
+### Bugfixes:
+
+* [#2385](https://github.com/openhab/openhab2-addons/pull/2385) - [Milight] Prevent listing non Milight bridge devices in the discovery. (@davidgraeff)
+* [#2362](https://github.com/openhab/openhab2-addons/pull/2362) - [RFXCOM] Fix chill temperature (@mjagdis)
+* [#2338](https://github.com/openhab/openhab2-addons/pull/2338) - [milight] Fix brightness and colour temperature for V3 white bulbs (@MikeJMajor)
+* [#2326](https://github.com/openhab/openhab2-addons/pull/2326) - [RFXCOM] Corrected the discovery of new devices (@martinvw)
+* [#2313](https://github.com/openhab/openhab2-addons/pull/2313) - [DSCAlarm] Various Fixes and Enhancements (@RSStephens)
+* [#2303](https://github.com/openhab/openhab2-addons/pull/2303) - [Kodi] Fix audio sink (#2301) (@andreasreinhardt)
+* [#2221](https://github.com/openhab/openhab2-addons/pull/2221) - Homematic: NPE if a system variable is present in homegear (fixes #1437) (@falkena)
 
 ## Upgrade Process
 
-### Breaking Changes that require manual interaction after upgrade
+### APT-based Installations
+
+t.b.d.
+
+### Manual Installations
+
+There are scripts available that let you update your 2.0 installation to version 2.1.
+t.b.c.
+
+### Breaking Changes that Require Manual Interaction after the Upgrade
 
 #### General Changes
 
