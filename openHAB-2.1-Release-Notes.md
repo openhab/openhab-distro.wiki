@@ -28,6 +28,8 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#1252](https://github.com/openhab/openhab2-addons/pull/1252) - Atlona PRO3 Binding
 * [#1242](https://github.com/openhab/openhab2-addons/pull/1242) - LG TVs serial Binding
 * [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - Bosch Indego Connect Binding
+* [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - Bosch Indego Connect Binding
+* [zigbee#1](https://github.com/openhab/org.openhab.binding.zigbee/pull/1) - ZigBee Binding
 
 ### Enhancements:
 * [#2330](https://github.com/openhab/openhab2-addons/pull/2330) - [RFXCOM] Add support for UV sensors (@mjagdis)
