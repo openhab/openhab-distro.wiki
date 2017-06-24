@@ -23,7 +23,7 @@ list of all new bindings and other addons that didn't exist in 2.0
 
 The `altitude` configuration parameter [has been removed](https://github.com/eclipse/smarthome/issues/3710) as the altitude can now be specified as a third segment in the `geolocation` parameter. If you have specified your sun and moon through things-files, please update them accordingly.
 
-#### Vitotronic Binding
+#### [Vitotronic Binding](http://docs.openhab.org/addons/bindings/vitotronic/readme.html)
 
 Additional features for Vitodens 300-W (Vscot01/KM protocol) [were added](https://github.com/openhab/openhab2-addons/pull/2016).
 For this the new thing `gasburner` was added and some housekeeping on the channel names was done:
