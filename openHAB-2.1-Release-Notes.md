@@ -1,13 +1,18 @@
-This page is meant for all openHAB contributors to aggregate all relevant information for the next official release.
-The official release notes will then take the content of this page as the main input.
-
-Note that the structure isn't yet defined, any suggestions on what sections we should have here are welcome.
-
 ## New and Noteworthy
 
 t.b.d.: What are the major changes in comparison to 2.0, etc.
 
-### New Add-ons 
+### Core Runtime
+
+#### Enhancements
+
+* [#149](https://github.com/openhab/openhab-core/pull/149) - add openHAB version and build info to dashboard footer 
+* [#158](https://github.com/openhab/openhab-core/pull/158) - automatically set the system location, if browser allows it
+
+#### Bug Fixes
+* [#115](https://github.com/openhab/openhab-core/pull/115) - fixed dangling audio streams if files are played concurrently
+
+### Add-ons
 
 The following add-ons are newly introduced with the 2.1 release:
 
@@ -30,69 +35,69 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - Bosch Indego Connect Binding
 * [zigbee#1](https://github.com/openhab/org.openhab.binding.zigbee/pull/1) - ZigBee Binding
 
-### Enhancements:
+### Enhancements on Existing Add-ons:
 * [#2390](https://github.com/openhab/openhab2-addons/pull/2390) - [Yamaha] add support for 5ch Stereo (@mclassen2)
 * [#2331](https://github.com/openhab/openhab2-addons/pull/2331) - [RFXCOM] Add message handling HomeConfort and KEELOQ and add config options for FS20, HomeConfort and KEELOQ (@mjagdis)
 * [#2330](https://github.com/openhab/openhab2-addons/pull/2330) - [RFXCOM] Add support for UV sensors (@mjagdis)
 * [#2329](https://github.com/openhab/openhab2-addons/pull/2329) - [RFXCOM] Support all data from wind sensors (@mjagdis)
 * [#2328](https://github.com/openhab/openhab2-addons/pull/2328) - [RFXCOM] Enhance Somfy RTS support (@mjagdis)
-* [#2311](https://github.com/openhab/openhab2-addons/pull/2311) - [globalcache] Implement bi-directional support for serial devices (@mhilbush)
-* [#2307](https://github.com/openhab/openhab2-addons/pull/2307) - Tesla : Move Event Stream to a separate Thread to speed up processing… (@kgoderis)
-* [#2291](https://github.com/openhab/openhab2-addons/pull/2291) - [RFXCOM] Add a bridge option to disable discovery (@mjagdis)
-* [#2270](https://github.com/openhab/openhab2-addons/pull/2270) - Keba : Fixes various issues (@kgoderis)
 * [#2260](https://github.com/openhab/openhab2-addons/pull/2260) - [RFXCOM] Add chime devices (@mjagdis)
 * [#2256](https://github.com/openhab/openhab2-addons/pull/2256) - [RFXCOM] Improved TX handling (@mjagdis)
-* [#2211](https://github.com/openhab/openhab2-addons/pull/2211) - Z-Way: Update Z-Way library and add new device types (@pathec)
-* [#2207](https://github.com/openhab/openhab2-addons/pull/2207) - [systeminfo] Added channel 'usedPercent' for channel groups 'memory', 'swap' and '… (@cweitkamp)
-* [#2189](https://github.com/openhab/openhab2-addons/pull/2189) - VoiceRSS TTS: add support for AAC format (@lolodomo)
-* [#2181](https://github.com/openhab/openhab2-addons/pull/2181) - [ImperiHome] added support for Shutter/Thermostat device, fix behaviour of ElectricityDevice (@pdegeus)
-* [#2171](https://github.com/openhab/openhab2-addons/pull/2171) - VoiceRSS TTS: add support for OGG format (@lolodomo)
-* [#2164](https://github.com/openhab/openhab2-addons/pull/2164) - Freebox binding: add audio sink for AirPlay devices (@lolodomo)
-* [#2161](https://github.com/openhab/openhab2-addons/pull/2161) - [Feed binding] Added gzip support (@meisterfuu)
-* [#2137](https://github.com/openhab/openhab2-addons/pull/2137) - [Freebox] use HTTPS API when available (@lolodomo)
-* [#2136](https://github.com/openhab/openhab2-addons/pull/2136) - [Homematic] optimized gateway detection and suppress warning for HM-Sen-MDIR-WM55 due wrong metadata (@gerrieg)
-* [#2135](https://github.com/openhab/openhab2-addons/pull/2135) - [Russound] Added discovery of new devices (@tmrobert8)
-* [#2130](https://github.com/openhab/openhab2-addons/pull/2130) - [squeezebox] Add duration channel for now playing track (@mhilbush)
-* [#2112](https://github.com/openhab/openhab2-addons/pull/2112) - Freebox binding: hotfix for compatibility with firmware 3.4.0 (@lolodomo)
-* [#2110](https://github.com/openhab/openhab2-addons/pull/2110) - [Milight] Make v6 bridges keep alive interval configurable (@davidgraeff)
+* [#2291](https://github.com/openhab/openhab2-addons/pull/2291) - [RFXCOM] Add a bridge option to disable discovery (@mjagdis)
 * [#2101](https://github.com/openhab/openhab2-addons/pull/2101) - [RFXCOM] Fixes to shutdown and packet reading thread (@mjagdis)
-* [#2084](https://github.com/openhab/openhab2-addons/pull/2084) - [kodi] Added channels for opening PVR TV or Radio streams (@cweitkamp)
-* [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - AllPlay: Update native Windows libraries & fix reference to x64 library (@dominicdesu)
-* [#2081](https://github.com/openhab/openhab2-addons/pull/2081) - Homematic: Optimized ThingHandler and fixed virtual datapoint handling (@gerrieg)
+* [#2311](https://github.com/openhab/openhab2-addons/pull/2311) - [Globalcache] Implement bi-directional support for serial devices (@mhilbush)
+* [#2307](https://github.com/openhab/openhab2-addons/pull/2307) - [Tesla] Move Event Stream to a separate Thread to speed up processing… (@kgoderis)
+* [#2270](https://github.com/openhab/openhab2-addons/pull/2270) - [Keba] Fixes various issues (@kgoderis)
+* [#2211](https://github.com/openhab/openhab2-addons/pull/2211) - [Z-Way] Update Z-Way library and add new device types (@pathec)
+* [#2207](https://github.com/openhab/openhab2-addons/pull/2207) - [Systeminfo] Added channel 'usedPercent' for channel groups 'memory', 'swap' and '… (@cweitkamp)
+* [#2189](https://github.com/openhab/openhab2-addons/pull/2189) - [VoiceRSS] add support for AAC format (@lolodomo)
+* [#2171](https://github.com/openhab/openhab2-addons/pull/2171) - [VoiceRSS] add support for OGG format (@lolodomo)
+* [#2181](https://github.com/openhab/openhab2-addons/pull/2181) - [ImperiHome] added support for Shutter/Thermostat device, fix behaviour of ElectricityDevice (@pdegeus)
+* [#2164](https://github.com/openhab/openhab2-addons/pull/2164) - [Freebox] add audio sink for AirPlay devices (@lolodomo)
+* [#2137](https://github.com/openhab/openhab2-addons/pull/2137) - [Freebox] use HTTPS API when available (@lolodomo)
+* [#2112](https://github.com/openhab/openhab2-addons/pull/2112) - [Freebox] hotfix for compatibility with firmware 3.4.0 (@lolodomo)
+* [#2161](https://github.com/openhab/openhab2-addons/pull/2161) - [Feed] Added gzip support (@meisterfuu)
+* [#2136](https://github.com/openhab/openhab2-addons/pull/2136) - [Homematic] optimized gateway detection and suppress warning for HM-Sen-MDIR-WM55 due wrong metadata (@gerrieg)
+* [#2081](https://github.com/openhab/openhab2-addons/pull/2081) - [Homematic] Optimized ThingHandler and fixed virtual datapoint handling (@gerrieg)
+* [#2135](https://github.com/openhab/openhab2-addons/pull/2135) - [Russound] Added discovery of new devices (@tmrobert8)
+* [#2130](https://github.com/openhab/openhab2-addons/pull/2130) - [Squeezebox] Add duration channel for now playing track (@mhilbush)
+* [#2110](https://github.com/openhab/openhab2-addons/pull/2110) - [Milight] Make v6 bridges keep alive interval configurable (@davidgraeff)
+* [#2084](https://github.com/openhab/openhab2-addons/pull/2084) - [Kodi] Added channels for opening PVR TV or Radio streams (@cweitkamp)
+* [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - [AllPlay] Update native Windows libraries & fix reference to x64 library (@dominicdesu)
 * [#2080](https://github.com/openhab/openhab2-addons/pull/2080) - [Oceanic] switched to simpler byte-driven serial reader (@kgoderis)
-* [#2070](https://github.com/openhab/openhab2-addons/pull/2070) - Harmony Binding improvements (@wborn)
+* [#2070](https://github.com/openhab/openhab2-addons/pull/2070) - [Harmony] several improvements (@wborn)
 
-### Bugfixes:
+### Bug Fixes on Existing Add-ons:
 
 * [#2385](https://github.com/openhab/openhab2-addons/pull/2385) - [Milight] Prevent listing non Milight bridge devices in the discovery. (@davidgraeff)
-* [#2381](https://github.com/openhab/openhab2-addons/pull/2381) - [homematic] Prevent ClassCastException in case of unexpectect message types (@MHerbst)
+* [#2381](https://github.com/openhab/openhab2-addons/pull/2381) - [Homematic] Prevent ClassCastException in case of unexpectect message types (@MHerbst)
+* [#2221](https://github.com/openhab/openhab2-addons/pull/2221) - [Homematic] NPE if a system variable is present in homegear (fixes #1437) (@falkena)
+* [#2068](https://github.com/openhab/openhab2-addons/pull/2068) - [Homematic] Fixed NPE if datapoint name is null (@gerrieg)
 * [#2366](https://github.com/openhab/openhab2-addons/pull/2366) - [RFXCOM] Make LWRF mood buttons work (@mjagdis)
 * [#2338](https://github.com/openhab/openhab2-addons/pull/2338) - [milight] Fix brightness and colour temperature for V3 white bulbs (@MikeJMajor)
 * [#2313](https://github.com/openhab/openhab2-addons/pull/2313) - [DSCAlarm] Various Fixes and Enhancements (@RSStephens)
-* [#2308](https://github.com/openhab/openhab2-addons/pull/2308) - AllPlay binding: Update native AllJoyn library for linux x86 and x64 (@dominicdesu)
+* [#2308](https://github.com/openhab/openhab2-addons/pull/2308) - [AllPlay] Update native AllJoyn library for linux x86 and x64 (@dominicdesu)
+* [#2209](https://github.com/openhab/openhab2-addons/pull/2209) - [AllPlay] Update library (fix for deadlock) and add input interface (@dominicdesu)
 * [#2303](https://github.com/openhab/openhab2-addons/pull/2303) - [Kodi] Fix audio sink (#2301) (@andreasreinhardt)
 * [#2279](https://github.com/openhab/openhab2-addons/pull/2279) - [kodi] Improvements in Kodi thing status handling (@cweitkamp)
-* [#2230](https://github.com/openhab/openhab2-addons/pull/2230) - [systeminfo] Added validation for pid to avoid DeviceNotFoundException's (@cweitkamp)
-* [#2221](https://github.com/openhab/openhab2-addons/pull/2221) - Homematic: NPE if a system variable is present in homegear (fixes #1437) (@falkena)
+* [#2230](https://github.com/openhab/openhab2-addons/pull/2230) - [Systeminfo] Added validation for pid to avoid DeviceNotFoundException's (@cweitkamp)
 * [#2210](https://github.com/openhab/openhab2-addons/pull/2210) - [openHAB cloud] Don't hardcode the use of https for X-Forwarded-Proto (@FlorianSW)
-* [#2209](https://github.com/openhab/openhab2-addons/pull/2209) - [AllPlay] Update library (fix for deadlock) and add input interface (@dominicdesu)
 * [#2201](https://github.com/openhab/openhab2-addons/pull/2201) - [Harmony] Fixes issue with reconnects to Harmony Hubs (@digitaldan)
-* [#2198](https://github.com/openhab/openhab2-addons/pull/2198) - [globalcache] Fix for non-globalcache devices (@mhilbush)
-* [#2156](https://github.com/openhab/openhab2-addons/pull/2156) - Fix Harmony button command timeouts (@wborn)
-* [#2138](https://github.com/openhab/openhab2-addons/pull/2138) - [homekit] Fix NPE which happens on Color light before value is set on item (@dsundberg)
-* [#2129](https://github.com/openhab/openhab2-addons/pull/2129) - [chromecast] Fix: playback not working when existing track is paused (@abedwardsw)
-* [#2094](https://github.com/openhab/openhab2-addons/pull/2094) - [SilverCrest] Fixed some NPE's (@jmvaz)
-* [#2068](https://github.com/openhab/openhab2-addons/pull/2068) - Homematic: Fixed NPE if datapoint name is null (@gerrieg)
-* [#2062](https://github.com/openhab/openhab2-addons/pull/2062) - [Chromecast] handle refresh / reconnect (@holmes)
+* [#2156](https://github.com/openhab/openhab2-addons/pull/2156) - [Harmony] Fix button command timeouts (@wborn)
+* [#2198](https://github.com/openhab/openhab2-addons/pull/2198) - [Globalcache] Fix for non-globalcache devices (@mhilbush)
+* [#2138](https://github.com/openhab/openhab2-addons/pull/2138) - [Homekit] Fix NPE which happens on Color light before value is set on item (@dsundberg)
 * [#2052](https://github.com/openhab/openhab2-addons/pull/2052) - [Homekit] Fix to read minimum and maximum temperature from configuration (@WzDrg)
-* [#2046](https://github.com/openhab/openhab2-addons/pull/2046) - [Lutron] Ignore "extra" GNET> prompts (@jeffsf)
-* [#1970](https://github.com/openhab/openhab2-addons/pull/1970) - RME/Oceanic : Fix LF/CR handling in the SerialThingHandler (@kgoderis)
-* [#1887](https://github.com/openhab/openhab2-addons/pull/1887) - [avmfritz] Fixed NPE if temperature, powermeter or switch model is null (@cweitkamp)
-* [#1826](https://github.com/openhab/openhab2-addons/pull/1826) - RME / Oceanic : Workaround for high CPU Load in RXTX/nrjavaserial lib (@kgoderis)
-* [#1800](https://github.com/openhab/openhab2-addons/pull/1800) - [onkyo] Fixed audiosink for TX-NR656 (@marcelrv)
+* [#2129](https://github.com/openhab/openhab2-addons/pull/2129) - [Chromecast] playback not working when existing track is paused (@abedwardsw)
+* [#2062](https://github.com/openhab/openhab2-addons/pull/2062) - [Chromecast] handle refresh / reconnect (@holmes)
 * [#1799](https://github.com/openhab/openhab2-addons/pull/1799) - [Chromecast] fix audio sink (when requesting multiple times) (@lolodomo)
-* [#1780](https://github.com/openhab/openhab2-addons/pull/1780) - [Network Binding] Corrected usage of native Linux ping utility (@davidgraeff)
-* [#1770](https://github.com/openhab/openhab2-addons/pull/1770) - [Z Way] Corrected roller shutter behaviour (@pathec)
+* [#2094](https://github.com/openhab/openhab2-addons/pull/2094) - [SilverCrest] Fixed some NPE's (@jmvaz)
+* [#2046](https://github.com/openhab/openhab2-addons/pull/2046) - [Lutron] Ignore "extra" GNET> prompts (@jeffsf)
+* [#1970](https://github.com/openhab/openhab2-addons/pull/1970) - [RME/Oceanic] : Fix LF/CR handling in the SerialThingHandler (@kgoderis)
+* [#1826](https://github.com/openhab/openhab2-addons/pull/1826) - [RME/Oceanic] Workaround for high CPU Load in RXTX/nrjavaserial lib (@kgoderis)
+* [#1887](https://github.com/openhab/openhab2-addons/pull/1887) - [Avmfritz] Fixed NPE if temperature, powermeter or switch model is null (@cweitkamp)
+* [#1800](https://github.com/openhab/openhab2-addons/pull/1800) - [Onkyo] Fixed audiosink for TX-NR656 (@marcelrv)
+* [#1780](https://github.com/openhab/openhab2-addons/pull/1780) - [Network] Corrected usage of native Linux ping utility (@davidgraeff)
+* [#1770](https://github.com/openhab/openhab2-addons/pull/1770) - [Z-Way] Corrected roller shutter behaviour (@pathec)
 * [#1752](https://github.com/openhab/openhab2-addons/pull/1752) - [MAX!] Fix initiation when not in exclusive mode (@marcelrv)
 
 ## Upgrade Process
