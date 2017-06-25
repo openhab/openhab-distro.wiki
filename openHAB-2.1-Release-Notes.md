@@ -66,7 +66,7 @@ The following add-ons are newly introduced with the 2.1 release:
 
 #### APT
 
-Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system can download .deb packages via HTTPS by following the instructions for a stable installation [in the docs].(http://docs.openhab.org/installation/linux.html#package-repository-installation).
+Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system can download .deb packages via HTTPS by following the instructions for a stable installation [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
 
 If the above is correct, simply upgrade by using:
 
