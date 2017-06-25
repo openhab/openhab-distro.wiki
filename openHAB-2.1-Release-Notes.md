@@ -62,9 +62,48 @@ The following add-ons are newly introduced with the 2.1 release:
 
 ## Upgrade Process
 
-### APT-based Installations
+### Package-based Installations
 
-t.b.d.
+#### APT
+
+Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system can download .deb packages via HTTPS by following the instructions for a stable installation [in the docs].(http://docs.openhab.org/installation/linux.html#package-repository-installation).
+
+If the above is correct, simply upgrade by using:
+
+```sh
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+Alternatively, you can force apt to install 2.1.0 and it's optional addons with:
+
+```sh
+sudo apt-get install openhab2=2.1.0-1
+
+## optional addons for offline installation ##
+sudo apt-get install openhab2-addons=2.1.0-1
+sudo apt-get install openhab2-addons-legacy=2.1.0-1
+```
+
+#### RPM
+
+openHAB is also now distributed in RPM packages for systems that use *systemd* service manager. To use them, make sure that openHAB is sourced from the latest location, and has the correct GPG signing key for verification by following the stable installation instructions outlined [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
+
+If the above is correct, then simply upgrade using your systems package manager (yum, dnf, etc.)
+
+```sh
+sudo yum update
+```
+
+Alternatively, you can force apt to install 2.1.0 and it's optional addons with:
+
+```sh
+sudo yum install openhab2-2.1.0
+
+## optional addons for offline installation ##
+sudo yum install openhab2-addons-2.1.0
+sudo yum install openhab2-addons-legacy-2.1.0
+```
 
 ### Manual Installations
 
