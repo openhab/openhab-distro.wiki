@@ -8,9 +8,14 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 
 * [#149](https://github.com/openhab/openhab-core/pull/149) - add openHAB version and build info to dashboard footer 
 * [#158](https://github.com/openhab/openhab-core/pull/158) - automatically set the system location, if browser allows it
+* [#464](https://github.com/openhab/openhab-distro/pull/464) - removed default sitemap setting for Basic UI
+* [#434](https://github.com/openhab/openhab-distro/pull/434) - Change gnu to posix tar to support large UID/GID
+* [#432](https://github.com/openhab/openhab-distro/pull/432) - added Eclipse IoT market extension
+* [#412](https://github.com/openhab/openhab-distro/pull/412) - Consider OPENHAB_* environment variables on startup
 
 #### Bug Fixes
 * [#115](https://github.com/openhab/openhab-core/pull/115) - fixed dangling audio streams if files are played concurrently
+* [#458](https://github.com/openhab/openhab-distro/pull/458) - Fix refresh intervals for charts in the demo sitemap
 
 ### Add-ons
 
