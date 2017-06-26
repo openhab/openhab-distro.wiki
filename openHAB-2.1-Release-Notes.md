@@ -26,6 +26,7 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 * [#2981](https://github.com/eclipse/smarthome/pull/2981) - added state descriptions to some system channels
 * [#2872](https://github.com/eclipse/smarthome/pull/2872) - validate models before loading them
 * [#2753](https://github.com/eclipse/smarthome/pull/2753) - Use Jetty's ProxyServlet implementation
+* [#3234](https://github.com/eclipse/smarthome/pull/3234) - Add createTimerWithArgument method for rules
 
 #### Bug Fixes
 * [#115](https://github.com/openhab/openhab-core/pull/115) - fixed dangling audio streams if files are played concurrently
@@ -33,6 +34,9 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 * [#3088](https://github.com/eclipse/smarthome/pull/3088) - fix race condition which could leave a thing in INITIALIZING
 * [#2992](https://github.com/eclipse/smarthome/pull/2992) - Stop blaming handlers for being queued
 * [#2915](https://github.com/eclipse/smarthome/pull/2915) - fixed INCREASE/DECREASE of master volume for Mac
+* [#3169](https://github.com/eclipse/smarthome/pull/3169) - fix NPE in Configuration.toString()
+* [#3148](https://github.com/eclipse/smarthome/pull/3148) - fixes bug when ignoring hidden files
+* [#3222](https://github.com/eclipse/smarthome/pull/3222) - retain order of channels in ChannelTypeResource
 
 ### Add-ons
 
