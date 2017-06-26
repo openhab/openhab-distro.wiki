@@ -4,7 +4,7 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 
 ### Core Runtime
 
-#### Enhancements
+#### New Features & Enhancements
 
 * [#149](https://github.com/openhab/openhab-core/pull/149) - add openHAB version and build info to dashboard footer 
 * [#158](https://github.com/openhab/openhab-core/pull/158) - automatically set the system location, if browser allows it
@@ -12,10 +12,27 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 * [#434](https://github.com/openhab/openhab-distro/pull/434) - Change gnu to posix tar to support large UID/GID
 * [#432](https://github.com/openhab/openhab-distro/pull/432) - added Eclipse IoT market extension
 * [#412](https://github.com/openhab/openhab-distro/pull/412) - Consider OPENHAB_* environment variables on startup
+* [#3707](https://github.com/eclipse/smarthome/pull/3707) - upgraded to latest JmDNS 3.5.2 patch releases
+* [#3634](https://github.com/eclipse/smarthome/pull/3634) - Add 2D as new chart period
+* [#3593](https://github.com/eclipse/smarthome/pull/3593) - Provide better status information when bridge is missing
+* [#3587](https://github.com/eclipse/smarthome/pull/3587) - Implemented unique geolocation for ESH installation
+* [#3500](https://github.com/eclipse/smarthome/pull/3500) - Provide JSON streaming for REST resources
+* [#3429](https://github.com/eclipse/smarthome/pull/3429) - Only restore backup if there indeed was an unreadable file.
+* [#3420](https://github.com/eclipse/smarthome/pull/3420) - Added ConsoleCommand for adding/removing tags to/from items
+* [#3365](https://github.com/eclipse/smarthome/pull/3365) - OSGI Console: ability to trigger channel with null event
+* [#3274](https://github.com/eclipse/smarthome/pull/3274) - Introduce function NONE for item groups
+* [#3076](https://github.com/eclipse/smarthome/pull/3076) - Initial contribution of an IoT Market extension service
+* [#3001](https://github.com/eclipse/smarthome/pull/3001) - Provide a trigger for thing Online/Offline status in rule.
+* [#2981](https://github.com/eclipse/smarthome/pull/2981) - added state descriptions to some system channels
+* [#2872](https://github.com/eclipse/smarthome/pull/2872) - validate models before loading them
+* [#2753](https://github.com/eclipse/smarthome/pull/2753) - Use Jetty's ProxyServlet implementation
 
 #### Bug Fixes
 * [#115](https://github.com/openhab/openhab-core/pull/115) - fixed dangling audio streams if files are played concurrently
 * [#458](https://github.com/openhab/openhab-distro/pull/458) - Fix refresh intervals for charts in the demo sitemap
+* [#3088](https://github.com/eclipse/smarthome/pull/3088) - fix race condition which could leave a thing in INITIALIZING
+* [#2992](https://github.com/eclipse/smarthome/pull/2992) - Stop blaming handlers for being queued
+* [#2915](https://github.com/eclipse/smarthome/pull/2915) - fixed INCREASE/DECREASE of master volume for Mac
 
 ### Add-ons
 
@@ -41,6 +58,25 @@ The following add-ons are newly introduced with the 2.1 release:
 * [zigbee#1](https://github.com/openhab/org.openhab.binding.zigbee/pull/1) - ZigBee Binding
 
 ### Enhancements on Existing Add-ons:
+* [#3654](https://github.com/eclipse/smarthome/pull/3654) - [Paper UI] provide group functions for Contact base item
+* [#3101](https://github.com/eclipse/smarthome/pull/3101) - [Paper UI] Show channel description on long press
+* [#3693](https://github.com/eclipse/smarthome/pull/3693) - [Basic UI] encode state in icon URL for colorpicker widget
+* [#3669](https://github.com/eclipse/smarthome/pull/3669) - [Basic UI] improvements for non SSE browsers
+* [#3576](https://github.com/eclipse/smarthome/pull/3576) - [Basic UI] fit images into main container
+* [#3526](https://github.com/eclipse/smarthome/pull/3526) - [Basic UI] dynamic update of the frame title
+* [#3379](https://github.com/eclipse/smarthome/pull/3379) - [Basic UI] now updates new sitemap widgets without restart
+* [#3055](https://github.com/eclipse/smarthome/pull/3055) - [Basic UI] Display of image items in classi/basic UI
+* [#3725](https://github.com/eclipse/smarthome/pull/3725) - [Astro] Background discovery for location changes
+* [#3586](https://github.com/eclipse/smarthome/pull/3586) - [WeMo] Support for WeMo Coffee Maker
+* [#3447](https://github.com/eclipse/smarthome/pull/3447) - [LIFX] Various improvements
+* [#3384](https://github.com/eclipse/smarthome/pull/3384) - [LIFX] Added signalstrength channel, improved online/offline detection and exception handling
+* [#3324](https://github.com/eclipse/smarthome/pull/3324) - [LIFX] Added Thing properties
+* [#3312](https://github.com/eclipse/smarthome/pull/3312) - [LIFX] Add i18n support
+* [#2953](https://github.com/eclipse/smarthome/pull/2953) - [LIFX] Add support for MultiZone Light Control 
+* [#3421](https://github.com/eclipse/smarthome/pull/3421) - [FSRadio] Add support for AUNA Connect 150 Radio
+* [#3249](https://github.com/eclipse/smarthome/pull/3249) - [FSRadio] Add support for Roberts Stream 93i Radio
+* [#2838](https://github.com/eclipse/smarthome/pull/2838) - [Sonos] Added Album cover art channel
+* [#3540](https://github.com/eclipse/smarthome/pull/3540) - [JSONPath] Updated jsonpath libs to version 2.1.0
 * [#2390](https://github.com/openhab/openhab2-addons/pull/2390) - [Yamaha] add support for 5ch Stereo (@mclassen2)
 * [#2331](https://github.com/openhab/openhab2-addons/pull/2331) - [RFXCOM] Add message handling HomeConfort and KEELOQ and add config options for FS20, HomeConfort and KEELOQ (@mjagdis)
 * [#2330](https://github.com/openhab/openhab2-addons/pull/2330) - [RFXCOM] Add support for UV sensors (@mjagdis)
@@ -74,6 +110,19 @@ The following add-ons are newly introduced with the 2.1 release:
 
 ### Bug Fixes on Existing Add-ons:
 
+* [#3656](https://github.com/eclipse/smarthome/pull/3656) - [Paper UI] Ignore unknown parameter context
+* [#3612](https://github.com/eclipse/smarthome/pull/3612) - [PaperUI] Fix merging of configuration & default values
+* [#3631](https://github.com/eclipse/smarthome/pull/3631) - [Basic UI] fix update of page title
+* [#3575](https://github.com/eclipse/smarthome/pull/3575) - [Basic UI] fix refresh of charts
+* [#3493](https://github.com/eclipse/smarthome/pull/3493) - [Basic UI] Treat Switch on NumberItem not as ON/OFF Switch
+* [#3403](https://github.com/eclipse/smarthome/pull/3403) - [Basic UI] Avoid double event on slider change
+* [#3368](https://github.com/eclipse/smarthome/pull/3368) - [Basic UI] several fix for selection and switch with mappings
+* [#3042](https://github.com/eclipse/smarthome/pull/3042) - [Basic UI] restore SSE subscription after connection loss
+* [#3039](https://github.com/eclipse/smarthome/pull/3039) - [Basic UI] send ON/OFF events from colorpicker
+* [#2932](https://github.com/eclipse/smarthome/pull/2932) - [Basic UI] make sliders less broken in MS Edge
+* [#3495](https://github.com/eclipse/smarthome/pull/3495) - [Classic UI] fix dynamic widget visibility and dynamic update of the page title
+* [#3461](https://github.com/eclipse/smarthome/pull/3461) - [Astro] fix NPE in case it's not really dark at night
+* [#3621](https://github.com/eclipse/smarthome/pull/3621) - [Hue] handle authentication failures during scan gracefully
 * [#2385](https://github.com/openhab/openhab2-addons/pull/2385) - [Milight] Prevent listing non Milight bridge devices in the discovery. (@davidgraeff)
 * [#2381](https://github.com/openhab/openhab2-addons/pull/2381) - [Homematic] Prevent ClassCastException in case of unexpectect message types (@MHerbst)
 * [#2221](https://github.com/openhab/openhab2-addons/pull/2221) - [Homematic] NPE if a system variable is present in homegear (fixes #1437) (@falkena)
