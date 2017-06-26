@@ -189,7 +189,7 @@ If the above is correct, then simply upgrade using your systems package manager 
 sudo yum update
 ```
 
-Alternatively, you can force apt to install 2.1.0 and it's optional addons with:
+Alternatively, you can force yum to install 2.1.0 and it's optional addons with:
 
 ```sh
 sudo yum install openhab2-2.1.0
