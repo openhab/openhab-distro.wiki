@@ -259,11 +259,11 @@ If you are working with an [openHABian](http://docs.openhab.org/installation/ope
 
 ### Package-based Installations
 
+Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system meets the other prerequisites by following the instructions for your package manager in the [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
+
 #### APT
 
-Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system can download .deb packages via HTTPS by following the instructions for a stable installation [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
-
-If the above conditions are met, simply upgrade by using:
+If the prerequisites are met, simply upgrade by using:
 
 ```sh
 sudo apt-get update
@@ -282,9 +282,7 @@ sudo apt-get install openhab2-addons-legacy=2.1.0-1
 
 #### RPM
 
-openHAB is now also distributed as RPM packages for systems that use *systemd* service manager. To use them, make sure that openHAB is sourced from the latest location, and has the correct GPG signing key for verification by following the stable installation instructions outlined [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
-
-If the above conditions are met, simply upgrade using your systems package manager (yum, dnf, etc.)
+If the prerequisites are met, simply upgrade using your systems prefered package manager (yum, dnf, etc.)
 
 ```sh
 sudo yum update
