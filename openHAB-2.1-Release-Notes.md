@@ -248,6 +248,15 @@ And these were successfully tested and added to the distro:
 
 ## Upgrade Process
 
+### openHABian
+
+If you are working with an [openHABian](http://docs.openhab.org/installation/openhabian.html) setup, the upgrade is quite easy. Regardless of if you are currently using the openHAB 2.0 stable release or one of the latest 2.1 SNAPSHOT builds, switching to openHAB 2.1.0 stable can be done by:
+
+1. Execute on the SSH command line: `sudo openhabian-config`
+2. Select the "Update" option
+3. Wait for the openHABian update to finish, reenter the openHABian configuration tool
+4. Select the "openHAB 2.1.0 stable" option
+
 ### Package-based Installations
 
 #### APT
