@@ -8,7 +8,7 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 * 2.x Add-ons: [New features](#2x-add-ons), [enhancements](#enhancements-on-existing-2x-add-ons), [bug fixes](#bug-fixes-on-existing-2x-add-ons)
 * 1.x Add-ons: [New features](#1x-add-ons), [enhancements](#enhancements-on-existing-1x-add-ons), [bug fixes](#bug-fixes-on-existing-1x-add-ons)
 * Upgrade Process for [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
-* [Breaking Changes that Require Manual Interaction after the Upgrade](#breaking-changes-that-require-manual-interaction-after-the-upgrade)
+  * [Breaking Changes that Require Manual Interaction after the Upgrade](#breaking-changes-that-require-manual-interaction-after-the-upgrade)
 
 ### Core Runtime
 
