@@ -206,7 +206,7 @@ And these were successfully tested and added to the distro:
 * [#5044](https://github.com/openhab/openhab1-addons/pull/5044) - [ZWave] Add Qubino ZMNHUD (@xiboy)
 * [#5043](https://github.com/openhab/openhab1-addons/pull/5043) - [ZWave] Support ZD2102 from Zipato (@xiboy)
 * [#5057](https://github.com/openhab/openhab1-addons/pull/5057) - [ZWave] Added to device database,  Schlage BE469 Touchscreen deadbolt lock (@mnoram)
-[#5142](https://github.com/openhab/openhab1-addons/pull/5142) - [Swegon] improvements (@paulianttila)
+* [#5142](https://github.com/openhab/openhab1-addons/pull/5142) - [Swegon] improvements (@paulianttila)
 * [#5141](https://github.com/openhab/openhab1-addons/pull/5141) - [Telegram] sendTelegram() now returns "false" if an exception is thrown. (@planetrenner-martin)
 * [#5123](https://github.com/openhab/openhab1-addons/pull/5123) - [Pushover] Default Value Usage Fix (@CrackerStealth)
 * [#5121](https://github.com/openhab/openhab1-addons/pull/5121) - [Gcal] Fix misspellings of calendar (@watou)
