@@ -2,7 +2,7 @@
 
 The openHAB 2.1 release contains many new features, enhancements and bug fixes, both for the core runtime and for many add-ons. You can find the most relevant ones listed in detail below.
 
-A few major new changes to highlight are the Eclipse IoT Marketplace integration, which allows browsing and installing of 3rd party add-ons, which are not part of the official distribution. Furthermore, there is now a new alternative to the Designer for editing the config files: The new [Visual Studio Code Extension for openHAB](https://github.com/openhab/openhab-vscode/blob/master/README.md#openhab-vs-code-extension) - it isn't yet available in the official Microsoft store, but nonetheless [easy to install](https://github.com/openhab/openhab-vscode/releases).
+A few major new changes to highlight are the Eclipse IoT Marketplace integration, which allows browsing and installing of 3rd party add-ons, which are not part of the official distribution. Furthermore, there is now a new alternative to the Designer for editing the config files: The new [VS Code Extension](https://github.com/openhab/openhab-vscode/blob/master/README.md#openhab-vs-code-extension) for openHAB - it isn't yet available in the official Microsoft store, but nonetheless [easy to install](https://github.com/openhab/openhab-vscode/releases).
 
 ## Relevant Changes
 
