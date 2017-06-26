@@ -132,7 +132,7 @@ sudo apt-get install openhab2-addons-legacy=2.1.0-1
 
 #### RPM
 
-openHAB is also now distributed in RPM packages for systems that use *systemd* service manager. To use them, make sure that openHAB is sourced from the latest location, and has the correct GPG signing key for verification by following the stable installation instructions outlined [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
+openHAB is now also distributed as RPM packages for systems that use *systemd* service manager. To use them, make sure that openHAB is sourced from the latest location, and has the correct GPG signing key for verification by following the stable installation instructions outlined [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
 
 If the above is correct, then simply upgrade using your systems package manager (yum, dnf, etc.)
 
