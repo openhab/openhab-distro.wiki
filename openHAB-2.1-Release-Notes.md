@@ -254,7 +254,7 @@ And these were successfully tested and added to the distro:
 
 Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system can download .deb packages via HTTPS by following the instructions for a stable installation [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
 
-If the above is correct, simply upgrade by using:
+If the above conditions are met, simply upgrade by using:
 
 ```sh
 sudo apt-get update
@@ -275,7 +275,7 @@ sudo apt-get install openhab2-addons-legacy=2.1.0-1
 
 openHAB is now also distributed as RPM packages for systems that use *systemd* service manager. To use them, make sure that openHAB is sourced from the latest location, and has the correct GPG signing key for verification by following the stable installation instructions outlined [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
 
-If the above is correct, then simply upgrade using your systems package manager (yum, dnf, etc.)
+If the above conditions are met, simply upgrade using your systems package manager (yum, dnf, etc.)
 
 ```sh
 sudo yum update
