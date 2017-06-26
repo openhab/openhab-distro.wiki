@@ -1,8 +1,10 @@
 ## New and Noteworthy
 
-t.b.d.: What are the major changes in comparison to 2.0, etc.
+The openHAB 2.1 release contains many new features, enhancements and bug fixes, both for the core runtime and for many add-ons. You can find the most relevant ones listed in detail below.
 
-## Contents
+A few major new changes to highlight are the Eclipse IoT Marketplace integration, which allows browsing and installing of 3rd party add-ons, which are not part of the official distribution. Furthermore, there is now a new alternative to the Designer for editing the config files: The new [Visual Studio Code Extension for openHAB](https://github.com/openhab/openhab-vscode/blob/master/README.md#openhab-vs-code-extension) - it isn't yet available in the official Microsoft store, but nonetheless [easy to install](https://github.com/openhab/openhab-vscode/releases).
+
+## Relevant Changes
 
 * Core Runtime: [New features & Enhancements](#new-features--enhancements), [bug fixes](#bug-fixes)
 * 2.x Add-ons: [New features](#2x-add-ons), [enhancements](#enhancements-on-existing-2x-add-ons), [bug fixes](#bug-fixes-on-existing-2x-add-ons)
@@ -18,7 +20,6 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 * [#158](https://github.com/openhab/openhab-core/pull/158) - automatically set the system location, if browser allows it
 * [#464](https://github.com/openhab/openhab-distro/pull/464) - removed default sitemap setting for Basic UI
 * [#434](https://github.com/openhab/openhab-distro/pull/434) - Change gnu to posix tar to support large UID/GID
-* [#432](https://github.com/openhab/openhab-distro/pull/432) - added Eclipse IoT market extension
 * [#412](https://github.com/openhab/openhab-distro/pull/412) - Consider OPENHAB_* environment variables on startup
 * [#3707](https://github.com/eclipse/smarthome/pull/3707) - upgraded to latest JmDNS 3.5.2 patch releases
 * [#3634](https://github.com/eclipse/smarthome/pull/3634) - Add 2D as new chart period
@@ -69,6 +70,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#1242](https://github.com/openhab/openhab2-addons/pull/1242) - LG TVs serial Binding
 * [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - Bosch Indego Connect Binding
 * [zigbee#1](https://github.com/openhab/org.openhab.binding.zigbee/pull/1) - ZigBee Binding
+* [#432](https://github.com/openhab/openhab-distro/pull/432) - Eclipse IoT Market Extension
 
 ### Enhancements on Existing 2.x Add-ons:
 
@@ -149,7 +151,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2303](https://github.com/openhab/openhab2-addons/pull/2303) - [Kodi] Fix audio sink (#2301) (@andreasreinhardt)
 * [#2279](https://github.com/openhab/openhab2-addons/pull/2279) - [kodi] Improvements in Kodi thing status handling (@cweitkamp)
 * [#2230](https://github.com/openhab/openhab2-addons/pull/2230) - [Systeminfo] Added validation for pid to avoid DeviceNotFoundException's (@cweitkamp)
-* [#2210](https://github.com/openhab/openhab2-addons/pull/2210) - [openHAB cloud] Don't hardcode the use of https for X-Forwarded-Proto (@FlorianSW)
+* [#2210](https://github.com/openhab/openhab2-addons/pull/2210) - [openHAB Cloud] Don't hardcode the use of https for X-Forwarded-Proto (@FlorianSW)
 * [#2201](https://github.com/openhab/openhab2-addons/pull/2201) - [Harmony] Fixes issue with reconnects to Harmony Hubs (@digitaldan)
 * [#2156](https://github.com/openhab/openhab2-addons/pull/2156) - [Harmony] Fix button command timeouts (@wborn)
 * [#2198](https://github.com/openhab/openhab2-addons/pull/2198) - [Globalcache] Fix for non-globalcache devices (@mhilbush)
