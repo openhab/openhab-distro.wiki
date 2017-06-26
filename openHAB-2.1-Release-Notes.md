@@ -29,6 +29,7 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 * [#3234](https://github.com/eclipse/smarthome/pull/3234) - Add createTimerWithArgument method for rules
 
 #### Bug Fixes
+
 * [#115](https://github.com/openhab/openhab-core/pull/115) - fixed dangling audio streams if files are played concurrently
 * [#458](https://github.com/openhab/openhab-distro/pull/458) - Fix refresh intervals for charts in the demo sitemap
 * [#3088](https://github.com/eclipse/smarthome/pull/3088) - fix race condition which could leave a thing in INITIALIZING
@@ -38,7 +39,7 @@ t.b.d.: What are the major changes in comparison to 2.0, etc.
 * [#3148](https://github.com/eclipse/smarthome/pull/3148) - fixes bug when ignoring hidden files
 * [#3222](https://github.com/eclipse/smarthome/pull/3222) - retain order of channels in ChannelTypeResource
 
-### Add-ons
+### 2.x Add-ons
 
 The following add-ons are newly introduced with the 2.1 release:
 
@@ -61,7 +62,8 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - Bosch Indego Connect Binding
 * [zigbee#1](https://github.com/openhab/org.openhab.binding.zigbee/pull/1) - ZigBee Binding
 
-### Enhancements on Existing Add-ons:
+### Enhancements on Existing 2.x Add-ons:
+
 * [#3654](https://github.com/eclipse/smarthome/pull/3654) - [Paper UI] provide group functions for Contact base item
 * [#3101](https://github.com/eclipse/smarthome/pull/3101) - [Paper UI] Show channel description on long press
 * [#3693](https://github.com/eclipse/smarthome/pull/3693) - [Basic UI] encode state in icon URL for colorpicker widget
@@ -112,7 +114,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2080](https://github.com/openhab/openhab2-addons/pull/2080) - [Oceanic] switched to simpler byte-driven serial reader (@kgoderis)
 * [#2070](https://github.com/openhab/openhab2-addons/pull/2070) - [Harmony] several improvements (@wborn)
 
-### Bug Fixes on Existing Add-ons:
+### Bug Fixes on Existing 2.x Add-ons:
 
 * [#3656](https://github.com/eclipse/smarthome/pull/3656) - [Paper UI] Ignore unknown parameter context
 * [#3612](https://github.com/eclipse/smarthome/pull/3612) - [PaperUI] Fix merging of configuration & default values
@@ -157,6 +159,82 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#1780](https://github.com/openhab/openhab2-addons/pull/1780) - [Network] Corrected usage of native Linux ping utility (@davidgraeff)
 * [#1770](https://github.com/openhab/openhab2-addons/pull/1770) - [Z-Way] Corrected roller shutter behaviour (@pathec)
 * [#1752](https://github.com/openhab/openhab2-addons/pull/1752) - [MAX!] Fix initiation when not in exclusive mode (@marcelrv)
+
+### 1.x Add-ons
+
+The following add-ons have been newly introduced:
+
+* [#5203](https://github.com/openhab/openhab1-addons/pull/5203) - isy Binding (@mitchmitchell)
+* [#3083](https://github.com/openhab/openhab1-addons/pull/3083) - WR3223 Ventilation Controller Binding (@frami)
+* [#5092](https://github.com/openhab/openhab1-addons/pull/5092) - Cisco Spark Action (#5090) (@tdeckers)
+
+And these were successfully tested and added to the distro:
+
+* [#5082](https://github.com/openhab/openhab1-addons/pull/5082) - Piface Binding
+* [#5083](https://github.com/openhab/openhab1-addons/pull/5083) - ekey Binding
+* [#5217](https://github.com/openhab/openhab1-addons/pull/5217) - MAX! CUL Binding
+* [#5230](https://github.com/openhab/openhab1-addons/pull/5230) - IEC 62056-21 Meter Binding
+
+### Enhancements on Existing 1.x Add-ons:
+
+* [#5216](https://github.com/openhab/openhab1-addons/pull/5216) - [Pushover] Changed root-tag to 'response' and added warning if the Pushover response contains an info-tag (@cweitkamp)
+* [#5187](https://github.com/openhab/openhab1-addons/pull/5187) - [Weather] Add feels like temperature for ForecastIO (@kabili207)
+* [#5180](https://github.com/openhab/openhab1-addons/pull/5180) - [Weather] Added converter mps -> km/h to OpenWeatherMap wind speed property (@cweitkamp)
+* [#5045](https://github.com/openhab/openhab1-addons/pull/5045) - [Weather] Allow Forecastio to request units other than SI (@9037568)
+* [#5186](https://github.com/openhab/openhab1-addons/pull/5186) - [CalDAV] Allow the Unicode Line Separator character (@9037568)
+* [#5181](https://github.com/openhab/openhab1-addons/pull/5181) - [Ecotouch] Add divider for analog values and additional temperature values (#5165) (@Digitalvitamin)
+* [#5176](https://github.com/openhab/openhab1-addons/pull/5176) - [GPIO] Update GPIOGenericBindingProvider.java (@jokercho)
+* [#5167](https://github.com/openhab/openhab1-addons/pull/5167) - [Serial] Modified Serial binding for ON/OFF commands (@marekhalmo)
+* [#5162](https://github.com/openhab/openhab1-addons/pull/5162) - [Satel] Support for troubles added (@druciak)
+* [#5158](https://github.com/openhab/openhab1-addons/pull/5158) - [Epsonprojector] Add additional ColorMode and AspectRatio values (from 5030UB projector) (@jaydonoghue)
+* [#5137](https://github.com/openhab/openhab1-addons/pull/5137) - [Epsonprojector] Improvements (@paulianttila)
+* [#5148](https://github.com/openhab/openhab1-addons/pull/5148) - [ZWave] Added Fibaro FGS-213 (@RafalLukawiecki)
+* [#5144](https://github.com/openhab/openhab1-addons/pull/5144) - [ZWave] Add TZWP-100 (@cdjackson)
+* [#5130](https://github.com/openhab/openhab1-addons/pull/5130) - [ZWave] Update products.xml (@cristhiampaul)
+* [#5126](https://github.com/openhab/openhab1-addons/pull/5126) - [ZWave] Database update: Fibaro Wall Plug (Z-Wave+)
+(@bodiroga)
+* [#5053](https://github.com/openhab/openhab1-addons/pull/5053) - [ZWave] updates (@dmize)
+* [#5048](https://github.com/openhab/openhab1-addons/pull/5048) - [ZWave] database update: McoHome CO2 monitor (@TheNetStriker)
+* [#5044](https://github.com/openhab/openhab1-addons/pull/5044) - [ZWave] Add Qubino ZMNHUD (@xiboy)
+* [#5043](https://github.com/openhab/openhab1-addons/pull/5043) - [ZWave] Support ZD2102 from Zipato (@xiboy)
+* [#5057](https://github.com/openhab/openhab1-addons/pull/5057) - [ZWave] Added to device database,  Schlage BE469 Touchscreen deadbolt lock (@mnoram)
+[#5142](https://github.com/openhab/openhab1-addons/pull/5142) - [Swegon] improvements (@paulianttila)
+* [#5141](https://github.com/openhab/openhab1-addons/pull/5141) - [Telegram] sendTelegram() now returns "false" if an exception is thrown. (@planetrenner-martin)
+* [#5123](https://github.com/openhab/openhab1-addons/pull/5123) - [Pushover] Default Value Usage Fix (@CrackerStealth)
+* [#5121](https://github.com/openhab/openhab1-addons/pull/5121) - [Gcal] Fix misspellings of calendar (@watou)
+* [#5117](https://github.com/openhab/openhab1-addons/pull/5117) - [CalDAV] Various configuration fixes (@9037568)
+* [#5098](https://github.com/openhab/openhab1-addons/pull/5098) - [Modbus] transformation support (@ssalonen)
+* [#5080](https://github.com/openhab/openhab1-addons/pull/5080) - [Dropbox] Enable use of generated access token (@9037568)
+* [#5065](https://github.com/openhab/openhab1-addons/pull/5065) - [MQTT] Allow longer Client ID values (@9037568)
+* [#5060](https://github.com/openhab/openhab1-addons/pull/5060) - [Cups] Upgrade cups binding to the newest cups4j library (@9037568)
+* [#5054](https://github.com/openhab/openhab1-addons/pull/5054) - [Insteonplm] add support for smoke bridge (@berndpfrommer)
+
+### Bug Fixes on Existing 1.x Add-ons:
+
+* [#5220](https://github.com/openhab/openhab1-addons/pull/5220) - [Fritzboxtr064] Reset HTTP auth cache in case of connection errors (@tensberg)
+* [#5208](https://github.com/openhab/openhab1-addons/pull/5208) - [SNMP] memory leak fix (@sconwayaus)
+* [#5031](https://github.com/openhab/openhab1-addons/pull/5031) - [SNMP] Fix some errors (@J-N-K)
+* [#5184](https://github.com/openhab/openhab1-addons/pull/5184) - [Serial] OH2 Compatibility issue with RegexTransformation service (@marekhalmo)
+* [#5177](https://github.com/openhab/openhab1-addons/pull/5177) - [Insteonplm] fixed bug with start/stop manual change (@berndpfrommer)
+* [#5169](https://github.com/openhab/openhab1-addons/pull/5169) - [Insteonplm] fixed bug introduced with PR #5054 (@berndpfrommer)
+* [#5153](https://github.com/openhab/openhab1-addons/pull/5153) - [CalDAV] Avoid null pointer exceptions in the loadEvents() method (@9037568)
+* [#5152](https://github.com/openhab/openhab1-addons/pull/5152) - [CalDAV] Fix race condition causing NPE (@gedejong)
+* [#5133](https://github.com/openhab/openhab1-addons/pull/5133) - [IEC6205621meter] Fix ArrayIndexOutOfBoundsException (@9037568)
+* [#5114](https://github.com/openhab/openhab1-addons/pull/5114) - [Squeeze] Fix playing time error (@9037568)
+* [#5113](https://github.com/openhab/openhab1-addons/pull/5113) - [TCPBinding] Prevent null pointer exception in UDPBinding (@9037568)
+* [#5108](https://github.com/openhab/openhab1-addons/pull/5108) - [DSCAlarm] Bug Fix: DSC Alarm Command 060 Not Working (@RSStephens)
+* [#5101](https://github.com/openhab/openhab1-addons/pull/5101) - [Cups] Fix 'no printer for path' error (@9037568)
+* [#5095](https://github.com/openhab/openhab1-addons/pull/5095) - [Cul] Fix formatting and synchronization issues (@9037568)
+* [#5091](https://github.com/openhab/openhab1-addons/issues/5091) - [TinkerForge] Exception during event dispatch - updating LCD 20x4 (@JamesDodds)
+* [#5088](https://github.com/openhab/openhab1-addons/pull/5088) - [Modbus] Eventually close borrowed connections also when config changes (@ssalonen)
+* [#5085](https://github.com/openhab/openhab1-addons/pull/5085) - [GPIO] Accept any object type in configuration (@watou)
+* [#5080](https://github.com/openhab/openhab1-addons/pull/5080) - [Dropbox] Enable use of generated access token (@9037568)
+* [#5070](https://github.com/openhab/openhab1-addons/pull/5070) - [FHT] time update message (@bbesser)
+* [#5037](https://github.com/openhab/openhab1-addons/pull/5037) - [FHT] padding of temperature control hex string (@bbesser)
+* [#5049](https://github.com/openhab/openhab1-addons/pull/5049) - [ComfoAir] Optimize serial connection (@csowada)
+* [#5041](https://github.com/openhab/openhab1-addons/pull/5041) - [JDBC] Update sqlite to latest version (@ramunasd)
+* [#5040](https://github.com/openhab/openhab1-addons/issues/5040) - [Fatekplc] Number item and value from discrete register (@slawekjaranowski)
+* [#5039](https://github.com/openhab/openhab1-addons/pull/5039) - [GCal] Ensure number updates and commands survive round trip (@watou)
 
 ## Upgrade Process
 
