@@ -53,6 +53,7 @@ A few major new changes to highlight are the Eclipse IoT Marketplace integration
 The following add-ons are newly introduced with the 2.1 release:
 
 * [#3653](https://github.com/eclipse/smarthome/pull/3653) - IKEA Trådfri Binding
+* [#1660](https://github.com/openhab/openhab2-addons/pull/1660) - Xiaomi Mi Binding
 * [#2134](https://github.com/openhab/openhab2-addons/pull/2134) - BigAss Fan Binding
 * [#2085](https://github.com/openhab/openhab2-addons/pull/2085) - OneBusAway Binding
 * [#2035](https://github.com/openhab/openhab2-addons/pull/2035) - D-Link Smart Home Binding
