@@ -75,10 +75,13 @@ The following add-ons are newly introduced with the 2.1 release:
 
 ### Enhancements on Existing 2.x Add-ons:
 
-#### Paper UI
+#### AllPlay
 
-* [#3654](https://github.com/eclipse/smarthome/pull/3654) - provide group functions for Contact base item
-* [#3101](https://github.com/eclipse/smarthome/pull/3101) - Show channel description on long press
+* [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - Update native Windows libraries & fix reference to x64 library (@dominicdesu)
+
+#### Astro
+
+* [#3725](https://github.com/eclipse/smarthome/pull/3725) - Background discovery for location changes
 
 #### Basic UI
 
@@ -88,14 +91,6 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#3526](https://github.com/eclipse/smarthome/pull/3526) - dynamic update of the frame title
 * [#3379](https://github.com/eclipse/smarthome/pull/3379) - now updates new sitemap widgets without restart
 * [#3055](https://github.com/eclipse/smarthome/pull/3055) - Display of image items in classic/basic UI
-
-#### AllPlay
-
-* [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - Update native Windows libraries & fix reference to x64 library (@dominicdesu)
-
-#### Astro
-
-* [#3725](https://github.com/eclipse/smarthome/pull/3725) - Background discovery for location changes
 
 #### Feed
 
@@ -157,6 +152,11 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#2080](https://github.com/openhab/openhab2-addons/pull/2080) - switched to simpler byte-driven serial reader (@kgoderis)
 
+#### Paper UI
+
+* [#3654](https://github.com/eclipse/smarthome/pull/3654) - provide group functions for Contact base item
+* [#3101](https://github.com/eclipse/smarthome/pull/3101) - Show channel description on long press
+
 #### RFXCOM
 
 * [#2331](https://github.com/openhab/openhab2-addons/pull/2331) - Add message handling HomeConfort and KEELOQ and add config options for FS20, HomeConfort and KEELOQ (@mjagdis)
@@ -207,10 +207,18 @@ The following add-ons are newly introduced with the 2.1 release:
 
 ### Bug Fixes on Existing 2.x Add-ons:
 
-#### Paper UI
+#### AllPlay
 
-* [#3656](https://github.com/eclipse/smarthome/pull/3656) - Ignore unknown parameter context
-* [#3612](https://github.com/eclipse/smarthome/pull/3612) - Fix merging of configuration & default values
+* [#2308](https://github.com/openhab/openhab2-addons/pull/2308) - Update native AllJoyn library for linux x86 and x64 (@dominicdesu)
+* [#2209](https://github.com/openhab/openhab2-addons/pull/2209) - Update library (fix for deadlock) and add input interface (@dominicdesu)
+
+#### Astro
+
+* [#3461](https://github.com/eclipse/smarthome/pull/3461) - fix NPE in case it's not really dark at night
+
+#### Avmfritz
+
+* [#1887](https://github.com/openhab/openhab2-addons/pull/1887) - Fixed NPE if temperature, powermeter or switch model is null (@cweitkamp)
 
 #### Basic UI
 
@@ -223,21 +231,28 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#3039](https://github.com/eclipse/smarthome/pull/3039) - send ON/OFF events from colorpicker
 * [#2932](https://github.com/eclipse/smarthome/pull/2932) - make sliders less broken in MS Edge
 
+#### Chromecast
+
+* [#2129](https://github.com/openhab/openhab2-addons/pull/2129) - playback not working when existing track is paused (@abedwardsw)
+* [#2062](https://github.com/openhab/openhab2-addons/pull/2062) - handle refresh / reconnect (@holmes)
+* [#1799](https://github.com/openhab/openhab2-addons/pull/1799) - fix audio sink (when requesting multiple times) (@lolodomo)
+
 #### Classic UI
 
 * [#3495](https://github.com/eclipse/smarthome/pull/3495) - fix dynamic widget visibility and dynamic update of the page title
 
-#### Astro
+#### DSCAlarm
 
-* [#3461](https://github.com/eclipse/smarthome/pull/3461) - fix NPE in case it's not really dark at night
+* [#2313](https://github.com/openhab/openhab2-addons/pull/2313) - Various Fixes and Enhancements (@RSStephens)
 
-#### Hue
+#### Globalcache
 
-* [#3621](https://github.com/eclipse/smarthome/pull/3621) - handle authentication failures during scan gracefully
+* [#2198](https://github.com/openhab/openhab2-addons/pull/2198) - Fix for non-globalcache devices (@mhilbush)
 
-#### Milight
+#### Harmony
 
-* [#2385](https://github.com/openhab/openhab2-addons/pull/2385) - Prevent listing non Milight bridge devices in the discovery. (@davidgraeff)
+* [#2201](https://github.com/openhab/openhab2-addons/pull/2201) - Fixes issue with reconnects to Harmony Hubs (@digitaldan)
+* [#2156](https://github.com/openhab/openhab2-addons/pull/2156) - Fix button command timeouts (@wborn)
 
 #### Homeatic
 
@@ -245,88 +260,70 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2221](https://github.com/openhab/openhab2-addons/pull/2221) - NPE if a system variable is present in homegear (fixes #1437) (@falkena)
 * [#2068](https://github.com/openhab/openhab2-addons/pull/2068) - Fixed NPE if datapoint name is null (@gerrieg)
 
-#### RFXCOM
+#### Homekit
 
-* [#2366](https://github.com/openhab/openhab2-addons/pull/2366) - Make LWRF mood buttons work (@mjagdis)
+* [#2138](https://github.com/openhab/openhab2-addons/pull/2138) - Fix NPE which happens on Color light before value is set on item (@dsundberg)
+* [#2052](https://github.com/openhab/openhab2-addons/pull/2052) - Fix to read minimum and maximum temperature from configuration (@WzDrg)
 
-#### Milight
+#### Hue
 
-* [#2338](https://github.com/openhab/openhab2-addons/pull/2338) - Fix brightness and colour temperature for V3 white bulbs (@MikeJMajor)
-
-#### DSCAlarm
-
-* [#2313](https://github.com/openhab/openhab2-addons/pull/2313) - Various Fixes and Enhancements (@RSStephens)
-
-#### AllPlay
-
-* [#2308](https://github.com/openhab/openhab2-addons/pull/2308) - Update native AllJoyn library for linux x86 and x64 (@dominicdesu)
-* [#2209](https://github.com/openhab/openhab2-addons/pull/2209) - Update library (fix for deadlock) and add input interface (@dominicdesu)
+* [#3621](https://github.com/eclipse/smarthome/pull/3621) - handle authentication failures during scan gracefully
 
 #### Kodi
 
 * [#2303](https://github.com/openhab/openhab2-addons/pull/2303) - Fix audio sink (#2301) (@andreasreinhardt)
 * [#2279](https://github.com/openhab/openhab2-addons/pull/2279) - Improvements in Kodi thing status handling (@cweitkamp)
 
-#### Systeminfo
+#### Lutron
 
-* [#2230](https://github.com/openhab/openhab2-addons/pull/2230) - Added validation for pid to avoid DeviceNotFoundException's (@cweitkamp)
+* [#2046](https://github.com/openhab/openhab2-addons/pull/2046) - Ignore "extra" GNET> prompts (@jeffsf)
+
+#### MAX!
+
+* [#1752](https://github.com/openhab/openhab2-addons/pull/1752) - Fix initiation when not in exclusive mode (@marcelrv)
+
+#### Milight
+
+* [#2385](https://github.com/openhab/openhab2-addons/pull/2385) - Prevent listing non Milight bridge devices in the discovery. (@davidgraeff)
+* [#2338](https://github.com/openhab/openhab2-addons/pull/2338) - Fix brightness and colour temperature for V3 white bulbs (@MikeJMajor)
+
+#### Network
+
+* [#1780](https://github.com/openhab/openhab2-addons/pull/1780) - Corrected usage of native Linux ping utility (@davidgraeff)
+
+#### Onkyo
+
+* [#1800](https://github.com/openhab/openhab2-addons/pull/1800) - Fixed audiosink for TX-NR656 (@marcelrv)
 
 #### openHAB Cloud
 
 * [#2210](https://github.com/openhab/openhab2-addons/pull/2210) - Don't hardcode the use of https for X-Forwarded-Proto (@FlorianSW)
 
-#### Harmony
+#### Paper UI
 
-* [#2201](https://github.com/openhab/openhab2-addons/pull/2201) - Fixes issue with reconnects to Harmony Hubs (@digitaldan)
-* [#2156](https://github.com/openhab/openhab2-addons/pull/2156) - Fix button command timeouts (@wborn)
+* [#3656](https://github.com/eclipse/smarthome/pull/3656) - Ignore unknown parameter context
+* [#3612](https://github.com/eclipse/smarthome/pull/3612) - Fix merging of configuration & default values
 
-#### Globalcache
+#### RFXCOM
 
-* [#2198](https://github.com/openhab/openhab2-addons/pull/2198) - Fix for non-globalcache devices (@mhilbush)
-
-#### Homekit
-
-* [#2138](https://github.com/openhab/openhab2-addons/pull/2138) - Fix NPE which happens on Color light before value is set on item (@dsundberg)
-* [#2052](https://github.com/openhab/openhab2-addons/pull/2052) - Fix to read minimum and maximum temperature from configuration (@WzDrg)
-
-#### Chromecast
-
-* [#2129](https://github.com/openhab/openhab2-addons/pull/2129) - playback not working when existing track is paused (@abedwardsw)
-* [#2062](https://github.com/openhab/openhab2-addons/pull/2062) - handle refresh / reconnect (@holmes)
-* [#1799](https://github.com/openhab/openhab2-addons/pull/1799) - fix audio sink (when requesting multiple times) (@lolodomo)
-
-#### SilverCrest
-
-* [#2094](https://github.com/openhab/openhab2-addons/pull/2094) - Fixed some NPE's (@jmvaz)
-
-#### Lutron
-
-* [#2046](https://github.com/openhab/openhab2-addons/pull/2046) - Ignore "extra" GNET> prompts (@jeffsf)
+* [#2366](https://github.com/openhab/openhab2-addons/pull/2366) - Make LWRF mood buttons work (@mjagdis)
 
 #### RME/Oceanic
 
 * [#1970](https://github.com/openhab/openhab2-addons/pull/1970) - Fix LF/CR handling in the SerialThingHandler (@kgoderis)
 * [#1826](https://github.com/openhab/openhab2-addons/pull/1826) - Workaround for high CPU Load in RXTX/nrjavaserial lib (@kgoderis)
 
-#### Avmfritz
+#### SilverCrest
 
-* [#1887](https://github.com/openhab/openhab2-addons/pull/1887) - Fixed NPE if temperature, powermeter or switch model is null (@cweitkamp)
+* [#2094](https://github.com/openhab/openhab2-addons/pull/2094) - Fixed some NPE's (@jmvaz)
 
-#### Onkyo
+#### Systeminfo
 
-* [#1800](https://github.com/openhab/openhab2-addons/pull/1800) - Fixed audiosink for TX-NR656 (@marcelrv)
-
-#### Network
-
-* [#1780](https://github.com/openhab/openhab2-addons/pull/1780) - Corrected usage of native Linux ping utility (@davidgraeff)
+* [#2230](https://github.com/openhab/openhab2-addons/pull/2230) - Added validation for pid to avoid DeviceNotFoundException's (@cweitkamp)
 
 #### Z-Way
 
 * [#1770](https://github.com/openhab/openhab2-addons/pull/1770) - Corrected roller shutter behaviour (@pathec)
-
-#### MAX!
-
-* [#1752](https://github.com/openhab/openhab2-addons/pull/1752) - Fix initiation when not in exclusive mode (@marcelrv)
 
 ### 1.x Add-ons
 
