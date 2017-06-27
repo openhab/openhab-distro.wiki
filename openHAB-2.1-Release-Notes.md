@@ -259,7 +259,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2201](https://github.com/openhab/openhab2-addons/pull/2201) - Fixes issue with reconnects to Harmony Hubs (@digitaldan)
 * [#2156](https://github.com/openhab/openhab2-addons/pull/2156) - Fix button command timeouts (@wborn)
 
-#### Homeatic
+#### Homematic
 
 * [#2381](https://github.com/openhab/openhab2-addons/pull/2381) - Prevent ClassCastException in case of unexpectect message types (@MHerbst)
 * [#2221](https://github.com/openhab/openhab2-addons/pull/2221) - NPE if a system variable is present in homegear (fixes #1437) (@falkena)
