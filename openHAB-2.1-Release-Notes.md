@@ -167,6 +167,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2256](https://github.com/openhab/openhab2-addons/pull/2256) - Improved TX handling (@mjagdis)
 * [#2291](https://github.com/openhab/openhab2-addons/pull/2291) - Add a bridge option to disable discovery (@mjagdis)
 * [#2101](https://github.com/openhab/openhab2-addons/pull/2101) - Fixes to shutdown and packet reading thread (@mjagdis)
+* [#2045](https://github.com/openhab/openhab2-addons/pull/2045) - Changed discovery & handling for lighting4 (@martinvw)
 
 #### Russound
 
