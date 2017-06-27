@@ -79,11 +79,11 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - Update native Windows libraries & fix reference to x64 library (@dominicdesu)
 
-#### Astro
+#### Astro (Eclipse Smarthome)
 
 * [#3725](https://github.com/eclipse/smarthome/pull/3725) - Background discovery for location changes
 
-#### Basic UI
+#### Basic UI (Eclipse Smarthome)
 
 * [#3693](https://github.com/eclipse/smarthome/pull/3693) - encode state in icon URL for colorpicker widget
 * [#3669](https://github.com/eclipse/smarthome/pull/3669) - improvements for non SSE browsers
@@ -102,7 +102,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2137](https://github.com/openhab/openhab2-addons/pull/2137) - use HTTPS API when available (@lolodomo)
 * [#2112](https://github.com/openhab/openhab2-addons/pull/2112) - hotfix for compatibility with firmware 3.4.0 (@lolodomo)
 
-#### FSRadio
+#### FSRadio (Eclipse Smarthome)
 
 * [#3421](https://github.com/eclipse/smarthome/pull/3421) - Add support for AUNA Connect 150 Radio
 * [#3249](https://github.com/eclipse/smarthome/pull/3249) - Add support for Roberts Stream 93i Radio
@@ -124,7 +124,7 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#2181](https://github.com/openhab/openhab2-addons/pull/2181) - added support for Shutter/Thermostat device, fix behaviour of ElectricityDevice (@pdegeus)
 
-#### JSONPath
+#### JSONPath (Eclipse Smarthome)
 
 * [#3540](https://github.com/eclipse/smarthome/pull/3540) - Updated jsonpath libs to version 2.1.0
 
@@ -136,7 +136,7 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#2084](https://github.com/openhab/openhab2-addons/pull/2084) - Added channels for opening PVR TV or Radio streams (@cweitkamp)
 
-#### LIFX
+#### LIFX (Eclipse Smarthome)
 
 * [#3447](https://github.com/eclipse/smarthome/pull/3447) - Various improvements
 * [#3384](https://github.com/eclipse/smarthome/pull/3384) - Added signalstrength channel, improved online/offline detection and exception handling
@@ -152,7 +152,7 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#2080](https://github.com/openhab/openhab2-addons/pull/2080) - switched to simpler byte-driven serial reader (@kgoderis)
 
-#### Paper UI
+#### Paper UI (Eclipse Smarthome)
 
 * [#3654](https://github.com/eclipse/smarthome/pull/3654) - provide group functions for Contact base item
 * [#3101](https://github.com/eclipse/smarthome/pull/3101) - Show channel description on long press
@@ -172,7 +172,7 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#2135](https://github.com/openhab/openhab2-addons/pull/2135) - Added discovery of new devices (@tmrobert8)
 
-#### Sonos
+#### Sonos (Eclipse Smarthome)
 
 * [#2838](https://github.com/eclipse/smarthome/pull/2838) - Added Album cover art channel
 
@@ -193,7 +193,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2189](https://github.com/openhab/openhab2-addons/pull/2189) - add support for AAC format (@lolodomo)
 * [#2171](https://github.com/openhab/openhab2-addons/pull/2171) - add support for OGG format (@lolodomo)
 
-#### WeMo
+#### WeMo (Eclipse Smarthome)
 
 * [#3586](https://github.com/eclipse/smarthome/pull/3586) - Support for WeMo Coffee Maker
 
@@ -212,7 +212,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2308](https://github.com/openhab/openhab2-addons/pull/2308) - Update native AllJoyn library for linux x86 and x64 (@dominicdesu)
 * [#2209](https://github.com/openhab/openhab2-addons/pull/2209) - Update library (fix for deadlock) and add input interface (@dominicdesu)
 
-#### Astro
+#### Astro (Eclipse Smarthome)
 
 * [#3461](https://github.com/eclipse/smarthome/pull/3461) - fix NPE in case it's not really dark at night
 
@@ -220,7 +220,7 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#1887](https://github.com/openhab/openhab2-addons/pull/1887) - Fixed NPE if temperature, powermeter or switch model is null (@cweitkamp)
 
-#### Basic UI
+#### Basic UI (Eclipse Smarthome)
 
 * [#3631](https://github.com/eclipse/smarthome/pull/3631) - fix update of page title
 * [#3575](https://github.com/eclipse/smarthome/pull/3575) - fix refresh of charts
@@ -237,7 +237,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2062](https://github.com/openhab/openhab2-addons/pull/2062) - handle refresh / reconnect (@holmes)
 * [#1799](https://github.com/openhab/openhab2-addons/pull/1799) - fix audio sink (when requesting multiple times) (@lolodomo)
 
-#### Classic UI
+#### Classic UI (Eclipse Smarthome)
 
 * [#3495](https://github.com/eclipse/smarthome/pull/3495) - fix dynamic widget visibility and dynamic update of the page title
 
@@ -265,7 +265,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2138](https://github.com/openhab/openhab2-addons/pull/2138) - Fix NPE which happens on Color light before value is set on item (@dsundberg)
 * [#2052](https://github.com/openhab/openhab2-addons/pull/2052) - Fix to read minimum and maximum temperature from configuration (@WzDrg)
 
-#### Hue
+#### Hue (Eclipse Smarthome)
 
 * [#3621](https://github.com/eclipse/smarthome/pull/3621) - handle authentication failures during scan gracefully
 
@@ -299,7 +299,7 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#2210](https://github.com/openhab/openhab2-addons/pull/2210) - Don't hardcode the use of https for X-Forwarded-Proto (@FlorianSW)
 
-#### Paper UI
+#### Paper UI (Eclipse Smarthome)
 
 * [#3656](https://github.com/eclipse/smarthome/pull/3656) - Ignore unknown parameter context
 * [#3612](https://github.com/eclipse/smarthome/pull/3612) - Fix merging of configuration & default values
