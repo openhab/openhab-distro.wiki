@@ -89,13 +89,57 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#3379](https://github.com/eclipse/smarthome/pull/3379) - now updates new sitemap widgets without restart
 * [#3055](https://github.com/eclipse/smarthome/pull/3055) - Display of image items in classic/basic UI
 
+#### AllPlay
+
+* [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - Update native Windows libraries & fix reference to x64 library (@dominicdesu)
+
 #### Astro
 
 * [#3725](https://github.com/eclipse/smarthome/pull/3725) - Background discovery for location changes
 
-#### WeMo
+#### Feed
 
-* [#3586](https://github.com/eclipse/smarthome/pull/3586) - Support for WeMo Coffee Maker
+* [#2161](https://github.com/openhab/openhab2-addons/pull/2161) - Added gzip support (@meisterfuu)
+
+#### Freebox
+
+* [#2164](https://github.com/openhab/openhab2-addons/pull/2164) - add audio sink for AirPlay devices (@lolodomo)
+* [#2137](https://github.com/openhab/openhab2-addons/pull/2137) - use HTTPS API when available (@lolodomo)
+* [#2112](https://github.com/openhab/openhab2-addons/pull/2112) - hotfix for compatibility with firmware 3.4.0 (@lolodomo)
+
+#### FSRadio
+
+* [#3421](https://github.com/eclipse/smarthome/pull/3421) - Add support for AUNA Connect 150 Radio
+* [#3249](https://github.com/eclipse/smarthome/pull/3249) - Add support for Roberts Stream 93i Radio
+
+#### Globalcache
+
+* [#2311](https://github.com/openhab/openhab2-addons/pull/2311) - Implement bi-directional support for serial devices (@mhilbush)
+
+#### Harmony
+
+* [#2070](https://github.com/openhab/openhab2-addons/pull/2070) - several improvements (@wborn)
+
+#### Homematic
+
+* [#2136](https://github.com/openhab/openhab2-addons/pull/2136) - optimized gateway detection and suppress warning for HM-Sen-MDIR-WM55 due wrong metadata (@gerrieg)
+* [#2081](https://github.com/openhab/openhab2-addons/pull/2081) - Optimized ThingHandler and fixed virtual datapoint handling (@gerrieg)
+
+#### ImperiHome
+
+* [#2181](https://github.com/openhab/openhab2-addons/pull/2181) - added support for Shutter/Thermostat device, fix behaviour of ElectricityDevice (@pdegeus)
+
+#### JSONPath
+
+* [#3540](https://github.com/eclipse/smarthome/pull/3540) - Updated jsonpath libs to version 2.1.0
+
+#### Keba
+
+* [#2270](https://github.com/openhab/openhab2-addons/pull/2270) - Fixes various issues (@kgoderis)
+
+#### Kodi
+
+* [#2084](https://github.com/openhab/openhab2-addons/pull/2084) - Added channels for opening PVR TV or Radio streams (@cweitkamp)
 
 #### LIFX
 
@@ -105,22 +149,13 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#3312](https://github.com/eclipse/smarthome/pull/3312) - Add i18n support
 * [#2953](https://github.com/eclipse/smarthome/pull/2953) - Add support for MultiZone Light Control 
 
-#### FSRadio
+#### Milight
 
-* [#3421](https://github.com/eclipse/smarthome/pull/3421) - Add support for AUNA Connect 150 Radio
-* [#3249](https://github.com/eclipse/smarthome/pull/3249) - Add support for Roberts Stream 93i Radio
+* [#2110](https://github.com/openhab/openhab2-addons/pull/2110) - Make v6 bridges keep alive interval configurable (@davidgraeff)
 
-#### Sonos
+#### Oceanic
 
-* [#2838](https://github.com/eclipse/smarthome/pull/2838) - Added Album cover art channel
-
-#### JSONPath
-
-* [#3540](https://github.com/eclipse/smarthome/pull/3540) - Updated jsonpath libs to version 2.1.0
-
-#### Yamaha
-
-* [#2390](https://github.com/openhab/openhab2-addons/pull/2390) - add support for 5ch Stereo (@mclassen2)
+* [#2080](https://github.com/openhab/openhab2-addons/pull/2080) - switched to simpler byte-driven serial reader (@kgoderis)
 
 #### RFXCOM
 
@@ -133,77 +168,42 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2291](https://github.com/openhab/openhab2-addons/pull/2291) - Add a bridge option to disable discovery (@mjagdis)
 * [#2101](https://github.com/openhab/openhab2-addons/pull/2101) - Fixes to shutdown and packet reading thread (@mjagdis)
 
-#### Globalcache
+#### Russound
 
-* [#2311](https://github.com/openhab/openhab2-addons/pull/2311) - Implement bi-directional support for serial devices (@mhilbush)
+* [#2135](https://github.com/openhab/openhab2-addons/pull/2135) - Added discovery of new devices (@tmrobert8)
 
-#### Tesla
+#### Sonos
 
-* [#2307](https://github.com/openhab/openhab2-addons/pull/2307) - Move Event Stream to a separate Thread to speed up processing… (@kgoderis)
+* [#2838](https://github.com/eclipse/smarthome/pull/2838) - Added Album cover art channel
 
-#### Keba
+#### Squeezebox
 
-* [#2270](https://github.com/openhab/openhab2-addons/pull/2270) - Fixes various issues (@kgoderis)
-
-#### Z-Way
-
-* [#2211](https://github.com/openhab/openhab2-addons/pull/2211) - Update Z-Way library and add new device types (@pathec)
+* [#2130](https://github.com/openhab/openhab2-addons/pull/2130) - Add duration channel for now playing track (@mhilbush)
 
 #### Systeminfo
 
 * [#2207](https://github.com/openhab/openhab2-addons/pull/2207) - Added channel 'usedPercent' for channel groups 'memory', 'swap' and '… (@cweitkamp)
+
+#### Tesla
+
+* [#2307](https://github.com/openhab/openhab2-addons/pull/2307) - Move Event Stream to a separate Thread to speed up processing… (@kgoderis)
 
 #### VoiceRSS
 
 * [#2189](https://github.com/openhab/openhab2-addons/pull/2189) - add support for AAC format (@lolodomo)
 * [#2171](https://github.com/openhab/openhab2-addons/pull/2171) - add support for OGG format (@lolodomo)
 
-#### ImperiHome
+#### WeMo
 
-* [#2181](https://github.com/openhab/openhab2-addons/pull/2181) - added support for Shutter/Thermostat device, fix behaviour of ElectricityDevice (@pdegeus)
+* [#3586](https://github.com/eclipse/smarthome/pull/3586) - Support for WeMo Coffee Maker
 
-#### Freebox
+#### Yamaha
 
-* [#2164](https://github.com/openhab/openhab2-addons/pull/2164) - add audio sink for AirPlay devices (@lolodomo)
-* [#2137](https://github.com/openhab/openhab2-addons/pull/2137) - use HTTPS API when available (@lolodomo)
-* [#2112](https://github.com/openhab/openhab2-addons/pull/2112) - hotfix for compatibility with firmware 3.4.0 (@lolodomo)
+* [#2390](https://github.com/openhab/openhab2-addons/pull/2390) - add support for 5ch Stereo (@mclassen2)
 
-#### Feed
+#### Z-Way
 
-* [#2161](https://github.com/openhab/openhab2-addons/pull/2161) - Added gzip support (@meisterfuu)
-
-#### Homematic
-
-* [#2136](https://github.com/openhab/openhab2-addons/pull/2136) - optimized gateway detection and suppress warning for HM-Sen-MDIR-WM55 due wrong metadata (@gerrieg)
-* [#2081](https://github.com/openhab/openhab2-addons/pull/2081) - Optimized ThingHandler and fixed virtual datapoint handling (@gerrieg)
-
-#### Russound
-
-* [#2135](https://github.com/openhab/openhab2-addons/pull/2135) - Added discovery of new devices (@tmrobert8)
-
-#### Squeezebox
-
-* [#2130](https://github.com/openhab/openhab2-addons/pull/2130) - Add duration channel for now playing track (@mhilbush)
-
-#### Milight
-
-* [#2110](https://github.com/openhab/openhab2-addons/pull/2110) - Make v6 bridges keep alive interval configurable (@davidgraeff)
-
-#### Kodi
-
-* [#2084](https://github.com/openhab/openhab2-addons/pull/2084) - Added channels for opening PVR TV or Radio streams (@cweitkamp)
-
-#### AllPlay
-
-* [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - Update native Windows libraries & fix reference to x64 library (@dominicdesu)
-
-#### Oceanic
-
-* [#2080](https://github.com/openhab/openhab2-addons/pull/2080) - switched to simpler byte-driven serial reader (@kgoderis)
-
-#### Harmony
-
-* [#2070](https://github.com/openhab/openhab2-addons/pull/2070) - several improvements (@wborn)
+* [#2211](https://github.com/openhab/openhab2-addons/pull/2211) - Update Z-Way library and add new device types (@pathec)
 
 ### Bug Fixes on Existing 2.x Add-ons:
 
