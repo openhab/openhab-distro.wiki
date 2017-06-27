@@ -309,10 +309,10 @@ Offical update scripts are available that let you update your 2.0 installation t
 2. Run the following command:
 
   ```
-  sh -c "$(curl -fsSL https://raw.githubusercontent.com/openhab/openhab-distro/master/distributions/openhab/src/main/resources/bin/update)"
+  sh -c "$(curl -fsSL https://raw.githubusercontent.com/openhab/openhab-distro/master/distributions/openhab/src/main/resources/bin/update)" -- 2.1.0
   ```
 
-Read the [installation instructions](http://docs.openhab.org/installation/index.html) for more information, or to upgrade from another version of openHAB2 (such as from a snapshot to 2.1 Stable or visa-versa).
+Read the [installation instructions](http://docs.openhab.org/installation/index.html) for more information.
 
 #### Windows
 
