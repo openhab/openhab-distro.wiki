@@ -9,10 +9,12 @@ A few major new changes to highlight are the Eclipse IoT Marketplace integration
 * Core Runtime: [New features & Enhancements](#new-features--enhancements), [bug fixes](#bug-fixes)
 * 2.x Add-ons: [New features](#2x-add-ons), [enhancements](#enhancements-on-existing-2x-add-ons), [bug fixes](#bug-fixes-on-existing-2x-add-ons)
 * 1.x Add-ons: [New features](#1x-add-ons), [enhancements](#enhancements-on-existing-1x-add-ons), [bug fixes](#bug-fixes-on-existing-1x-add-ons)
-* Upgrade Process for [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
+* Upgrade Process for [openHABian](#openhabian), [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
   * [Breaking Changes that Require Manual Interaction after the Upgrade](#breaking-changes-that-require-manual-interaction-after-the-upgrade)
 
 ### Core Runtime
+
+<a name="new-features--enhancements">
 
 #### New Features & Enhancements
 
@@ -37,6 +39,8 @@ A few major new changes to highlight are the Eclipse IoT Marketplace integration
 * [#2753](https://github.com/eclipse/smarthome/pull/2753) - Use Jetty's ProxyServlet implementation
 * [#3234](https://github.com/eclipse/smarthome/pull/3234) - Add createTimerWithArgument method for rules
 
+<a name="bug-fixes">
+
 #### Bug Fixes
 
 * [#115](https://github.com/openhab/openhab-core/pull/115) - fixed dangling audio streams if files are played concurrently
@@ -47,6 +51,8 @@ A few major new changes to highlight are the Eclipse IoT Marketplace integration
 * [#3169](https://github.com/eclipse/smarthome/pull/3169) - fix NPE in Configuration.toString()
 * [#3148](https://github.com/eclipse/smarthome/pull/3148) - fixes bug when ignoring hidden files
 * [#3222](https://github.com/eclipse/smarthome/pull/3222) - retain order of channels in ChannelTypeResource
+
+<a name="2x-add-ons">
 
 ### 2.x Add-ons
 
@@ -72,6 +78,8 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - [Bosch Indego Connect Binding](https://docs.openhab.org/addons/bindings/boschindego/readme.html)
 * [zigbee#1](https://github.com/openhab/org.openhab.binding.zigbee/pull/1) - [ZigBee Binding](https://docs.openhab.org/addons/bindings/zigbee/readme.html)
 * [#432](https://github.com/openhab/openhab-distro/pull/432) - [Eclipse IoT Market Extension](https://docs.openhab.org/configuration/eclipseiotmarket.html)
+
+<a name="enhancements-on-existing-2x-add-ons">
 
 ### Enhancements on Existing 2.x Add-ons:
 
@@ -209,6 +217,8 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#2211](https://github.com/openhab/openhab2-addons/pull/2211) - Update Z-Way library and add new device types (@pathec)
 
+<a name="bug-fixes-on-existing-2x-add-ons">
+
 ### Bug Fixes on Existing 2.x Add-ons:
 
 #### Basic UI
@@ -330,6 +340,8 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#1770](https://github.com/openhab/openhab2-addons/pull/1770) - Corrected roller shutter behaviour (@pathec)
 
+<a name="1x-add-ons">
+
 ### 1.x Add-ons
 
 The following add-ons have been newly introduced:
@@ -344,6 +356,8 @@ And these were successfully tested and added to the distro:
 * [#5083](https://github.com/openhab/openhab1-addons/pull/5083) - ekey Binding
 * [#5217](https://github.com/openhab/openhab1-addons/pull/5217) - MAX! CUL Binding
 * [#5230](https://github.com/openhab/openhab1-addons/pull/5230) - IEC 62056-21 Meter Binding
+
+<a name="enhancements-on-existing-1x-add-ons">
 
 ### Enhancements on Existing 1.x Add-ons:
 
@@ -428,6 +442,8 @@ And these were successfully tested and added to the distro:
 * [#5044](https://github.com/openhab/openhab1-addons/pull/5044) - Add Qubino ZMNHUD (@xiboy)
 * [#5043](https://github.com/openhab/openhab1-addons/pull/5043) - Support ZD2102 from Zipato (@xiboy)
 * [#5057](https://github.com/openhab/openhab1-addons/pull/5057) - Added to device database,  Schlage BE469 Touchscreen deadbolt lock (@mnoram)
+
+<a name="bug-fixes-on-existing-1x-add-ons">
 
 ### Bug Fixes on Existing 1.x Add-ons:
 
@@ -515,7 +531,11 @@ And these were successfully tested and added to the distro:
 
 * [#5091](https://github.com/openhab/openhab1-addons/issues/5091) - Exception during event dispatch - updating LCD 20x4 (@JamesDodds)
 
+<a name="upgrade-process">
+
 ## Upgrade Process
+
+<a name="openhabian">
 
 ### openHABian
 
@@ -525,6 +545,8 @@ If you are working with an [openHABian](http://docs.openhab.org/installation/ope
 2. Select the "Update" option
 3. Wait for the openHABian update to finish, reenter the openHABian configuration tool
 4. Select the "openHAB 2.1.0 stable" option
+
+<a name="package-based-installations">
 
 ### Package-based Installations
 
@@ -549,6 +571,8 @@ sudo apt-get install openhab2-addons=2.1.0-1
 sudo apt-get install openhab2-addons-legacy=2.1.0-1
 ```
 
+<a name="rpm">
+
 #### RPM
 
 If the prerequisites are met, simply upgrade using your systems prefered package manager (yum, dnf, etc.)
@@ -566,6 +590,8 @@ sudo yum install openhab2-2.1.0
 sudo yum install openhab2-addons-2.1.0
 sudo yum install openhab2-addons-legacy-2.1.0
 ```
+
+<a name="manual-installations">
 
 ### Manual Installations
 
@@ -585,13 +611,17 @@ Read the [installation instructions](http://docs.openhab.org/installation/index.
 
 #### Windows
 
-t.b.c.
+There is no script available for Windows yet, so users will have to follow [these manual steps for the update](http://docs.openhab.org/installation/windows.html#updating-the-openhab-runtime).
+
+<a name="breaking-changes-that-require-manual-interaction-after-the-upgrade">
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
 #### General Changes
 
 * Group Items without a base type no longer receive state updates. If you rely on such events (e.g. because you react on it in rules), you will need to add a type information, i.e. instead of `Group MyLights`, you should define `Group:Switch MyLights`. [Here](https://github.com/eclipse/smarthome/issues/3622) is some more technical background about it.
+
+* Configuration files are now validated by the runtime upon being loaded. If they contain fatal errors, they will be completely rejected, otherwise only warnings might be logged, while the file is used. So if some of your files are not longer loaded, please check the log file for errors and correct those.
 
 #### [Astro Binding](http://docs.openhab.org/addons/bindings/astro/readme.html)
 
