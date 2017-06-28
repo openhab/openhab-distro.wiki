@@ -52,26 +52,26 @@ A few major new changes to highlight are the Eclipse IoT Marketplace integration
 
 The following add-ons are newly introduced with the 2.1 release:
 
-* [#3653](https://github.com/eclipse/smarthome/pull/3653) - IKEA Trådfri Binding
-* [#1660](https://github.com/openhab/openhab2-addons/pull/1660) - Xiaomi Mi Binding
-* [#2134](https://github.com/openhab/openhab2-addons/pull/2134) - BigAss Fan Binding
-* [#2085](https://github.com/openhab/openhab2-addons/pull/2085) - OneBusAway Binding
-* [#2035](https://github.com/openhab/openhab2-addons/pull/2035) - D-Link Smart Home Binding
-* [#2009](https://github.com/openhab/openhab2-addons/pull/2009) - SleepIQ Binding
-* [#1812](https://github.com/openhab/openhab2-addons/pull/1812) - ZoneMinder Binding
-* [#1738](https://github.com/openhab/openhab2-addons/pull/1738) - AirQuality Binding
-* [#1703](https://github.com/openhab/openhab2-addons/pull/1703) - Tankerkönig Binding
-* [#1589](https://github.com/openhab/openhab2-addons/pull/1589) - Niko Home Control Binding
-* [#1573](https://github.com/openhab/openhab2-addons/pull/1573) - Synop Message Analyzer Binding
-* [#1543](https://github.com/openhab/openhab2-addons/pull/1543) - SenseBox Binding
-* [#1535](https://github.com/openhab/openhab2-addons/pull/1535) - Windcentrale Binding
-* [#1367](https://github.com/openhab/openhab2-addons/pull/1367) - Gardena Binding
-* [#1329](https://github.com/openhab/openhab2-addons/pull/1329) - Folding@home Binding
-* [#1252](https://github.com/openhab/openhab2-addons/pull/1252) - Atlona PRO3 Binding
-* [#1242](https://github.com/openhab/openhab2-addons/pull/1242) - LG TVs serial Binding
-* [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - Bosch Indego Connect Binding
-* [zigbee#1](https://github.com/openhab/org.openhab.binding.zigbee/pull/1) - ZigBee Binding
-* [#432](https://github.com/openhab/openhab-distro/pull/432) - Eclipse IoT Market Extension
+* [#3653](https://github.com/eclipse/smarthome/pull/3653) - [IKEA Trådfri Binding](https://docs.openhab.org/addons/bindings/tradfri/readme.html)
+* [#1660](https://github.com/openhab/openhab2-addons/pull/1660) - [Xiaomi Mi Binding](https://docs.openhab.org/addons/bindings/mihome/readme.html)
+* [#2134](https://github.com/openhab/openhab2-addons/pull/2134) - [BigAss Fan Binding](https://docs.openhab.org/addons/bindings/bigassfan/readme.html)
+* [#2085](https://github.com/openhab/openhab2-addons/pull/2085) - [OneBusAway Binding](https://docs.openhab.org/addons/bindings/onebusaway/readme.html)
+* [#2035](https://github.com/openhab/openhab2-addons/pull/2035) - [D-Link Smart Home Binding](https://docs.openhab.org/addons/bindings/dlinksmarthome/readme.html)
+* [#2009](https://github.com/openhab/openhab2-addons/pull/2009) - [SleepIQ Binding](https://docs.openhab.org/addons/bindings/sleepiq/readme.html)
+* [#1812](https://github.com/openhab/openhab2-addons/pull/1812) - [ZoneMinder Binding](https://docs.openhab.org/addons/bindings/zoneminder/readme.html)
+* [#1738](https://github.com/openhab/openhab2-addons/pull/1738) - [AirQuality Binding](https://docs.openhab.org/addons/bindings/airquality/readme.html)
+* [#1703](https://github.com/openhab/openhab2-addons/pull/1703) - [Tankerkönig Binding](https://docs.openhab.org/addons/bindings/tankerkoenig/readme.html)
+* [#1589](https://github.com/openhab/openhab2-addons/pull/1589) - [Niko Home Control Binding](https://docs.openhab.org/addons/bindings/nikohomecontrol/readme.html)
+* [#1573](https://github.com/openhab/openhab2-addons/pull/1573) - [Synop Message Analyzer Binding](https://docs.openhab.org/addons/bindings/synopanalyzer/readme.html)
+* [#1543](https://github.com/openhab/openhab2-addons/pull/1543) - [SenseBox Binding](https://docs.openhab.org/addons/bindings/sensebox/readme.html)
+* [#1535](https://github.com/openhab/openhab2-addons/pull/1535) - [Windcentrale Binding](https://docs.openhab.org/addons/bindings/windcentrale/readme.html)
+* [#1367](https://github.com/openhab/openhab2-addons/pull/1367) - [Gardena Binding](https://docs.openhab.org/addons/bindings/gardena/readme.html)
+* [#1329](https://github.com/openhab/openhab2-addons/pull/1329) - [Folding@home Binding](https://docs.openhab.org/addons/bindings/folding/readme.html)
+* [#1252](https://github.com/openhab/openhab2-addons/pull/1252) - [Atlona PRO3 Binding](https://docs.openhab.org/addons/bindings/atlona/readme.html)
+* [#1242](https://github.com/openhab/openhab2-addons/pull/1242) - [LG TVs serial Binding](https://docs.openhab.org/addons/bindings/lgtvserial/readme.html)
+* [#1202](https://github.com/openhab/openhab2-addons/pull/1202) - [Bosch Indego Connect Binding](https://docs.openhab.org/addons/bindings/boschindego/readme.html)
+* [zigbee#1](https://github.com/openhab/org.openhab.binding.zigbee/pull/1) - [ZigBee Binding](https://docs.openhab.org/addons/bindings/zigbee/readme.html)
+* [#432](https://github.com/openhab/openhab-distro/pull/432) - [Eclipse IoT Market Extension](https://docs.openhab.org/configuration/eclipseiotmarket.html)
 
 ### Enhancements on Existing 2.x Add-ons:
 
