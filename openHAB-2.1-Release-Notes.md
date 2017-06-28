@@ -92,6 +92,7 @@ The following add-ons are newly introduced with the 2.1 release:
 #### AllPlay
 
 * [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - Update native Windows libraries & fix reference to x64 library (@dominicdesu)
+* [#1639](https://github.com/openhab/openhab2-addons/pull/1639) - Added implementation of AudioSink for AllPlay binding (@dominicdesu)
 
 #### Astro
 
@@ -152,6 +153,7 @@ The following add-ons are newly introduced with the 2.1 release:
 #### Milight
 
 * [#2110](https://github.com/openhab/openhab2-addons/pull/2110) - Make v6 bridges keep alive interval configurable (@davidgraeff)
+* [#1779](https://github.com/openhab/openhab2-addons/pull/1779) - Add ibox (milight v6 protocol) support and use a send queue for command (@davidgraeff)
 
 #### Oceanic
 
@@ -180,6 +182,7 @@ The following add-ons are newly introduced with the 2.1 release:
 #### Squeezebox
 
 * [#2130](https://github.com/openhab/openhab2-addons/pull/2130) - Add duration channel for now playing track (@mhilbush)
+* [#1684](https://github.com/openhab/openhab2-addons/pull/1684) - Add audiosink and notification functionality (@mhilbush)
 
 #### Systeminfo
 
@@ -246,6 +249,7 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#2129](https://github.com/openhab/openhab2-addons/pull/2129) - playback not working when existing track is paused (@abedwardsw)
 * [#2062](https://github.com/openhab/openhab2-addons/pull/2062) - handle refresh / reconnect (@holmes)
 * [#1799](https://github.com/openhab/openhab2-addons/pull/1799) - fix audio sink (when requesting multiple times) (@lolodomo)
+* [#1882](https://github.com/openhab/openhab2-addons/pull/1882) - Added support for Audio groups (@mcguiresean)
 
 #### DSCAlarm
 
