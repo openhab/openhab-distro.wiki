@@ -97,6 +97,24 @@ The following add-ons are newly introduced with the 2.1 release:
 * [#3654](https://github.com/eclipse/smarthome/pull/3654) - provide group functions for Contact base item
 * [#3101](https://github.com/eclipse/smarthome/pull/3101) - Show channel description on long press
 
+#### HABPanel
+
+* [#187](https://github.com/openhab/org.openhab.ui.habpanel/pull/187) - Theming improvements + 2 new themes, custom stylesheet option (@kubawolanin)
+* [#181](https://github.com/openhab/org.openhab.ui.habpanel/pull/181) - Apply transformations to item states
+* [#171](https://github.com/openhab/org.openhab.ui.habpanel/pull/171) - Allow globally provisioned widgets through bundle configuration
+* [#158](https://github.com/openhab/org.openhab.ui.habpanel/pull/158) - Color picker widget: Alternative "aCKolor" style
+* [#151](https://github.com/openhab/org.openhab.ui.habpanel/pull/151) - Panel name setting
+* [#150](https://github.com/openhab/org.openhab.ui.habpanel/pull/150) - Experimental dashboard option: font scaling
+* [#149](https://github.com/openhab/org.openhab.ui.habpanel/pull/149) - Custom widget configuration improvements
+* [#147](https://github.com/openhab/org.openhab.ui.habpanel/pull/147) - Style improvements: visual feedback on click etc.
+* [#148](https://github.com/openhab/org.openhab.ui.habpanel/pull/148) - Knob widget: Add a few missing options
+* [#143](https://github.com/openhab/org.openhab.ui.habpanel/pull/143) - Image widget: Accept URLs from String items (@kubawolanin)
+* [#114](https://github.com/openhab/org.openhab.ui.habpanel/pull/114) - Template functions: add getItem, rename itemValue to itemState (@mgfriedel)
+* [#137](https://github.com/openhab/org.openhab.ui.habpanel/pull/137) - Update groups states when receiving GroupItemStateChanged events
+* [#128](https://github.com/openhab/org.openhab.ui.habpanel/pull/128) - Image widget: Allow refresh interval in milliseconds (@LuckyMallari)
+* [#125](https://github.com/openhab/org.openhab.ui.habpanel/pull/125) - Timeline widget
+* [#130](https://github.com/openhab/org.openhab.ui.habpanel/pull/130) - Speech input: Option for alternate floating button style (@kubawolanin)
+
 #### AllPlay
 
 * [#2083](https://github.com/openhab/openhab2-addons/pull/2083) - Update native Windows libraries & fix reference to x64 library (@dominicdesu)
@@ -240,6 +258,18 @@ The following add-ons are newly introduced with the 2.1 release:
 
 * [#3656](https://github.com/eclipse/smarthome/pull/3656) - Ignore unknown parameter context
 * [#3612](https://github.com/eclipse/smarthome/pull/3612) - Fix merging of configuration & default values
+
+#### HABPanel
+
+* [#180](https://github.com/openhab/org.openhab.ui.habpanel/pull/180) - Consistent padding in kiosk mode
+* [#179](https://github.com/openhab/org.openhab.ui.habpanel/pull/179) - Charts: invalid image loading
+* [#176](https://github.com/openhab/org.openhab.ui.habpanel/pull/176) - `Function.prototype.bind()` polyfill (for older iOS Safari)
+* [#175](https://github.com/openhab/org.openhab.ui.habpanel/pull/175) - Color picker widget: handle NULL values
+* [#173](https://github.com/openhab/org.openhab.ui.habpanel/pull/173) - Transparent header in translucent theme with image background
+* [#157](https://github.com/openhab/org.openhab.ui.habpanel/pull/157) - Widget designer: wrong tip for icon config setting
+* [#156](https://github.com/openhab/org.openhab.ui.habpanel/pull/156) - Charts: incorrect date format on the first day of the month
+* [#135](https://github.com/openhab/org.openhab.ui.habpanel/pull/135) - Charts: don't initialize secondary axis if not enabled
+* [#132](https://github.com/openhab/org.openhab.ui.habpanel/pull/132) - Add Content-Security-Policy meta tag
 
 #### AllPlay
 
