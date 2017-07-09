@@ -62,13 +62,6 @@ sudo yum install openhab2-addons-legacy-2.1.0
 
 #### General Changes
 
-#### [Vitotronic Binding](http://docs.openhab.org/addons/bindings/vitotronic/readme.html)
+#### [Keba Binding](http://docs.openhab.org/addons/bindings/keba/readme.html)
 
-Additional features for Vitodens 300-W (Vscot01/KM protocol) [were added](https://github.com/openhab/openhab2-addons/pull/2016).
-For this the new thing `gasburner` was added and some housekeeping on the channel names was done:
-* `outsite_temp` -> `outside_temp` (typo corrected)
-* `pelletburner:power` -> `pelletburner:powerlevel` (for consitent naming with other energy source´s powerlevel)
-* `party_temp` -> `party_temp_setpoint` (to make clear this channel is rw to set a target temp)
-* `save_temp` -> `save_temp_setpoint` (to make clear this channel is rw to set a target temp)
-
-Please consider the changed channel names in your installation when upgrading.
+t.b.d.
