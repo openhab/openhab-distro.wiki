@@ -60,6 +60,17 @@ sudo yum install openhab2-addons-legacy-2.1.0
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
+#### Network binding
+We have added a lot of features to this binding lately, like
+ARP ping, an iOS specific presence detection and tackled the issue with missing
+access rights for the DHCP part.
+The former design was unfortunately not good
+enough and we had to split the former "device" Thing into "pingdevice" and
+"servicedevice". The following configuration went from Things to the binding configuration:
+
+* use_system_ping: We actually do not recommend to change this new binding configuration.
+  We auto-detect what your system is capable of.
+
 #### General Changes
 
 #### [Keba Binding](http://docs.openhab.org/addons/bindings/keba/readme.html)
