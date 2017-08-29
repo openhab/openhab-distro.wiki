@@ -60,18 +60,18 @@ sudo yum install openhab2-addons-legacy-2.1.0
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
-#### Network binding
-We have added a lot of features to this binding lately, like
-ARP ping, an iOS specific presence detection and tackled the issue with missing
-access rights for the DHCP part.
-The former design was unfortunately not good
-enough and we had to split the former "device" Thing into "pingdevice" and
-"servicedevice". The following configuration went from Things to the binding configuration:
-
-* use_system_ping: We actually do not recommend to change this new binding configuration.
-  We auto-detect what your system is capable of.
-
 #### General Changes
+
+- The configuration for the Inbox auto-approval (within `services/runtime.cfg`) has changed from `autoapprove:enabled` to `org.eclipse.smarthome.inbox:autoApprove`.
+
+#### Network Binding
+
+The binding has been enhanced with many new features like
+ARP ping, an iOS specific presence detection and correct access rights for DHCP.
+The former "device" Thing has been split into "pingdevice" and
+"servicedevice". The following configuration is now a binding configuration:
+
+* use_system_ping: It is not recommended to change this configuration, but rather rely on the auto-detection.
 
 #### [Keba Binding](http://docs.openhab.org/addons/bindings/keba/readme.html)
 
