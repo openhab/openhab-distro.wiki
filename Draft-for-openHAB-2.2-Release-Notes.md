@@ -77,6 +77,6 @@ The former "device" Thing has been split into "pingdevice" and
 
 * use_system_ping: It is not recommended to change this configuration, but rather rely on the auto-detection.
 
-#### [Keba Binding](http://docs.openhab.org/addons/bindings/keba/readme.html)
+#### Keba Binding
 
-t.b.d.
+As of 2.2 the Keba binding supports all P20 and P30 variations of the Keba EV Charging stations. In doing so the supported Thing type changed from "kecontactp20" to "kecontact", and users should therefore alter their .things definition files
