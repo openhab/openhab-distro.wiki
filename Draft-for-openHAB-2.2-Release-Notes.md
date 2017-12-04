@@ -11,7 +11,25 @@ t.b.d.: What are the major changes in comparison to 2.1, etc.
 
 The following add-ons are newly introduced with the 2.2 release:
 
+
+
+
+<a name="upgrade-process">
+
 ## Upgrade Process
+
+<a name="openhabian">
+
+### openHABian
+
+If you are working with an [openHABian](http://docs.openhab.org/installation/openhabian.html) setup, the upgrade is quite easy. Regardless of if you are currently using the openHAB 2.1 stable release or one of the latest 2.2 SNAPSHOT builds, switching to openHAB 2.2.0 stable is done in just a few steps:
+
+1. Connect to the SSH command line and execute: `sudo openhabian-config`
+2. Select the "Update" option
+3. Wait for the openHABian update to finish, reenter the openHABian configuration tool
+4. Select the "openHAB 2.2.0 stable" option
+
+<a name="package-based-installations">
 
 ### Package-based Installations
 
