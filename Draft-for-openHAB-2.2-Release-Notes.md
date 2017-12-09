@@ -19,7 +19,7 @@ t.b.d.
 ### New Add-ons 
 
 The following add-ons are newly introduced with the 2.2 release:
-
+Weather Underground binding
 
 
 
