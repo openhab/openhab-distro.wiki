@@ -90,6 +90,11 @@ sudo yum install openhab2-addons-legacy-2.2.0
 
 - The configuration for the Inbox auto-approval (within `services/runtime.cfg`) has changed from `autoapprove:enabled` to `org.eclipse.smarthome.inbox:autoApprove`.
 
+##### Rules
+
+- *.rules file are now validated upon startup. Warnings are logged, but won't have any other impact, while files with errors will from now on be ignored by the runtime.
+- `DateTimeType.getCalender()` has been deprecated. The new `DataTimeType.getZonedDateTime()` should be used instead.
+
 #### Running openhab using docker
 
 There are small changes for running openHAB using docker. For both docker and docker-compose you have to pass a parameter to inform docker that it should 'allocate a pseudo-TTY'. The examples have been updated but the short explanation is that `docker run` needs either the `-t` or `--tty` parameter and docker-compose needs configuration format 2.1 and `tty: true`.
