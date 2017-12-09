@@ -6,6 +6,7 @@ Note that the structure isn't yet defined, any suggestions on what sections we s
 ## New and Noteworthy
 
 t.b.d.: What are the major changes in comparison to 2.1, etc.
+Internationalization of some UIs and bindings.
 
 ### Backup Restore scripts for MacOS / Linux
 
