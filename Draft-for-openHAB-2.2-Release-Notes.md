@@ -19,9 +19,23 @@ t.b.d.
 ### New Add-ons 
 
 The following add-ons are newly introduced with the 2.2 release:
-Weather Underground binding
 
+#### 2.x Add-ons
 
+* [Pushbullet Action](http://docs.openhab.org/addons/actions/pushbullet/readme.html)
+* [cm11a Binding](http://docs.openhab.org/addons/bindings/cm11a/readme.html)
+* [DMX Binding](http://docs.openhab.org/addons/bindings/dmx/readme.html)
+* [Jeelink Binding](http://docs.openhab.org/addons/bindings/jeelink/readme.html)
+* [LG webOS Binding](http://docs.openhab.org/addons/bindings/lgwebos/readme.html)
+* [LIRC Binding](http://docs.openhab.org/addons/bindings/lirc/readme.html)
+* [Loxone Binding](http://docs.openhab.org/addons/bindings/loxone/readme.html)
+* [Nest Binding](http://docs.openhab.org/addons/bindings/nest/readme.html)
+* [Plugwise Binding](http://docs.openhab.org/addons/bindings/plugwise/readme.html)
+* [RegoHeatPump Binding](http://docs.openhab.org/addons/bindings/regoheatpump/readme.html)
+* [RotelRa1x Binding](http://docs.openhab.org/addons/bindings/xxx/readme.html)
+* [Serial Button Binding](http://docs.openhab.org/addons/bindings/xxx/readme.html)
+* [WeatherUnderground Binding](http://docs.openhab.org/addons/bindings/weatherunderground/readme.html)
+* Home Builder
 
 <a name="upgrade-process">
 
