@@ -32,8 +32,8 @@ The following add-ons are newly introduced with the 2.2 release:
 * [Nest Binding](http://docs.openhab.org/addons/bindings/nest/readme.html)
 * [Plugwise Binding](http://docs.openhab.org/addons/bindings/plugwise/readme.html)
 * [RegoHeatPump Binding](http://docs.openhab.org/addons/bindings/regoheatpump/readme.html)
-* [RotelRa1x Binding](http://docs.openhab.org/addons/bindings/xxx/readme.html)
-* [Serial Button Binding](http://docs.openhab.org/addons/bindings/xxx/readme.html)
+* [RotelRa1x Binding](http://docs.openhab.org/addons/bindings/rotelra1x/readme.html)
+* [Serial Button Binding](http://docs.openhab.org/addons/bindings/serialbutton/readme.html)
 * [WeatherUnderground Binding](http://docs.openhab.org/addons/bindings/weatherunderground/readme.html)
 * Home Builder
 
