@@ -108,7 +108,7 @@ sudo yum install openhab2-addons-legacy-2.2.0
 ##### Rules
 
 - *.rules file are now validated upon startup. Warnings are logged, but won't have any other impact, while files with errors will from now on be ignored by the runtime.
-- `DateTimeType.getCalender()` has been deprecated. The new `DataTimeType.getZonedDateTime()` should be used instead. In rules `(riseStart.state as DateTimeType).calendar.timeInMillis` can be replaced with `(riseStart.state as DateTimeType).zonedDateTime.toInstant.toEpochMilli` to avoid the validation warning.
+- `DateTimeType.getCalender()` has been deprecated. The new `DataTimeType.getZonedDateTime()` should be used instead. In rules, `(riseStart.state as DateTimeType).calendar.timeInMillis` can be replaced with `(riseStart.state as DateTimeType).zonedDateTime.toInstant.toEpochMilli` to avoid the validation warning.
 
 #### Running openhab using docker
 
