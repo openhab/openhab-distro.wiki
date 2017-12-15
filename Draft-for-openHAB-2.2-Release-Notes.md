@@ -130,3 +130,42 @@ The former "device" Thing has been split into "pingdevice" and
 #### Keba Binding
 
 As of 2.2 the Keba binding supports all P20 and P30 variations of the Keba EV Charging stations. In doing so the supported Thing type changed from "kecontactp20" to "kecontact", and users should therefore alter their .things definition files
+
+## Relevant Changes
+
+### Enhancements to Existing 2.x Add-ons
+
+#### HABPanel
+
+- [#225](https://github.com/openhab/org.openhab.ui.habpanel/pull/225) - Community widget gallery
+- [#210](https://github.com/openhab/org.openhab.ui.habpanel/pull/210) - New Selection widget
+- [#202](https://github.com/openhab/org.openhab.ui.habpanel/pull/202) - Import widgets from a GitHub repository
+- [#233](https://github.com/openhab/org.openhab.ui.habpanel/pull/233) - New openHAB logo and meta tags for iOS Safari
+- [#215](https://github.com/openhab/org.openhab.ui.habpanel/pull/215) - Add header & drawer display options
+- [#207](https://github.com/openhab/org.openhab.ui.habpanel/pull/207) - Item picker: icons for item types
+- [#197](https://github.com/openhab/org.openhab.ui.habpanel/pull/197) - Icon picker: allow custom icons or custom URLs
+- [#204](https://github.com/openhab/org.openhab.ui.habpanel/pull/204) - Experimental: custom widgets on main menu
+- [#216](https://github.com/openhab/org.openhab.ui.habpanel/pull/216) - Experimental: use custom widgets for drawer and headers
+- [#199](https://github.com/openhab/org.openhab.ui.habpanel/pull/199) - Experimental: new dashboard options - mobile mode, row height
+- [#226](https://github.com/openhab/org.openhab.ui.habpanel/pull/226) - Chart widget: Send "Theme" parameter for "default" charts (@hreichert)
+- [#229](https://github.com/openhab/org.openhab.ui.habpanel/pull/229) - Chart widget: Add "Show legend" option for "default" charts (@hreichert)
+- [#205](https://github.com/openhab/org.openhab.ui.habpanel/pull/205) - Frame widget: refresh option
+- [#208](https://github.com/openhab/org.openhab.ui.habpanel/pull/208) - Image widget: accept Image items
+- [#228](https://github.com/openhab/org.openhab.ui.habpanel/pull/228) - Image widget: make the background color configurable (@hypetsch)
+- [#206](https://github.com/openhab/org.openhab.ui.habpanel/pull/206) - Timeline widget: refresh automatically
+
+
+### Bug Fixes on Existing 2.x Add-ons
+
+#### HABPanel
+
+- [#214](https://github.com/openhab/org.openhab.ui.habpanel/pull/214) - Improve the initial rendering of several widgets
+- [#217](https://github.com/openhab/org.openhab.ui.habpanel/pull/217) - Don't wrap long dates in drawer
+- [#195](https://github.com/openhab/org.openhab.ui.habpanel/pull/195) - Dummy widget: use raw state for icon
+- [#227](https://github.com/openhab/org.openhab.ui.habpanel/pull/227) - Frame widget: fix for query strings
+- [#239](https://github.com/openhab/org.openhab.ui.habpanel/pull/239) - Image/frame widgets: autorefresh fixes, optional cache busting
+- [#213](https://github.com/openhab/org.openhab.ui.habpanel/pull/213) - Knob widget: Fix options initialization and improve labels
+- [#220](https://github.com/openhab/org.openhab.ui.habpanel/pull/220) - Selection: Display label of selected choice if provided
+- [#218](https://github.com/openhab/org.openhab.ui.habpanel/pull/218) - Slider widget: display slider even if it has an invalid value
+- [#203](https://github.com/openhab/org.openhab.ui.habpanel/pull/203) - Timeline widget: fill last partition & better tick format for 2M/4M periods
+- [#194](https://github.com/openhab/org.openhab.ui.habpanel/pull/194) - Timeline widget: auto scale tick format
