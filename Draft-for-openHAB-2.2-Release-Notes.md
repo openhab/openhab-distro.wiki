@@ -9,6 +9,7 @@ Note that the structure isn't yet defined, any suggestions on what sections we s
 
 ### Core Runtime
 
+##### Enhancements
  - #[220](https://www.github.com/openhab/openhab-core/issues/220) - Updated to new openHAB logo
  - #[609](https://www.github.com/openhab/openhab-distro/issues/609) - Added home builder to standard package
  - #[507](https://www.github.com/openhab/openhab-distro/issues/507) - Backup and restore scripts for Linux/MacOS
@@ -21,6 +22,26 @@ Note that the structure isn't yet defined, any suggestions on what sections we s
  - #[185](https://www.github.com/openhab/openhab-core/issues/185) - Added support for dashboard links to external services.
  - #[217](https://www.github.com/openhab/openhab-core/issues/217) - Dashboard internationalization
  - #[256](https://www.github.com/openhab/openhab-core/issues/256) - Improved the feature installation logic
+ - #[4291](https://www.github.com/eclipse/smarthome/issues/4291) - Charts Enhancements: Themes, DPI, legend hiding
+ - #[1854](https://www.github.com/eclipse/smarthome/issues/1854) - Added sumSince method in scripts/rules
+ - #[4462](https://www.github.com/eclipse/smarthome/issues/4462) - Enhanced rule interpretation error messages
+ - #[4148](https://www.github.com/eclipse/smarthome/issues/4148) - Exposed a Language Server
+ - #[3930](https://www.github.com/eclipse/smarthome/issues/3930) - Implemented option to choose default network interface
+ - #[4439](https://www.github.com/eclipse/smarthome/issues/4439) - Improved scale transformation service
+ - #[4379](https://www.github.com/eclipse/smarthome/issues/4379) - JsonPath transformation service now complies with the contract
+ - #[3001](https://www.github.com/eclipse/smarthome/issues/3001) - Provided a trigger for thing Online/Offline status in rules.
+ - #[4414](https://www.github.com/eclipse/smarthome/issues/4414) - Redesigned volume icon
+ - #[4197](https://www.github.com/eclipse/smarthome/issues/4197) - TTS voice selection now done using locale matching based on RFC 4647
+##### Bug Fixes
+ - #[4380](https://www.github.com/eclipse/smarthome/issues/4380) - Charts: Explicitly close the image output-stream to avoid resource leaks
+ - #[3752](https://www.github.com/eclipse/smarthome/issues/3752) - Added Composite Jobs for range events if scheduled at same instant
+ - #[4051](https://www.github.com/eclipse/smarthome/issues/4051) - Added support for URIs with user info but no password for the ProxyServlet
+ - #[3855](https://www.github.com/eclipse/smarthome/issues/3855) - Allow JSR223 scripts with same name in different directories
+ - #[2080](https://www.github.com/eclipse/smarthome/issues/2080) - avoid NPE if default TTS cannot be found
+ - #[3795](https://www.github.com/eclipse/smarthome/issues/3795) - Break circle dependencies in GroupItem members
+ - #[4524](https://www.github.com/eclipse/smarthome/issues/4524) - Improved error handling in ChartServlet
+ - #[3832](https://www.github.com/eclipse/smarthome/issues/3832) - Script/rules now gracefully handle null return values
+ - #[1846](https://www.github.com/eclipse/smarthome/issues/1846) - Set correct percent value for Rollershutter item
 
 ### Add-ons 
 
@@ -43,6 +64,32 @@ The following add-ons are newly introduced with the 2.2 release:
 
 The following changes were done on existing add-ons:
 
+#### Paper UI
+
+##### Enhancements
+- #[3782](https://www.github.com/eclipse/smarthome/issues/3782) - Reworked bindings list view & binding detail view
+- #[3755](https://www.github.com/eclipse/smarthome/issues/3755) - Added options for language & regional settings
+- #[4256](https://www.github.com/eclipse/smarthome/issues/4256) - Added time zone configuration option
+- #[4568](https://www.github.com/eclipse/smarthome/issues/4568) - Introduced config option provider for serial ports
+##### Bug Fixes
+- #[3731](https://www.github.com/eclipse/smarthome/issues/3731) - Performance improvements on control page
+- #[4340](https://www.github.com/eclipse/smarthome/issues/4340) - Added rollershutter group type
+- #[4120](https://www.github.com/eclipse/smarthome/issues/4120) - Allow negative integer input for parameters with default pattern
+- #[3968](https://www.github.com/eclipse/smarthome/issues/3968) - Prevent duplicate things during digest cycle
+
+#### Basic UI
+
+##### Enhancements
+- #[4336](https://www.github.com/eclipse/smarthome/issues/4336) -  Use chart themes in UI themes
+ - #[4338](https://www.github.com/eclipse/smarthome/issues/4338) - Internationalization support
+ - #[4386](https://www.github.com/eclipse/smarthome/issues/4386) - Support for HTTP live streams
+##### Bug Fixes
+
+#### Classic UI
+
+##### Enhancements
+##### Bug Fixes
+
 #### HABPanel
 
 ##### Enhancements
@@ -62,7 +109,6 @@ The following changes were done on existing add-ons:
 - [#208](https://github.com/openhab/org.openhab.ui.habpanel/pull/208) - Image widget: accept Image items
 - [#228](https://github.com/openhab/org.openhab.ui.habpanel/pull/228) - Image widget: make the background color configurable
 - [#206](https://github.com/openhab/org.openhab.ui.habpanel/pull/206) - Timeline widget: refresh automatically
-
 ##### Bug Fixes
 - [#214](https://github.com/openhab/org.openhab.ui.habpanel/pull/214) - Improve the initial rendering of several widgets
 - [#217](https://github.com/openhab/org.openhab.ui.habpanel/pull/217) - Don't wrap long dates in drawer
