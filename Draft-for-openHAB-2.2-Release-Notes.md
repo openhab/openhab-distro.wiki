@@ -1,8 +1,6 @@
 This page is meant for all openHAB contributors to aggregate all relevant information for the next official release.
 The official release notes will then take the content of this page as the main input.
 
-Note that the structure isn't yet defined, any suggestions on what sections we should have here are welcome.
-
 ## New and Noteworthy
 
 ## Relevant Changes
@@ -84,11 +82,10 @@ The following changes were done on existing add-ons:
  - #[4338](https://www.github.com/eclipse/smarthome/issues/4338) - Internationalization support
  - #[4386](https://www.github.com/eclipse/smarthome/issues/4386) - Support for HTTP live streams
 ##### Bug Fixes
-
-#### Classic UI
-
-##### Enhancements
-##### Bug Fixes
+ - #[3749](https://www.github.com/eclipse/smarthome/issues/3749) - Escape HTML characters
+ - #[4534](https://www.github.com/eclipse/smarthome/issues/4534) - Fixed refresh of hidden/visible image/chart
+ - #[3958](https://www.github.com/eclipse/smarthome/issues/3958) - Set widget value regardless of whether or not visibility has changed
+ - #[3846](https://www.github.com/eclipse/smarthome/issues/3846) - Reload page if sitemap has been changed
 
 #### HABPanel
 
@@ -121,6 +118,56 @@ The following changes were done on existing add-ons:
 - [#203](https://github.com/openhab/org.openhab.ui.habpanel/pull/203) - Timeline widget: fill last partition & better tick format for 2M/4M periods
 - [#194](https://github.com/openhab/org.openhab.ui.habpanel/pull/194) - Timeline widget: auto scale tick format
 
+#### Astro Binding
+
+##### Enhancements
+ - #[3725](https://www.github.com/eclipse/smarthome/issues/3725) - Background discovery for location changes
+##### Bug Fixes
+ - #[3807](https://www.github.com/eclipse/smarthome/issues/3807) -  Fixed invalid event creation
+ - #[3811](https://www.github.com/eclipse/smarthome/issues/3811) -  Tidied up set of scheduled futures
+ - #[4061](https://www.github.com/eclipse/smarthome/issues/4061) - Fixed applying earliest and latest config on channel
+ - #[4131](https://www.github.com/eclipse/smarthome/issues/4131) - Schedule Jobs 30sec after midnight to ensure to be on the next…
+ - #[4158](https://www.github.com/eclipse/smarthome/issues/4158) - Fixed sun phase calculation 
+ - #[4437](https://www.github.com/eclipse/smarthome/issues/4437) - Use float formatting instead of int for distances on channels
+ - #[3746](https://www.github.com/eclipse/smarthome/issues/3746) - Synchronous execution of Astro Startup Jobs
+
+#### LIFX Binding
+
+##### Enhancements
+- #[4231](https://www.github.com/eclipse/smarthome/issues/4231) - Added optional host configuration parameter
+- #[4448](https://www.github.com/eclipse/smarthome/issues/4448) - Updated supported products
+- #[3816](https://www.github.com/eclipse/smarthome/issues/3816) - Update ThingStatus at most once a second
+- #[3324](https://www.github.com/eclipse/smarthome/issues/3324) - Added further LIFX properties
+##### Bug Fixes
+ - #[3772](https://www.github.com/eclipse/smarthome/issues/3772) - Fixed powerOnBrightness is ignored when empty in the things file
+
+#### Sonos Binding
+
+##### Enhancements
+ - #[4429](https://www.github.com/eclipse/smarthome/issues/4429) - Added support for Sonos One player
+ - #[3740](https://www.github.com/eclipse/smarthome/issues/3740) - Added new channel clearqueue
+ - #[3800](https://www.github.com/eclipse/smarthome/issues/3800) - Added state description on few channels
+ - #[3940](https://www.github.com/eclipse/smarthome/issues/3940) - Handle Google Play Music radio
+ - #[4229](https://www.github.com/eclipse/smarthome/issues/4229) - Play TuneIn by a station id
+ - #[3964](https://www.github.com/eclipse/smarthome/issues/3964) - Added further properties
+##### Bug Fixes
+ - #[3883](https://www.github.com/eclipse/smarthome/issues/3883) - Fixed bug with notification timeout handling
+ - #[4415](https://www.github.com/eclipse/smarthome/issues/4415) - Fixed discovery for old Sonos ZP80 and ZP100
+ - #[4500](https://www.github.com/eclipse/smarthome/issues/4500) - Optimized cover art download
+ - #[3808](https://www.github.com/eclipse/smarthome/issues/3808) - Improved notification timeout handling
+ 
+#### TRADFRI Binding
+
+##### Enhancements
+ - #[4271](https://www.github.com/eclipse/smarthome/issues/4271) -  Added support for RGB bulbs
+ - #[4366](https://www.github.com/eclipse/smarthome/issues/4366) -  Added FLOALT panels
+ - #[4373](https://www.github.com/eclipse/smarthome/issues/4373) -  Added support for remote controller and motion sensor devices
+##### Bug Fixes
+ - #[3895](https://www.github.com/eclipse/smarthome/issues/3895) -  Avoid NPE while handling INCREASE/DECREASE commands
+ - #[4351](https://www.github.com/eclipse/smarthome/issues/4351) -  Fixed bug in color space conversion
+ - #[4344](https://www.github.com/eclipse/smarthome/issues/4344) -  Fixed color light bug when brightness is less than 2%
+- #[4530](https://www.github.com/eclipse/smarthome/issues/4530) - various lifecycle improvements and fixes
+ 
 <a name="upgrade-process">
 
 ## Upgrade Process
