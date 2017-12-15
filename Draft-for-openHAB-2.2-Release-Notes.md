@@ -9,8 +9,18 @@ Note that the structure isn't yet defined, any suggestions on what sections we s
 
 ### Core Runtime
 
-- Backup Restore scripts for MacOS / Linux
-- CLI for package based installations (apt/yum)
+ - #[220](https://www.github.com/openhab/openhab-core/issues/220) - Updated to new openHAB logo
+ - #[609](https://www.github.com/openhab/openhab-distro/issues/609) - Added home builder to standard package
+ - #[507](https://www.github.com/openhab/openhab-distro/issues/507) - Backup and restore scripts for Linux/MacOS
+ - #[512](https://www.github.com/openhab/openhab-distro/issues/512) - Backup script for Windows
+ - #[593](https://www.github.com/openhab/openhab-distro/issues/593) - Formatted the demo / example files
+ - #[594](https://www.github.com/openhab/openhab-distro/issues/594) - Increased thread pool sizes
+ - #[608](https://www.github.com/openhab/openhab-distro/issues/608) - Reduced scan frequency of FileInstall and increased its start level
+ - #[473](https://www.github.com/openhab/openhab-distro/issues/473) - Upgrade script for Windows
+ - #[570](https://www.github.com/openhab/openhab-distro/issues/570) - Upgrade to Karaf 4.1.3 and Jetty 9.3.22
+ - #[185](https://www.github.com/openhab/openhab-core/issues/185) - Added support for dashboard links to external services.
+ - #[217](https://www.github.com/openhab/openhab-core/issues/217) - Dashboard internationalization
+ - #[256](https://www.github.com/openhab/openhab-core/issues/256) - Improved the feature installation logic
 
 ### Add-ons 
 
@@ -35,7 +45,7 @@ The following changes were done on existing add-ons:
 
 #### HABPanel
 
-Enhancements:
+##### Enhancements
 - [#225](https://github.com/openhab/org.openhab.ui.habpanel/pull/225) - Community widget gallery
 - [#210](https://github.com/openhab/org.openhab.ui.habpanel/pull/210) - New Selection widget
 - [#202](https://github.com/openhab/org.openhab.ui.habpanel/pull/202) - Import widgets from a GitHub repository
@@ -46,14 +56,14 @@ Enhancements:
 - [#204](https://github.com/openhab/org.openhab.ui.habpanel/pull/204) - Experimental: custom widgets on main menu
 - [#216](https://github.com/openhab/org.openhab.ui.habpanel/pull/216) - Experimental: use custom widgets for drawer and headers
 - [#199](https://github.com/openhab/org.openhab.ui.habpanel/pull/199) - Experimental: new dashboard options - mobile mode, row height
-- [#226](https://github.com/openhab/org.openhab.ui.habpanel/pull/226) - Chart widget: Send "Theme" parameter for "default" charts (@hreichert)
-- [#229](https://github.com/openhab/org.openhab.ui.habpanel/pull/229) - Chart widget: Add "Show legend" option for "default" charts (@hreichert)
+- [#226](https://github.com/openhab/org.openhab.ui.habpanel/pull/226) - Chart widget: Send "Theme" parameter for "default" charts
+- [#229](https://github.com/openhab/org.openhab.ui.habpanel/pull/229) - Chart widget: Add "Show legend" option for "default" charts
 - [#205](https://github.com/openhab/org.openhab.ui.habpanel/pull/205) - Frame widget: refresh option
 - [#208](https://github.com/openhab/org.openhab.ui.habpanel/pull/208) - Image widget: accept Image items
-- [#228](https://github.com/openhab/org.openhab.ui.habpanel/pull/228) - Image widget: make the background color configurable (@hypetsch)
+- [#228](https://github.com/openhab/org.openhab.ui.habpanel/pull/228) - Image widget: make the background color configurable
 - [#206](https://github.com/openhab/org.openhab.ui.habpanel/pull/206) - Timeline widget: refresh automatically
 
-Bug Fixes:
+##### Bug Fixes
 - [#214](https://github.com/openhab/org.openhab.ui.habpanel/pull/214) - Improve the initial rendering of several widgets
 - [#217](https://github.com/openhab/org.openhab.ui.habpanel/pull/217) - Don't wrap long dates in drawer
 - [#195](https://github.com/openhab/org.openhab.ui.habpanel/pull/195) - Dummy widget: use raw state for icon
