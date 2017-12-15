@@ -1,9 +1,15 @@
-This page is meant for all openHAB contributors to aggregate all relevant information for the next official release.
-The official release notes will then take the content of this page as the main input.
-
 ## New and Noteworthy
 
+The openHAB 2.2 release contains many new features, enhancements and bug fixes, both for the core runtime and for many add-ons. You can find the most relevant ones listed in detail below.
+
+* Notes about the [Core runtime](#core-runtime)
+* Notes about the [Add-ons](#addons)
+* Upgrade Process for [openHABian](#openhabian), [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
+* [Breaking Changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade) that require manual interaction after the upgrade]
+
 ## Relevant Changes
+
+<a name="core-runtime">
 
 ### Core Runtime
 
@@ -40,6 +46,8 @@ The official release notes will then take the content of this page as the main i
  - #[4524](https://www.github.com/eclipse/smarthome/issues/4524) - Improved error handling in ChartServlet
  - #[3832](https://www.github.com/eclipse/smarthome/issues/3832) - Script/rules now gracefully handle null return values
  - #[1846](https://www.github.com/eclipse/smarthome/issues/1846) - Set correct percent value for Rollershutter item
+
+<a name="addons">
 
 ### Add-ons 
 
