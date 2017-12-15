@@ -226,7 +226,7 @@ If the above is correct, then simply upgrade using your systems package manager 
 sudo yum update
 ```
 
-Alternatively, you can force apt to install 2.2.0 and it's optional addons with:
+Alternatively, you can force apt to install 2.2.0 and its optional addons with:
 
 ```sh
 sudo yum install openhab2-2.2.0
@@ -237,6 +237,8 @@ sudo yum install openhab2-addons-legacy-2.2.0
 ```
 
 ### Manual Installations
+
+t.b.d.
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
