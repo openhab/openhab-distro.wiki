@@ -56,6 +56,7 @@ The following add-ons are newly introduced with the 2.2 release:
 * [Pushbullet Action](http://docs.openhab.org/addons/actions/pushbullet/readme.html)
 * [cm11a Binding](http://docs.openhab.org/addons/bindings/cm11a/readme.html)
 * [DMX Binding](http://docs.openhab.org/addons/bindings/dmx/readme.html)
+* [iCloud Binding] (http://docs.openhab.org/addons/bindings/icloud/readme.html)
 * [Jeelink Binding](http://docs.openhab.org/addons/bindings/jeelink/readme.html)
 * [LG webOS Binding](http://docs.openhab.org/addons/bindings/lgwebos/readme.html)
 * [LIRC Binding](http://docs.openhab.org/addons/bindings/lirc/readme.html)
