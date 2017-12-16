@@ -1,11 +1,16 @@
 ## New and Noteworthy
 
-The openHAB 2.2 release contains many new features, enhancements and bug fixes, both for the core runtime and for many add-ons. You can find the most relevant ones listed in detail below.
+The openHAB 2.2 release contains many new features, enhancements and bug fixes, both for the core runtime and for many add-ons.
+You can find the most relevant ones listed in detail below.
+Besides many interesting [new bindings](#addons) (e.g. integration to Loxone, LG TVs and iCloud), there are many exciting tools around setup and administration: The new [Home Builder interface](https://docs.openhab.org/configuration/homebuilder.html) enables newbies to easily generate initial item and sitemap files to start from. All textual configuration is as comfortable as never before through the [VS Code Extension](https://docs.openhab.org/configuration/editors.html#openhab-vscode), which now supports syntax checking, content assist and a lot more and which is now the official replacement of the previous "Designer".
+Last but not least, there are now backup, restore and update scripts available for Linux, MacOS and Windows likewise.
+
+##### Quick links:
 
 * Notes about the [Core runtime](#core-runtime)
 * Notes about the [Add-ons](#addons)
 * Upgrade Process for [openHABian](#openhabian), [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
-* [Breaking Changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade) that require manual interaction after the upgrade]
+* [Breaking Changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade) that require manual interaction after the upgrade.
 
 ## Relevant Changes
 
