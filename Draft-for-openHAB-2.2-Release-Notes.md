@@ -103,26 +103,31 @@ The following changes were done on existing add-ons:
 - [#202](https://github.com/openhab/org.openhab.ui.habpanel/pull/202) - Import widgets from a GitHub repository
 - [#233](https://github.com/openhab/org.openhab.ui.habpanel/pull/233) - New openHAB logo and meta tags for iOS Safari
 - [#215](https://github.com/openhab/org.openhab.ui.habpanel/pull/215) - Add header & drawer display options
+- [#251](https://github.com/openhab/org.openhab.ui.habpanel/pull/251) - Include all data in raw local panel configuration editor
 - [#207](https://github.com/openhab/org.openhab.ui.habpanel/pull/207) - Item picker: icons for item types
 - [#197](https://github.com/openhab/org.openhab.ui.habpanel/pull/197) - Icon picker: allow custom icons or custom URLs
-- [#204](https://github.com/openhab/org.openhab.ui.habpanel/pull/204) - Experimental: custom widgets on main menu
-- [#216](https://github.com/openhab/org.openhab.ui.habpanel/pull/216) - Experimental: use custom widgets for drawer and headers
+- [#204](https://github.com/openhab/org.openhab.ui.habpanel/pull/204) - Experimental: custom widgets for main menu tile
+- [#216](https://github.com/openhab/org.openhab.ui.habpanel/pull/216) - Experimental: custom widgets for drawer and headers
+- [#250](https://github.com/openhab/org.openhab.ui.habpanel/pull/250) - Experimental: option to hide dashboard from side drawer menu
 - [#199](https://github.com/openhab/org.openhab.ui.habpanel/pull/199) - Experimental: new dashboard options - mobile mode, row height
-- [#226](https://github.com/openhab/org.openhab.ui.habpanel/pull/226) - Chart widget: Send "Theme" parameter for "default" charts
-- [#229](https://github.com/openhab/org.openhab.ui.habpanel/pull/229) - Chart widget: Add "Show legend" option for "default" charts
+- [#226](https://github.com/openhab/org.openhab.ui.habpanel/pull/226) - Chart widget: send "Theme" parameter for "default" charts
+- [#229](https://github.com/openhab/org.openhab.ui.habpanel/pull/229) - Chart widget: add "Show legend" option for "default" charts
 - [#205](https://github.com/openhab/org.openhab.ui.habpanel/pull/205) - Frame widget: refresh option
 - [#208](https://github.com/openhab/org.openhab.ui.habpanel/pull/208) - Image widget: accept Image items
 - [#228](https://github.com/openhab/org.openhab.ui.habpanel/pull/228) - Image widget: make the background color configurable
 - [#206](https://github.com/openhab/org.openhab.ui.habpanel/pull/206) - Timeline widget: refresh automatically
 ##### Bug Fixes
 - [#214](https://github.com/openhab/org.openhab.ui.habpanel/pull/214) - Improve the initial rendering of several widgets
+- [#250](https://github.com/openhab/org.openhab.ui.habpanel/pull/250) - Improve the dashboard settings saving mechanism
 - [#217](https://github.com/openhab/org.openhab.ui.habpanel/pull/217) - Don't wrap long dates in drawer
 - [#195](https://github.com/openhab/org.openhab.ui.habpanel/pull/195) - Dummy widget: use raw state for icon
 - [#227](https://github.com/openhab/org.openhab.ui.habpanel/pull/227) - Frame widget: fix for query strings
 - [#239](https://github.com/openhab/org.openhab.ui.habpanel/pull/239) - Image/frame widgets: autorefresh fixes, optional cache busting
-- [#213](https://github.com/openhab/org.openhab.ui.habpanel/pull/213) - Knob widget: Fix options initialization and improve labels
-- [#220](https://github.com/openhab/org.openhab.ui.habpanel/pull/220) - Selection: Display label of selected choice if provided
+- [#213](https://github.com/openhab/org.openhab.ui.habpanel/pull/213) - Knob widget: fix options initialization and improve labels
+- [#249](https://github.com/openhab/org.openhab.ui.habpanel/pull/249) - Knob widget: fix range settings and default text color
+- [#220](https://github.com/openhab/org.openhab.ui.habpanel/pull/220) - Selection widget: display label of selected choice if provided
 - [#218](https://github.com/openhab/org.openhab.ui.habpanel/pull/218) - Slider widget: display slider even if it has an invalid value
+- [#248](https://github.com/openhab/org.openhab.ui.habpanel/pull/248) - Template widget: refresh upon modal rendered
 - [#203](https://github.com/openhab/org.openhab.ui.habpanel/pull/203) - Timeline widget: fill last partition & better tick format for 2M/4M periods
 - [#194](https://github.com/openhab/org.openhab.ui.habpanel/pull/194) - Timeline widget: auto scale tick format
 
