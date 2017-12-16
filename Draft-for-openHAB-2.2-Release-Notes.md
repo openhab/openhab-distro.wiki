@@ -14,38 +14,38 @@ The openHAB 2.2 release contains many new features, enhancements and bug fixes, 
 ### Core Runtime
 
 ##### Enhancements
- - #[220](https://www.github.com/openhab/openhab-core/issues/220) - Updated to new openHAB logo
- - #[609](https://www.github.com/openhab/openhab-distro/issues/609) - Added home builder to standard package
- - #[507](https://www.github.com/openhab/openhab-distro/issues/507) - Backup and restore scripts for Linux/MacOS
- - #[512](https://www.github.com/openhab/openhab-distro/issues/512) - Backup script for Windows
- - #[593](https://www.github.com/openhab/openhab-distro/issues/593) - Formatted the demo / example files
- - #[594](https://www.github.com/openhab/openhab-distro/issues/594) - Increased thread pool sizes
- - #[608](https://www.github.com/openhab/openhab-distro/issues/608) - Reduced scan frequency of FileInstall and increased its start level
- - #[473](https://www.github.com/openhab/openhab-distro/issues/473) - Upgrade script for Windows
- - #[570](https://www.github.com/openhab/openhab-distro/issues/570) - Upgrade to Karaf 4.1.3 and Jetty 9.3.22
- - #[185](https://www.github.com/openhab/openhab-core/issues/185) - Added support for dashboard links to external services.
- - #[217](https://www.github.com/openhab/openhab-core/issues/217) - Dashboard internationalization
- - #[256](https://www.github.com/openhab/openhab-core/issues/256) - Improved the feature installation logic
- - #[4291](https://www.github.com/eclipse/smarthome/issues/4291) - Charts Enhancements: Themes, DPI, legend hiding
- - #[1854](https://www.github.com/eclipse/smarthome/issues/1854) - Added sumSince method in scripts/rules
- - #[4462](https://www.github.com/eclipse/smarthome/issues/4462) - Enhanced rule interpretation error messages
- - #[4148](https://www.github.com/eclipse/smarthome/issues/4148) - Exposed a Language Server
- - #[3930](https://www.github.com/eclipse/smarthome/issues/3930) - Implemented option to choose default network interface
- - #[4439](https://www.github.com/eclipse/smarthome/issues/4439) - Improved scale transformation service
- - #[4379](https://www.github.com/eclipse/smarthome/issues/4379) - JsonPath transformation service now complies with the contract
- - #[3001](https://www.github.com/eclipse/smarthome/issues/3001) - Provided a trigger for thing Online/Offline status in rules.
- - #[4414](https://www.github.com/eclipse/smarthome/issues/4414) - Redesigned volume icon
- - #[4197](https://www.github.com/eclipse/smarthome/issues/4197) - TTS voice selection now done using locale matching based on RFC 4647
+ - [#220](https://www.github.com/openhab/openhab-core/issues/220) - Updated to new openHAB logo
+ - [#609](https://www.github.com/openhab/openhab-distro/issues/609) - Added home builder to standard package
+ - [#507](https://www.github.com/openhab/openhab-distro/issues/507) - Backup and restore scripts for Linux/MacOS
+ - [#512](https://www.github.com/openhab/openhab-distro/issues/512) - Backup script for Windows
+ - [#593](https://www.github.com/openhab/openhab-distro/issues/593) - Formatted the demo / example files
+ - [#594](https://www.github.com/openhab/openhab-distro/issues/594) - Increased thread pool sizes
+ - [#608](https://www.github.com/openhab/openhab-distro/issues/608) - Reduced scan frequency of FileInstall and increased its start level
+ - [#473](https://www.github.com/openhab/openhab-distro/issues/473) - Upgrade script for Windows
+ - [#570](https://www.github.com/openhab/openhab-distro/issues/570) - Upgrade to Karaf 4.1.3 and Jetty 9.3.22
+ - [#185](https://www.github.com/openhab/openhab-core/issues/185) - Added support for dashboard links to external services.
+ - [#217](https://www.github.com/openhab/openhab-core/issues/217) - Dashboard internationalization
+ - [#256](https://www.github.com/openhab/openhab-core/issues/256) - Improved the feature installation logic
+ - [#4291](https://www.github.com/eclipse/smarthome/issues/4291) - Charts Enhancements: Themes, DPI, legend hiding
+ - [#1854](https://www.github.com/eclipse/smarthome/issues/1854) - Added sumSince method in scripts/rules
+ - [#4462](https://www.github.com/eclipse/smarthome/issues/4462) - Enhanced rule interpretation error messages
+ - [#4148](https://www.github.com/eclipse/smarthome/issues/4148) - Exposed a Language Server
+ - [#3930](https://www.github.com/eclipse/smarthome/issues/3930) - Implemented option to choose default network interface
+ - [#4439](https://www.github.com/eclipse/smarthome/issues/4439) - Improved scale transformation service
+ - [#4379](https://www.github.com/eclipse/smarthome/issues/4379) - JsonPath transformation service now complies with the contract
+ - [#3001](https://www.github.com/eclipse/smarthome/issues/3001) - Provided a trigger for thing Online/Offline status in rules.
+ - [#4414](https://www.github.com/eclipse/smarthome/issues/4414) - Redesigned volume icon
+ - [#4197](https://www.github.com/eclipse/smarthome/issues/4197) - TTS voice selection now done using locale matching based on RFC 4647
 ##### Bug Fixes
- - #[4380](https://www.github.com/eclipse/smarthome/issues/4380) - Charts: Explicitly close the image output-stream to avoid resource leaks
- - #[3752](https://www.github.com/eclipse/smarthome/issues/3752) - Added Composite Jobs for range events if scheduled at same instant
- - #[4051](https://www.github.com/eclipse/smarthome/issues/4051) - Added support for URIs with user info but no password for the ProxyServlet
- - #[3855](https://www.github.com/eclipse/smarthome/issues/3855) - Allow JSR223 scripts with same name in different directories
- - #[2080](https://www.github.com/eclipse/smarthome/issues/2080) - avoid NPE if default TTS cannot be found
- - #[3795](https://www.github.com/eclipse/smarthome/issues/3795) - Break circle dependencies in GroupItem members
- - #[4524](https://www.github.com/eclipse/smarthome/issues/4524) - Improved error handling in ChartServlet
- - #[3832](https://www.github.com/eclipse/smarthome/issues/3832) - Script/rules now gracefully handle null return values
- - #[1846](https://www.github.com/eclipse/smarthome/issues/1846) - Set correct percent value for Rollershutter item
+ - [#4380](https://www.github.com/eclipse/smarthome/issues/4380) - Charts: Explicitly close the image output-stream to avoid resource leaks
+ - [#3752](https://www.github.com/eclipse/smarthome/issues/3752) - Added Composite Jobs for range events if scheduled at same instant
+ - [#4051](https://www.github.com/eclipse/smarthome/issues/4051) - Added support for URIs with user info but no password for the ProxyServlet
+ - [#3855](https://www.github.com/eclipse/smarthome/issues/3855) - Allow JSR223 scripts with same name in different directories
+ - [#2080](https://www.github.com/eclipse/smarthome/issues/2080) - avoid NPE if default TTS cannot be found
+ - [#3795](https://www.github.com/eclipse/smarthome/issues/3795) - Break circle dependencies in GroupItem members
+ - [#4524](https://www.github.com/eclipse/smarthome/issues/4524) - Improved error handling in ChartServlet
+ - [#3832](https://www.github.com/eclipse/smarthome/issues/3832) - Script/rules now gracefully handle null return values
+ - [#1846](https://www.github.com/eclipse/smarthome/issues/1846) - Set correct percent value for Rollershutter item
 
 <a name="addons">
 
@@ -74,27 +74,27 @@ The following changes were done on existing add-ons:
 #### Paper UI
 
 ##### Enhancements
-- #[3782](https://www.github.com/eclipse/smarthome/issues/3782) - Reworked bindings list view & binding detail view
-- #[3755](https://www.github.com/eclipse/smarthome/issues/3755) - Added options for language & regional settings
-- #[4256](https://www.github.com/eclipse/smarthome/issues/4256) - Added time zone configuration option
-- #[4568](https://www.github.com/eclipse/smarthome/issues/4568) - Introduced config option provider for serial ports
+- [#3782](https://www.github.com/eclipse/smarthome/issues/3782) - Reworked bindings list view & binding detail view
+- [#3755](https://www.github.com/eclipse/smarthome/issues/3755) - Added options for language & regional settings
+- [#4256](https://www.github.com/eclipse/smarthome/issues/4256) - Added time zone configuration option
+- [#4568](https://www.github.com/eclipse/smarthome/issues/4568) - Introduced config option provider for serial ports
 ##### Bug Fixes
-- #[3731](https://www.github.com/eclipse/smarthome/issues/3731) - Performance improvements on control page
-- #[4340](https://www.github.com/eclipse/smarthome/issues/4340) - Added rollershutter group type
-- #[4120](https://www.github.com/eclipse/smarthome/issues/4120) - Allow negative integer input for parameters with default pattern
-- #[3968](https://www.github.com/eclipse/smarthome/issues/3968) - Prevent duplicate things during digest cycle
+- [#3731](https://www.github.com/eclipse/smarthome/issues/3731) - Performance improvements on control page
+- [#4340](https://www.github.com/eclipse/smarthome/issues/4340) - Added rollershutter group type
+- [#4120](https://www.github.com/eclipse/smarthome/issues/4120) - Allow negative integer input for parameters with default pattern
+- [#3968](https://www.github.com/eclipse/smarthome/issues/3968) - Prevent duplicate things during digest cycle
 
 #### Basic UI
 
 ##### Enhancements
-- #[4336](https://www.github.com/eclipse/smarthome/issues/4336) -  Use chart themes in UI themes
- - #[4338](https://www.github.com/eclipse/smarthome/issues/4338) - Internationalization support
- - #[4386](https://www.github.com/eclipse/smarthome/issues/4386) - Support for HTTP live streams
+- [#4336](https://www.github.com/eclipse/smarthome/issues/4336) -  Use chart themes in UI themes
+ - [#4338](https://www.github.com/eclipse/smarthome/issues/4338) - Internationalization support
+ - [#4386](https://www.github.com/eclipse/smarthome/issues/4386) - Support for HTTP live streams
 ##### Bug Fixes
- - #[3749](https://www.github.com/eclipse/smarthome/issues/3749) - Escape HTML characters
- - #[4534](https://www.github.com/eclipse/smarthome/issues/4534) - Fixed refresh of hidden/visible image/chart
- - #[3958](https://www.github.com/eclipse/smarthome/issues/3958) - Set widget value regardless of whether or not visibility has changed
- - #[3846](https://www.github.com/eclipse/smarthome/issues/3846) - Reload page if sitemap has been changed
+ - [#3749](https://www.github.com/eclipse/smarthome/issues/3749) - Escape HTML characters
+ - [#4534](https://www.github.com/eclipse/smarthome/issues/4534) - Fixed refresh of hidden/visible image/chart
+ - [#3958](https://www.github.com/eclipse/smarthome/issues/3958) - Set widget value regardless of whether or not visibility has changed
+ - [#3846](https://www.github.com/eclipse/smarthome/issues/3846) - Reload page if sitemap has been changed
 
 #### HABPanel
 
@@ -135,52 +135,52 @@ The following changes were done on existing add-ons:
 #### Astro Binding
 
 ##### Enhancements
- - #[3725](https://www.github.com/eclipse/smarthome/issues/3725) - Background discovery for location changes
+ - [#3725](https://www.github.com/eclipse/smarthome/issues/3725) - Background discovery for location changes
 ##### Bug Fixes
- - #[3807](https://www.github.com/eclipse/smarthome/issues/3807) -  Fixed invalid event creation
- - #[3811](https://www.github.com/eclipse/smarthome/issues/3811) -  Tidied up set of scheduled futures
- - #[4061](https://www.github.com/eclipse/smarthome/issues/4061) - Fixed applying earliest and latest config on channel
- - #[4131](https://www.github.com/eclipse/smarthome/issues/4131) - Schedule Jobs 30sec after midnight to ensure to be on the next…
- - #[4158](https://www.github.com/eclipse/smarthome/issues/4158) - Fixed sun phase calculation 
- - #[4437](https://www.github.com/eclipse/smarthome/issues/4437) - Use float formatting instead of int for distances on channels
- - #[3746](https://www.github.com/eclipse/smarthome/issues/3746) - Synchronous execution of Astro Startup Jobs
+ - [#3807](https://www.github.com/eclipse/smarthome/issues/3807) -  Fixed invalid event creation
+ - [#3811](https://www.github.com/eclipse/smarthome/issues/3811) -  Tidied up set of scheduled futures
+ - [#4061](https://www.github.com/eclipse/smarthome/issues/4061) - Fixed applying earliest and latest config on channel
+ - [#4131](https://www.github.com/eclipse/smarthome/issues/4131) - Schedule Jobs 30sec after midnight to ensure to be on the next…
+ - [#4158](https://www.github.com/eclipse/smarthome/issues/4158) - Fixed sun phase calculation 
+ - [#4437](https://www.github.com/eclipse/smarthome/issues/4437) - Use float formatting instead of int for distances on channels
+ - [#3746](https://www.github.com/eclipse/smarthome/issues/3746) - Synchronous execution of Astro Startup Jobs
 
 #### LIFX Binding
 
 ##### Enhancements
-- #[4231](https://www.github.com/eclipse/smarthome/issues/4231) - Added optional host configuration parameter
-- #[4448](https://www.github.com/eclipse/smarthome/issues/4448) - Updated supported products
-- #[3816](https://www.github.com/eclipse/smarthome/issues/3816) - Update ThingStatus at most once a second
-- #[3324](https://www.github.com/eclipse/smarthome/issues/3324) - Added further LIFX properties
+- [#4231](https://www.github.com/eclipse/smarthome/issues/4231) - Added optional host configuration parameter
+- [#4448](https://www.github.com/eclipse/smarthome/issues/4448) - Updated supported products
+- [#3816](https://www.github.com/eclipse/smarthome/issues/3816) - Update ThingStatus at most once a second
+- [#3324](https://www.github.com/eclipse/smarthome/issues/3324) - Added further LIFX properties
 ##### Bug Fixes
- - #[3772](https://www.github.com/eclipse/smarthome/issues/3772) - Fixed powerOnBrightness is ignored when empty in the things file
+ - [#3772](https://www.github.com/eclipse/smarthome/issues/3772) - Fixed powerOnBrightness is ignored when empty in the things file
 
 #### Sonos Binding
 
 ##### Enhancements
- - #[4429](https://www.github.com/eclipse/smarthome/issues/4429) - Added support for Sonos One player
- - #[3740](https://www.github.com/eclipse/smarthome/issues/3740) - Added new channel clearqueue
- - #[3800](https://www.github.com/eclipse/smarthome/issues/3800) - Added state description on few channels
- - #[3940](https://www.github.com/eclipse/smarthome/issues/3940) - Handle Google Play Music radio
- - #[4229](https://www.github.com/eclipse/smarthome/issues/4229) - Play TuneIn by a station id
- - #[3964](https://www.github.com/eclipse/smarthome/issues/3964) - Added further properties
+ - [#4429](https://www.github.com/eclipse/smarthome/issues/4429) - Added support for Sonos One player
+ - [#3740](https://www.github.com/eclipse/smarthome/issues/3740) - Added new channel clearqueue
+ - [#3800](https://www.github.com/eclipse/smarthome/issues/3800) - Added state description on few channels
+ - [#3940](https://www.github.com/eclipse/smarthome/issues/3940) - Handle Google Play Music radio
+ - [#4229](https://www.github.com/eclipse/smarthome/issues/4229) - Play TuneIn by a station id
+ - [#3964](https://www.github.com/eclipse/smarthome/issues/3964) - Added further properties
 ##### Bug Fixes
- - #[3883](https://www.github.com/eclipse/smarthome/issues/3883) - Fixed bug with notification timeout handling
- - #[4415](https://www.github.com/eclipse/smarthome/issues/4415) - Fixed discovery for old Sonos ZP80 and ZP100
- - #[4500](https://www.github.com/eclipse/smarthome/issues/4500) - Optimized cover art download
- - #[3808](https://www.github.com/eclipse/smarthome/issues/3808) - Improved notification timeout handling
+ - [#3883](https://www.github.com/eclipse/smarthome/issues/3883) - Fixed bug with notification timeout handling
+ - [#4415](https://www.github.com/eclipse/smarthome/issues/4415) - Fixed discovery for old Sonos ZP80 and ZP100
+ - [#4500](https://www.github.com/eclipse/smarthome/issues/4500) - Optimized cover art download
+ - [#3808](https://www.github.com/eclipse/smarthome/issues/3808) - Improved notification timeout handling
  
 #### TRADFRI Binding
 
 ##### Enhancements
- - #[4271](https://www.github.com/eclipse/smarthome/issues/4271) -  Added support for RGB bulbs
- - #[4366](https://www.github.com/eclipse/smarthome/issues/4366) -  Added FLOALT panels
- - #[4373](https://www.github.com/eclipse/smarthome/issues/4373) -  Added support for remote controller and motion sensor devices
+ - [#4271](https://www.github.com/eclipse/smarthome/issues/4271) -  Added support for RGB bulbs
+ - [#4366](https://www.github.com/eclipse/smarthome/issues/4366) -  Added FLOALT panels
+ - [#4373](https://www.github.com/eclipse/smarthome/issues/4373) -  Added support for remote controller and motion sensor devices
 ##### Bug Fixes
- - #[3895](https://www.github.com/eclipse/smarthome/issues/3895) -  Avoid NPE while handling INCREASE/DECREASE commands
- - #[4351](https://www.github.com/eclipse/smarthome/issues/4351) -  Fixed bug in color space conversion
- - #[4344](https://www.github.com/eclipse/smarthome/issues/4344) -  Fixed color light bug when brightness is less than 2%
-- #[4530](https://www.github.com/eclipse/smarthome/issues/4530) - various lifecycle improvements and fixes
+ - [#3895](https://www.github.com/eclipse/smarthome/issues/3895) -  Avoid NPE while handling INCREASE/DECREASE commands
+ - [#4351](https://www.github.com/eclipse/smarthome/issues/4351) -  Fixed bug in color space conversion
+ - [#4344](https://www.github.com/eclipse/smarthome/issues/4344) -  Fixed color light bug when brightness is less than 2%
+- [#4530](https://www.github.com/eclipse/smarthome/issues/4530) - various lifecycle improvements and fixes
  
 <a name="upgrade-process">
 
