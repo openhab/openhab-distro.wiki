@@ -53,21 +53,23 @@ The openHAB 2.2 release contains many new features, enhancements and bug fixes, 
 
 The following add-ons are newly introduced with the 2.2 release:
 
-* [Pushbullet Action](http://docs.openhab.org/addons/actions/pushbullet/readme.html)
-* [cm11a Binding](http://docs.openhab.org/addons/bindings/cm11a/readme.html)
-* [DMX Binding](http://docs.openhab.org/addons/bindings/dmx/readme.html)
-* [iCloud Binding](http://docs.openhab.org/addons/bindings/icloud/readme.html)
-* [Jeelink Binding](http://docs.openhab.org/addons/bindings/jeelink/readme.html)
-* [LG webOS Binding](http://docs.openhab.org/addons/bindings/lgwebos/readme.html)
-* [LIRC Binding](http://docs.openhab.org/addons/bindings/lirc/readme.html)
-* [Loxone Binding](http://docs.openhab.org/addons/bindings/loxone/readme.html)
-* [Nest Binding](http://docs.openhab.org/addons/bindings/nest/readme.html)
-* [Plugwise Binding](http://docs.openhab.org/addons/bindings/plugwise/readme.html)
-* [RegoHeatPump Binding](http://docs.openhab.org/addons/bindings/regoheatpump/readme.html)
-* [RotelRa1x Binding](http://docs.openhab.org/addons/bindings/rotelra1x/readme.html)
-* [Serial Button Binding](http://docs.openhab.org/addons/bindings/serialbutton/readme.html)
-* [WeatherUnderground Binding](http://docs.openhab.org/addons/bindings/weatherunderground/readme.html)
-* Home Builder
+* [Pushbullet Action](https://docs.openhab.org/addons/actions/pushbullet/readme.html)
+* [cm11a Binding](https://docs.openhab.org/addons/bindings/cm11a/readme.html)
+* [DMX Binding](https://docs.openhab.org/addons/bindings/dmx/readme.html)
+* [Feican Binding](https://docs.openhab.org/addons/bindings/feican/readme.html)
+* [iCloud Binding](https://docs.openhab.org/addons/bindings/icloud/readme.html)
+* [Jeelink Binding](https://docs.openhab.org/addons/bindings/jeelink/readme.html)
+* [LG webOS Binding](https://docs.openhab.org/addons/bindings/lgwebos/readme.html)
+* [LIRC Binding](https://docs.openhab.org/addons/bindings/lirc/readme.html)
+* [Loxone Binding](https://docs.openhab.org/addons/bindings/loxone/readme.html)
+* [Nest Binding](https://docs.openhab.org/addons/bindings/nest/readme.html)
+* [Plugwise Binding](https://docs.openhab.org/addons/bindings/plugwise/readme.html)
+* [RegoHeatPump Binding](https://docs.openhab.org/addons/bindings/regoheatpump/readme.html)
+* [RotelRa1x Binding](https://docs.openhab.org/addons/bindings/rotelra1x/readme.html)
+* [Serial Button Binding](https://docs.openhab.org/addons/bindings/serialbutton/readme.html)
+* [TP-Link Smart Home Binding](https://docs.openhab.org/addons/bindings/tplinksmarthome/readme.html)
+* [WeatherUnderground Binding](https://docs.openhab.org/addons/bindings/weatherunderground/readme.html)
+* [Home Builder](https://docs.openhab.org/configuration/homebuilder.html)
 
 The following changes were done on existing add-ons:
 
