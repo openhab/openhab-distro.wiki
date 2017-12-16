@@ -238,7 +238,27 @@ sudo yum install openhab2-addons-legacy-2.2.0
 
 ### Manual Installations
 
-t.b.d.
+Offical update scripts are available that let you update your 2.1 installation to version 2.2:
+
+#### Linux/MacOS
+
+1. Change to your openHAB root directory (e.g. `cd /opt/openhab2`)
+
+2. If you are upgrading from a version after and including 2.1.0, then simply run the command:
+
+  ```
+  sudo ./runtime/bin/update 2.2.0
+  ```
+
+3. If you are upgrading from a version before 2.1.0, you can download and run the update script in one command using:
+
+  ```
+  sh -c "$(curl -fsSL https://raw.githubusercontent.com/openhab/openhab-distro/2.2.0/distributions/openhab/src/main/resources/bin/update)" -- 2.2.0
+  ```
+
+#### Windows
+
+t.b.d
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
