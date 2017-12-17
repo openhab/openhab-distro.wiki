@@ -221,6 +221,10 @@ The following changes were done on existing 2.x add-ons:
 
  - [#2145](https://github.com/openhab/openhab2-addons/pull/2145) -  Added support for Google Home
 
+#### Keba Binding
+
+As of 2.2 the Keba binding supports all P20 and P30 variations of the Keba EV Charging stations. In doing so the supported Thing type changed from "kecontactp20" to "kecontact", and users should therefore alter their .things definition files.
+
 #### Kodi Binding
 
 ##### Enhancements
@@ -261,15 +265,21 @@ The following changes were done on existing 2.x add-ons:
 
  - [#2561](https://github.com/openhab/openhab2-addons/pull/2561) -  Added new channels for NAModule4
 
+The binding has been largely updated and enhanced with the support of new devices like the Welcome camera.
+You will have to update your thing definition (or re-create them if you are using Paper UI) because few parameters have been renamed like for example "equipmentId" renamed into "id".
+
 ##### Bug Fixes
 
  - [#2682](https://github.com/openhab/openhab2-addons/pull/2682) -  Global review of Binding to integrate Welcome Camera
 
 #### Network Binding
 
-##### Enhancements
+The binding has been enhanced with many new features like
+ARP ping, an iOS specific presence detection and correct access rights for DHCP.
+The former "device" Thing has been split into "pingdevice" and
+"servicedevice". The following configuration is now a binding configuration:
 
- - [#2380](https://github.com/openhab/openhab2-addons/pull/2380) -  Add arping support, iOS port knock
+* use_system_ping: It is not recommended to change this configuration, but rather rely on the auto-detection.
 
 #### Onkyo Binding
 
@@ -635,20 +645,3 @@ Now that openHAB has updated, you only need to run the above commands again for 
 #### Running openhab using docker
 
 There are small changes for running openHAB using docker. For both docker and docker-compose you have to pass a parameter to inform docker that it should 'allocate a pseudo-TTY'. The examples have been updated but the short explanation is that `docker run` needs either the `-t` or `--tty` parameter and docker-compose needs configuration format 2.1 and `tty: true`.
-
-#### Netatmo Binding
-
-The binding has been largely updated and enhanced with the support of new devices like the Welcome camera. You will have to update your thing definition (or re-create them if you are using Paper UI) because few parameters have been renamed like for example "equipmentId" renamed into "id".
-
-#### Network Binding
-
-The binding has been enhanced with many new features like
-ARP ping, an iOS specific presence detection and correct access rights for DHCP.
-The former "device" Thing has been split into "pingdevice" and
-"servicedevice". The following configuration is now a binding configuration:
-
-* use_system_ping: It is not recommended to change this configuration, but rather rely on the auto-detection.
-
-#### Keba Binding
-
-As of 2.2 the Keba binding supports all P20 and P30 variations of the Keba EV Charging stations. In doing so the supported Thing type changed from "kecontactp20" to "kecontact", and users should therefore alter their .things definition files
