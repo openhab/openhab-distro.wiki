@@ -290,6 +290,10 @@ t.b.d
 
 There are small changes for running openHAB using docker. For both docker and docker-compose you have to pass a parameter to inform docker that it should 'allocate a pseudo-TTY'. The examples have been updated but the short explanation is that `docker run` needs either the `-t` or `--tty` parameter and docker-compose needs configuration format 2.1 and `tty: true`.
 
+#### Netatmo Binding
+
+The binding has been largely updated and enhanced with the support of new devices like the Welcome camera. You will have to update your thing definition (or re-create them if you are using Paper UI) because few parameters have been renamed like for example "equipmentId" renamed into "id".
+
 #### Network Binding
 
 The binding has been enhanced with many new features like
