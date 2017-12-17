@@ -76,7 +76,7 @@ The following add-ons are newly introduced with the 2.2 release:
 * [WeatherUnderground Binding](https://docs.openhab.org/addons/bindings/weatherunderground/readme.html)
 * [Home Builder](https://docs.openhab.org/configuration/homebuilder.html)
 
-The following changes were done on existing add-ons:
+The following changes were done on existing 2.x add-ons:
 
 #### Paper UI
 
@@ -374,8 +374,6 @@ The following changes were done on existing add-ons:
 ##### Bug Fixes
 
  - [#758](https://github.com/openhab/org.openhab.binding.zwave/pull/758) - Avoid NPE during Thing update
-
-### 1.x Addons
 
 The following changes were done on existing openHAB 1.x add-ons:
 
