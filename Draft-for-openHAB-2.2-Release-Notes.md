@@ -613,7 +613,15 @@ Offical update scripts are available that let you update your 2.1 installation t
 
 #### Windows
 
-t.b.d
+This is the first stable version with a Windows update script, therefore you will need to download the one packaged with 2.2.0 to upgrade. To do this, make sure to download `update.ps1` from the [github repository](https://raw.githubusercontent.com/openhab/openhab-distro/master/distributions/openhab/src/main/resources/bin/update.ps1)  (right-click the page then "Save-As") then save it to the `runtime/bin` folder of openHAB. To start the update process, run PowerShell as an administrator and use the following commands. Assuming you have openHAB saved in `C:\openHAB`:
+
+```text
+cd C:\openHAB
+. .\runtime\bin\update.ps1
+Update-openHAB 2.2.0 -OHDirectory .
+```
+
+Now that openHAB has updated, you only need to run the above commands again for future versions.
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
