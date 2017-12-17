@@ -208,6 +208,8 @@ If you are working with an [openHABian](http://docs.openhab.org/installation/ope
 
 ### Package-based Installations
 
+For package based installations, you may be asked to replace some configuration files in `/var/lib/openhab2`. For best results **select yes at each of these prompts**. Old configurations can be found in the same place, but with `dpkg-old` appended to it.
+
 #### APT
 
 Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system can download .deb packages via HTTPS by following the instructions for a stable installation [in the docs](http://docs.openhab.org/installation/linux.html#package-repository-installation).
