@@ -141,7 +141,7 @@ The following changes were done on existing add-ons:
 
 ### 2.x Addons
 
-#### AllPlay
+#### AllPlay Binding
 
 ##### Enhancements
 
@@ -162,49 +162,49 @@ The following changes were done on existing add-ons:
  - [#4437](https://www.github.com/eclipse/smarthome/issues/4437) - Use float formatting instead of int for distances on channels
  - [#3746](https://www.github.com/eclipse/smarthome/issues/3746) - Synchronous execution of Astro Startup Jobs
 
-#### AVM FRITZ!
+#### AVM FRITZ! Binding
 
 ##### Enhancements
 
  - [#2774](https://github.com/openhab/openhab2-addons/pull/2774) -  Added support for new FRITZ!DECT 301 device
 
-#### Chromecast
+#### Chromecast Binding
 
 ##### Enhancements
 
  - [#2097](https://github.com/openhab/openhab2-addons/pull/2097) -  Expose metadata from media status
 
-#### CometVisu
+#### CometVisu UI
 
 ##### Enhancements
 
  - [#2536](https://github.com/openhab/openhab2-addons/pull/2536) -  Added feature to Auto-install CometVisu-Client
 
-#### CoolMasterNet
+#### CoolMasterNet Binding
 
 ##### Bug Fixes
 
  - [#2790](https://github.com/openhab/openhab2-addons/pull/2790) -  fixed binding startup error
 
-#### Gardena
+#### Gardena Binding
 
 ##### Enhancements
 
  - [#2494](https://github.com/openhab/openhab2-addons/pull/2494) -  Added support for Smart Pressure Pump
 
-#### Harmony Hub
+#### Harmony Hub Binding
 
 ##### Enhancements
 
  - [#2678](https://github.com/openhab/openhab2-addons/pull/2678) -  Added trigger channels for activity starting and activity started events from the hub
 
-#### HD PowerView
+#### HD PowerView Binding
 
 ##### Bug Fixes
 
  - [#2521](https://github.com/openhab/openhab2-addons/pull/2521) -  Fix configuration to use String for id
 
-#### Homematic
+#### Homematic Binding
 
 ##### Enhancements
 
@@ -221,7 +221,7 @@ The following changes were done on existing add-ons:
 
  - [#2145](https://github.com/openhab/openhab2-addons/pull/2145) -  Added support for Google Home
 
-#### Kodi
+#### Kodi Binding
 
 ##### Enhancements
 
@@ -240,13 +240,13 @@ The following changes were done on existing add-ons:
 
 - [#3772](https://www.github.com/eclipse/smarthome/issues/3772) - Fixed powerOnBrightness is ignored when empty in the things file
 
-#### Lutron
+#### Lutron Binding
 
 ##### Enhancements
 
  - [#2846](https://github.com/openhab/openhab2-addons/pull/2846) -  Adding RadioRA Classic support
 
-#### MiHome
+#### MiHome Binding
 
 ##### Enhancements
 
@@ -255,7 +255,7 @@ The following changes were done on existing add-ons:
  - [#2528](https://github.com/openhab/openhab2-addons/pull/2528) -  Added support for Aqara Switch
  - [#2657](https://github.com/openhab/openhab2-addons/pull/2657) -  Xiaomi Water Leak sensor and Aqara motion sensor support.
 
-#### Netatmo
+#### Netatmo Binding
 
 ##### Enhancements
 
@@ -265,29 +265,25 @@ The following changes were done on existing add-ons:
 
  - [#2682](https://github.com/openhab/openhab2-addons/pull/2682) -  Global review of Binding to integrate Welcome Camera
 
-#### Network
+#### Network Binding
 
 ##### Enhancements
 
  - [#2380](https://github.com/openhab/openhab2-addons/pull/2380) -  Add arping support, iOS port knock
 
-#### Onkyo
+#### Onkyo Binding
 
 ##### Enhancements
 
  - [#2762](https://github.com/openhab/openhab2-addons/pull/2762) -  Added support for TX-NR737
 
-#### PioneerAvr
+#### PioneerAvr Binding
 
 ##### Enhancements
 
  - [#2540](https://github.com/openhab/openhab2-addons/pull/2540) -  Zone2 / Zone3 / HDZone Volume Control
 
-#### RFXCOM
-
-##### Bug Fixes
-
- - [#2507](https://github.com/openhab/openhab2-addons/pull/2507) -  Added missing temperature and chill temperature for Wind devices
+#### RFXCOM Binding
 
 ##### Enhancements
 
@@ -297,14 +293,15 @@ The following changes were done on existing add-ons:
 ##### Bug Fixes
 
  - [#2433](https://github.com/openhab/openhab2-addons/pull/2433) -  Corrected timeout bug for TCP connected bridges
+ - [#2507](https://github.com/openhab/openhab2-addons/pull/2507) -  Added missing temperature and chill temperature for Wind devices
 
-#### SamsungTV
+#### SamsungTV Binding
 
 ##### Enhancements
 
  - [#2357](https://github.com/openhab/openhab2-addons/pull/2357) -  Added support for manual configured tv
 
-#### Silvercrest
+#### Silvercrest Binding
 
 ##### Enhancements
 
@@ -328,7 +325,7 @@ The following changes were done on existing add-ons:
  - [#4500](https://www.github.com/eclipse/smarthome/issues/4500) - Optimized cover art download
  - [#3808](https://www.github.com/eclipse/smarthome/issues/3808) - Improved notification timeout handling
 
-#### Squeezebox
+#### Squeezebox Binding
 
 ##### Enhancements
 
@@ -349,13 +346,13 @@ The following changes were done on existing add-ons:
  - [#4344](https://www.github.com/eclipse/smarthome/issues/4344) -  Fixed color light bug when brightness is less than 2%
  - [#4530](https://www.github.com/eclipse/smarthome/issues/4530) - various lifecycle improvements and fixes
 
-#### WiFiLED
+#### WiFiLED Binding
 
 ##### Bug Fixes
 
  - [#2493](https://github.com/openhab/openhab2-addons/pull/2493) -  Fix HIGH CPU during fading during transitions
 
-#### Zigbee
+#### Zigbee Binding
 
 ##### Enhancements
 
@@ -367,7 +364,7 @@ The following changes were done on existing add-ons:
  - [#52](https://github.com/openhab/org.openhab.binding.zigbee/pull/52) - Add Telegesis support for IAS cluster and update temperature converter
  - [#51](https://github.com/openhab/org.openhab.binding.zigbee/pull/51) - Adds refactoring to avoid duplicate nodes when the network address changes
 
-#### ZWave
+#### ZWave Binding
 
 ##### Enhancements
 
@@ -382,31 +379,31 @@ The following changes were done on existing add-ons:
 
 The following changes were done on existing openHAB 1.x add-ons:
 
-#### Anel
+#### Anel Binding
 
 ##### Enhancements
 
  - [#5264](https://github.com/openhab/openhab1-addons/pull/5264) -  Compatibility with Anel Firmware 6.1.
 
-#### bticino
+#### Bticino Binding
 
 ##### Enhancements
 
  - [#5352](https://github.com/openhab/openhab1-addons/pull/5352) -  Added support to OpenWebNet password to bticino binding.
 
-#### CalDav
+#### CalDav Binding
 
 ##### Bug Fixes
 
  - [#5274](https://github.com/openhab/openhab1-addons/pull/5274) -  Fix problem with resource paths containing curly braces.
 
-#### cardio2e
+#### Cardio 2é Binding
 
 ##### Enhancements
 
  - [#5151](https://github.com/openhab/openhab1-addons/pull/5151) -  Added config file and registered in POM.xml
 
-#### Denon
+#### Denon Binding
 
 ##### Enhancements
 
@@ -416,26 +413,26 @@ The following changes were done on existing openHAB 1.x add-ons:
 
  - [#5258](https://github.com/openhab/openhab1-addons/pull/5258) -  Protect against null values in secondary zone information.
 
-#### dynamodb
+#### DynamoDB Persistance
 
 ##### Enhancements
 
  - [#5333](https://github.com/openhab/openhab1-addons/pull/5333) -  DynamoDB SDK update 1.11.213
 
-#### eBUS
+#### eBUS Binding
 
 ##### Bug Fixes
 
  - [#5271](https://github.com/openhab/openhab1-addons/pull/5271) -  Fix escaping issue if slave CRC is 0xAA
 
-#### epsonprojector
+#### Epson Projector Binding
 
 ##### Enhancements
 
  - [#5307](https://github.com/openhab/openhab1-addons/pull/5307) -  Add additional ColorMode and AspectRatio values (from 5030UB projector)
  - [#5339](https://github.com/openhab/openhab1-addons/pull/5339) -  Fixed logging
 
-#### fritzboxtr064
+#### Fritzbox TR064 Binding 
 
 ##### Enhancements
 
@@ -453,84 +450,74 @@ The following changes were done on existing openHAB 1.x add-ons:
 
  - [#5297](https://github.com/openhab/openhab1-addons/pull/5297) -  Add transformation support for POST
 
-#### influxdb
+#### InfluxDB Persistance
 
 ##### Bug Fixes
 
  - [#5239](https://github.com/openhab/openhab1-addons/pull/5239) -  fix state type calculation of group items
 
-#### JDBC persistence
+#### JDBC Persistence
 
 ##### Enhancements
 
  - [#5301](https://github.com/openhab/openhab1-addons/pull/5301) -  Decreased logging level
 
-#### KNX
+#### KNX Binding
 
 ##### Bug Fixes
 
  - [#5384](https://github.com/openhab/openhab1-addons/pull/5384) -  avoid NPE and applied code formatter
 
-#### LightwaveRF
+#### LightwaveRF Binding
 
 ##### Bug Fixes
 
  - [#5232](https://github.com/openhab/openhab1-addons/pull/5232) -  Don't let the energy monitor crash OH
 
-#### mapdb
+#### mapDB Persistance
 
 ##### Bug Fixes
 
  - [#5315](https://github.com/openhab/openhab1-addons/pull/5315) -  Avoid NPE if null is passed to writeUTF() method
 
-#### Misc.
-
-##### Enhancements
-
- - [#5382](https://github.com/openhab/openhab1-addons/pull/5382) -  Fix misspellings of the various forms of the word 'occur'.
-
-#### Nikobus
-
-#### NovelanHeatpump
+#### Novelan Heatpump Binding
 
 ##### Bug Fixes
 
  - [#5383](https://github.com/openhab/openhab1-addons/pull/5383) -  Prevent null pointer exceptions during disconnect.
 
-#### Onewire
+#### OneWire Binding
 
 ##### Enhancements
 
  - [#5321](https://github.com/openhab/openhab1-addons/pull/5321) -  Fix typo in onewire configuration
 
-#### pushbullet
-
-#### Satel
+#### Satel Binding
 
 ##### Bug Fixes
 
  - [#5207](https://github.com/openhab/openhab1-addons/pull/5207) -  Binding deactivation fix
 
-#### Swegon
+#### Swegon Binding
 
 ##### Enhancements
 
  - [#5299](https://github.com/openhab/openhab1-addons/pull/5299) -  Support for RAW PDUs
 
-#### TCPBinding
+#### TCP Binding
 
 ##### Enhancements
 
  - [#5367](https://github.com/openhab/openhab1-addons/pull/5367) -  Prevent null pointer exceptions during shutdown
 
-#### Telegram
+#### Telegram Action
 
 ##### Enhancements
 
  - [#5265](https://github.com/openhab/openhab1-addons/pull/5265) -  Distinguish between "no image retrieved" and "unrecognized image" errors
  - [#5337](https://github.com/openhab/openhab1-addons/pull/5337) -  sendTelegramPhoto has now configurable timeout and retry
 
-#### weather
+#### Weather Binding
 
 ##### Enhancements
 
