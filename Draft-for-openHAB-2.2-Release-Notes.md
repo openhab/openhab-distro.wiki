@@ -139,10 +139,20 @@ The following changes were done on existing add-ons:
 - [#203](https://github.com/openhab/org.openhab.ui.habpanel/pull/203) - Timeline widget: fill last partition & better tick format for 2M/4M periods
 - [#194](https://github.com/openhab/org.openhab.ui.habpanel/pull/194) - Timeline widget: auto scale tick format
 
+### 2.x Addons
+
+#### AllPlay
+
+##### Enhancements
+
+ - [#2688](https://github.com/openhab/openhab2-addons/pull/2688) -  Added support for zone (multiroom) creation and deletion
+
 #### Astro Binding
 
 ##### Enhancements
+
  - [#3725](https://www.github.com/eclipse/smarthome/issues/3725) - Background discovery for location changes
+
 ##### Bug Fixes
  - [#3807](https://www.github.com/eclipse/smarthome/issues/3807) -  Fixed invalid event creation
  - [#3811](https://www.github.com/eclipse/smarthome/issues/3811) -  Tidied up set of scheduled futures
@@ -152,42 +162,385 @@ The following changes were done on existing add-ons:
  - [#4437](https://www.github.com/eclipse/smarthome/issues/4437) - Use float formatting instead of int for distances on channels
  - [#3746](https://www.github.com/eclipse/smarthome/issues/3746) - Synchronous execution of Astro Startup Jobs
 
+#### AVM FRITZ!
+
+##### Enhancements
+
+ - [#2774](https://github.com/openhab/openhab2-addons/pull/2774) -  Added support for new FRITZ!DECT 301 device
+
+#### Chromecast
+
+##### Enhancements
+
+ - [#2097](https://github.com/openhab/openhab2-addons/pull/2097) -  Expose metadata from media status
+
+#### CometVisu
+
+##### Enhancements
+
+ - [#2536](https://github.com/openhab/openhab2-addons/pull/2536) -  Added feature to Auto-install CometVisu-Client
+
+#### CoolMasterNet
+
+##### Bug Fixes
+
+ - [#2790](https://github.com/openhab/openhab2-addons/pull/2790) -  fixed binding startup error
+
+#### Gardena
+
+##### Enhancements
+
+ - [#2494](https://github.com/openhab/openhab2-addons/pull/2494) -  Added support for Smart Pressure Pump
+
+#### Harmony Hub
+
+##### Enhancements
+
+ - [#2678](https://github.com/openhab/openhab2-addons/pull/2678) -  Added trigger channels for activity starting and activity started events from the hub
+
+#### HD PowerView
+
+##### Bug Fixes
+
+ - [#2521](https://github.com/openhab/openhab2-addons/pull/2521) -  Fix configuration to use String for id
+
+#### Homematic
+
+##### Enhancements
+
+ - [#2554](https://github.com/openhab/openhab2-addons/pull/2554) -  Added support for Homematic IP blind actuator
+
+##### Bug Fixes
+
+ - [#2932](https://github.com/openhab/openhab2-addons/pull/2932) -  Don't cache data points of reconfigurable channels
+ - [#2785](https://github.com/openhab/openhab2-addons/pull/2785) -  Fixed connection tracker timeout for CCU1
+
+#### Hue-emulation
+
+##### Enhancements
+
+ - [#2145](https://github.com/openhab/openhab2-addons/pull/2145) -  Added support for Google Home
+
+#### Kodi
+
+##### Enhancements
+
+ - [#2304](https://github.com/openhab/openhab2-addons/pull/2304) -  Add channels for fan art and thumbnail
+
 #### LIFX Binding
 
 ##### Enhancements
+
 - [#4231](https://www.github.com/eclipse/smarthome/issues/4231) - Added optional host configuration parameter
 - [#4448](https://www.github.com/eclipse/smarthome/issues/4448) - Updated supported products
 - [#3816](https://www.github.com/eclipse/smarthome/issues/3816) - Update ThingStatus at most once a second
 - [#3324](https://www.github.com/eclipse/smarthome/issues/3324) - Added further LIFX properties
+
 ##### Bug Fixes
- - [#3772](https://www.github.com/eclipse/smarthome/issues/3772) - Fixed powerOnBrightness is ignored when empty in the things file
+
+- [#3772](https://www.github.com/eclipse/smarthome/issues/3772) - Fixed powerOnBrightness is ignored when empty in the things file
+
+#### Lutron
+
+##### Enhancements
+
+ - [#2846](https://github.com/openhab/openhab2-addons/pull/2846) -  Adding RadioRA Classic support
+
+#### MiHome
+
+##### Enhancements
+
+ - [#2704](https://github.com/openhab/openhab2-addons/pull/2704) -  add new channel for smoke sensor
+ - [#2487](https://github.com/openhab/openhab2-addons/pull/2487) -  Added support for Aqara Door/Window & Aqara Temperature, Humidity and Pressure sensors
+ - [#2528](https://github.com/openhab/openhab2-addons/pull/2528) -  Added support for Aqara Switch
+ - [#2657](https://github.com/openhab/openhab2-addons/pull/2657) -  Xiaomi Water Leak sensor and Aqara motion sensor support.
+
+#### Netatmo
+
+##### Enhancements
+
+ - [#2561](https://github.com/openhab/openhab2-addons/pull/2561) -  Added new channels for NAModule4
+
+##### Bug Fixes
+
+ - [#2682](https://github.com/openhab/openhab2-addons/pull/2682) -  Global review of Binding to integrate Welcome Camera
+
+#### Network
+
+##### Enhancements
+
+ - [#2380](https://github.com/openhab/openhab2-addons/pull/2380) -  Add arping support, iOS port knock
+
+#### Onkyo
+
+##### Enhancements
+
+ - [#2762](https://github.com/openhab/openhab2-addons/pull/2762) -  Added support for TX-NR737
+
+#### PioneerAvr
+
+##### Enhancements
+
+ - [#2540](https://github.com/openhab/openhab2-addons/pull/2540) -  Zone2 / Zone3 / HDZone Volume Control
+
+#### RFXCOM
+
+##### Bug Fixes
+
+ - [#2507](https://github.com/openhab/openhab2-addons/pull/2507) -  Added missing temperature and chill temperature for Wind devices
+
+##### Enhancements
+
+ - [#2511](https://github.com/openhab/openhab2-addons/pull/2511) -  Added support for BBQ temperature sensors
+ - [#2689](https://github.com/openhab/openhab2-addons/pull/2689) -  Allow Rfy things to send on venetian blind channels.
+
+##### Bug Fixes
+
+ - [#2433](https://github.com/openhab/openhab2-addons/pull/2433) -  Corrected timeout bug for TCP connected bridges
+
+#### SamsungTV
+
+##### Enhancements
+
+ - [#2357](https://github.com/openhab/openhab2-addons/pull/2357) -  Added support for manual configured tv
+
+#### Silvercrest
+
+##### Enhancements
+
+ - [#1954](https://github.com/openhab/openhab2-addons/pull/1954) -  Added support for Easy Home
 
 #### Sonos Binding
 
 ##### Enhancements
+
  - [#4429](https://www.github.com/eclipse/smarthome/issues/4429) - Added support for Sonos One player
  - [#3740](https://www.github.com/eclipse/smarthome/issues/3740) - Added new channel clearqueue
  - [#3800](https://www.github.com/eclipse/smarthome/issues/3800) - Added state description on few channels
  - [#3940](https://www.github.com/eclipse/smarthome/issues/3940) - Handle Google Play Music radio
  - [#4229](https://www.github.com/eclipse/smarthome/issues/4229) - Play TuneIn by a station id
  - [#3964](https://www.github.com/eclipse/smarthome/issues/3964) - Added further properties
+
 ##### Bug Fixes
+
  - [#3883](https://www.github.com/eclipse/smarthome/issues/3883) - Fixed bug with notification timeout handling
  - [#4415](https://www.github.com/eclipse/smarthome/issues/4415) - Fixed discovery for old Sonos ZP80 and ZP100
  - [#4500](https://www.github.com/eclipse/smarthome/issues/4500) - Optimized cover art download
  - [#3808](https://www.github.com/eclipse/smarthome/issues/3808) - Improved notification timeout handling
- 
+
+#### Squeezebox
+
+##### Enhancements
+
+ - [#2479](https://github.com/openhab/openhab2-addons/pull/2479) -  Add support for LMS authentication
+
 #### TRADFRI Binding
 
 ##### Enhancements
+
  - [#4271](https://www.github.com/eclipse/smarthome/issues/4271) -  Added support for RGB bulbs
  - [#4366](https://www.github.com/eclipse/smarthome/issues/4366) -  Added FLOALT panels
  - [#4373](https://www.github.com/eclipse/smarthome/issues/4373) -  Added support for remote controller and motion sensor devices
+
 ##### Bug Fixes
+
  - [#3895](https://www.github.com/eclipse/smarthome/issues/3895) -  Avoid NPE while handling INCREASE/DECREASE commands
  - [#4351](https://www.github.com/eclipse/smarthome/issues/4351) -  Fixed bug in color space conversion
  - [#4344](https://www.github.com/eclipse/smarthome/issues/4344) -  Fixed color light bug when brightness is less than 2%
-- [#4530](https://www.github.com/eclipse/smarthome/issues/4530) - various lifecycle improvements and fixes
+ - [#4530](https://www.github.com/eclipse/smarthome/issues/4530) - various lifecycle improvements and fixes
+
+#### WiFiLED
+
+##### Bug Fixes
+
+ - [#2493](https://github.com/openhab/openhab2-addons/pull/2493) -  Fix HIGH CPU during fading during transitions
+
+#### Zigbee
+
+##### Enhancements
+
+ - [#35](https://github.com/openhab/org.openhab.binding.zigbee/pull/35) - Add Ember dongle firmware update support
+ - [#56](https://github.com/openhab/org.openhab.binding.zigbee/pull/56) - Add IAS Sensors and Occupancy Sensor
+ - [#21](https://github.com/openhab/org.openhab.binding.zigbee/pull/21) - Add option to configure Ember baud rate
+ - [#40](https://github.com/openhab/org.openhab.binding.zigbee/pull/40) - Add OTA Firmware update to ZigBee thing
+ - [#28](https://github.com/openhab/org.openhab.binding.zigbee/pull/28) - Add Telegesis dongle and Telegesis firmware update
+ - [#52](https://github.com/openhab/org.openhab.binding.zigbee/pull/52) - Add Telegesis support for IAS cluster and update temperature converter
+ - [#51](https://github.com/openhab/org.openhab.binding.zigbee/pull/51) - Adds refactoring to avoid duplicate nodes when the network address changes
+
+#### ZWave
+
+##### Enhancements
+
+ - [#738](https://github.com/openhab/org.openhab.binding.zwave/pull/738) - Add ThermostatMode BOOST
+ - [#747](https://github.com/openhab/org.openhab.binding.zwave/pull/747) - Added serial-port context to config parameter
+
+##### Bug Fixes
+
+ - [#758](https://github.com/openhab/org.openhab.binding.zwave/pull/758) - Avoid NPE during Thing update
+
+### 1.x Addons
+
+The following changes were done on existing openHAB 1.x add-ons:
+
+#### Anel
+
+##### Enhancements
+
+ - [#5264](https://github.com/openhab/openhab1-addons/pull/5264) -  Compatibility with Anel Firmware 6.1.
+
+#### bticino
+
+##### Enhancements
+
+ - [#5352](https://github.com/openhab/openhab1-addons/pull/5352) -  Added support to OpenWebNet password to bticino binding.
+
+#### CalDav
+
+##### Bug Fixes
+
+ - [#5274](https://github.com/openhab/openhab1-addons/pull/5274) -  Fix problem with resource paths containing curly braces.
+
+#### cardio2e
+
+##### Enhancements
+
+ - [#5151](https://github.com/openhab/openhab1-addons/pull/5151) -  Added config file and registered in POM.xml
+
+#### Denon
+
+##### Enhancements
+
+ - [#5342](https://github.com/openhab/openhab1-addons/pull/5342) -  Send commands over telnet connection + several other improvements
+
+##### Bug Fixes
+
+ - [#5258](https://github.com/openhab/openhab1-addons/pull/5258) -  Protect against null values in secondary zone information.
+
+#### dynamodb
+
+##### Enhancements
+
+ - [#5333](https://github.com/openhab/openhab1-addons/pull/5333) -  DynamoDB SDK update 1.11.213
+
+#### eBUS
+
+##### Bug Fixes
+
+ - [#5271](https://github.com/openhab/openhab1-addons/pull/5271) -  Fix escaping issue if slave CRC is 0xAA
+
+#### epsonprojector
+
+##### Enhancements
+
+ - [#5307](https://github.com/openhab/openhab1-addons/pull/5307) -  Add additional ColorMode and AspectRatio values (from 5030UB projector)
+ - [#5339](https://github.com/openhab/openhab1-addons/pull/5339) -  Fixed logging
+
+#### fritzboxtr064
+
+##### Enhancements
+
+ - [#5295](https://github.com/openhab/openhab1-addons/pull/5295) -  add items for dsl/wan statistics (#5221)
+ - [#5296](https://github.com/openhab/openhab1-addons/pull/5296) -  get wan ip from external router (#5283)
+ - [#5385](https://github.com/openhab/openhab1-addons/pull/5385) -  reduced logging level as we already log success/failure anyhow
+
+#### HTTP Binding
+
+##### Enhancements
+
+ - [#5270](https://github.com/openhab/openhab1-addons/pull/5270) -  Don't log an error when the "format" configuration setting is found
+
+##### Bug Fixes
+
+ - [#5297](https://github.com/openhab/openhab1-addons/pull/5297) -  Add transformation support for POST
+
+#### influxdb
+
+##### Bug Fixes
+
+ - [#5239](https://github.com/openhab/openhab1-addons/pull/5239) -  fix state type calculation of group items
+
+#### JDBC persistence
+
+##### Enhancements
+
+ - [#5301](https://github.com/openhab/openhab1-addons/pull/5301) -  Decreased logging level
+
+#### KNX
+
+##### Bug Fixes
+
+ - [#5384](https://github.com/openhab/openhab1-addons/pull/5384) -  avoid NPE and applied code formatter
+
+#### LightwaveRF
+
+##### Bug Fixes
+
+ - [#5232](https://github.com/openhab/openhab1-addons/pull/5232) -  Don't let the energy monitor crash OH
+
+#### mapdb
+
+##### Bug Fixes
+
+ - [#5315](https://github.com/openhab/openhab1-addons/pull/5315) -  Avoid NPE if null is passed to writeUTF() method
+
+#### Misc.
+
+##### Enhancements
+
+ - [#5382](https://github.com/openhab/openhab1-addons/pull/5382) -  Fix misspellings of the various forms of the word 'occur'.
+
+#### Nikobus
+
+#### NovelanHeatpump
+
+##### Bug Fixes
+
+ - [#5383](https://github.com/openhab/openhab1-addons/pull/5383) -  Prevent null pointer exceptions during disconnect.
+
+#### Onewire
+
+##### Enhancements
+
+ - [#5321](https://github.com/openhab/openhab1-addons/pull/5321) -  Fix typo in onewire configuration
+
+#### pushbullet
+
+#### Satel
+
+##### Bug Fixes
+
+ - [#5207](https://github.com/openhab/openhab1-addons/pull/5207) -  Binding deactivation fix
+
+#### Swegon
+
+##### Enhancements
+
+ - [#5299](https://github.com/openhab/openhab1-addons/pull/5299) -  Support for RAW PDUs
+
+#### TCPBinding
+
+##### Enhancements
+
+ - [#5367](https://github.com/openhab/openhab1-addons/pull/5367) -  Prevent null pointer exceptions during shutdown
+
+#### Telegram
+
+##### Enhancements
+
+ - [#5265](https://github.com/openhab/openhab1-addons/pull/5265) -  Distinguish between "no image retrieved" and "unrecognized image" errors
+ - [#5337](https://github.com/openhab/openhab1-addons/pull/5337) -  sendTelegramPhoto has now configurable timeout and retry
+
+#### weather
+
+##### Enhancements
+
+ - [#5280](https://github.com/openhab/openhab1-addons/pull/5280) -  Added mapping for OpenWeatherMap for channel 'gust'
+ - [#5349](https://github.com/openhab/openhab1-addons/pull/5349) -  Fixed parsing of rain value in forecast data
+ - [#5294](https://github.com/openhab/openhab1-addons/pull/5294) -  Replaced org.apache.commons.httpclient dependency with ESH HttpUtil
+
+##### Bug Fixes
+
+ - [#5348](https://github.com/openhab/openhab1-addons/pull/5348) -  Added NPE safe-guard if HTTP request fails
  
 <a name="upgrade-process">
 
