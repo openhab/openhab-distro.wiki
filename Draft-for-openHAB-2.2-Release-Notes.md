@@ -635,6 +635,7 @@ Now that openHAB has updated, you only need to run the above commands again for 
 
 #### General Changes
 
+- The logging framework has been upgraded to log4j2, which results in a different format of the logger configuration. So in case you have done changes to the `org.ops4j.pax.logging.cfg` file, please re-apply those to the new version in the log4j2 format.
 - The configuration for the Inbox auto-approval (within `services/runtime.cfg`) has changed from `autoapprove:enabled` to `org.eclipse.smarthome.inbox:autoApprove`.
 
 ##### Rules
