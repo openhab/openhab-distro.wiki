@@ -626,7 +626,7 @@ This is the first stable version with a Windows update script, therefore you wil
 ```text
 cd C:\openHAB
 . .\runtime\bin\update.ps1
-Update-openHAB 2.2.0 -OHDirectory .
+Update-openHAB -OHVersion 2.2.0
 ```
 
 Now that openHAB has updated, you only need to run the above commands again for future versions.
