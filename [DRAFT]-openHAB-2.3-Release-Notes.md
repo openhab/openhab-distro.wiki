@@ -134,5 +134,8 @@ Now that openHAB has updated, you only need to run the above commands again for 
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
-#### General Changes
+#### KEBA Binding
 
+The KEBA binding now supports both the P20 and P30 types of wall chargers, and therefore the thing type changed from `kecontactp20` to `kecontact`
+
+#### General Changes
