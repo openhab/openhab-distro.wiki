@@ -221,10 +221,6 @@ The following changes were done on existing 2.x add-ons:
 
  - [#2145](https://github.com/openhab/openhab2-addons/pull/2145) -  Added support for Google Home
 
-#### Keba Binding
-
-As of 2.2 the Keba binding supports all P20 and P30 variations of the Keba EV Charging stations. In doing so the supported Thing type changed from "kecontactp20" to "kecontact", and users should therefore alter their .things definition files.
-
 #### Kodi Binding
 
 ##### Enhancements
