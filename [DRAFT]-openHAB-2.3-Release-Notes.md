@@ -138,10 +138,6 @@ Now that openHAB has updated, you only need to run the above commands again for 
 
 #### General Changes
 
-##### AVM FRITZ! Binding
-
-With introduction of the UoM based channels into the binding the ```energy``` channel no longer returns  ```kWh ``` as default unit. It now returns  ```Wh``` as default unit. To keep the old behavior follow the example in the documentation.
-
 ##### Oceanic Binding
 
 The ```softener``` Thing Type does no long exist and is replaced by the ```serial``` and ```ethernet``` Thing Types
