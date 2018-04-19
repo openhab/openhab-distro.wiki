@@ -140,4 +140,4 @@ Now that openHAB has updated, you only need to run the above commands again for 
 
 ##### Oceanic Binding
 
-The ```softener``` Thing Type does no long exist and is replaced by the ```serial``` and ```ethernet``` Thing Types
+The ```softener``` Thing Type does no longer exist and is replaced by the ```serial``` and ```ethernet``` Thing Types
