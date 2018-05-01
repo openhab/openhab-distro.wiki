@@ -41,6 +41,7 @@ The following changes were done on existing 2.x add-ons:
   * Minor improvement (compatibility discovery, optimizations, developer documentation).
   * *Compatibility break*: Changed underlying settings name to follow the lower camel case convention (see discussion [here](https://github.com/openhab/openhab2-addons/pull/3264)).
   For main thing settings changed from `HOST` to `host`, `PORT` to `port`. For zone thing settings changed from `ZONE` to `zone`. See the updated binding documentation. Recommended to re-add your things (via PaperUI) and set new settings.
+
 #### Paper UI
 
 ##### Enhancements
