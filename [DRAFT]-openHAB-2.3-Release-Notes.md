@@ -29,7 +29,18 @@ The following add-ons are newly introduced with the 2.3 release:
 * [Pentair Binding](https://docs.openhab.org/addons/bindings/pentair/readme.html)
 
 The following changes were done on existing 2.x add-ons:
-
+* [YamahaReceiver Binding](https://docs.openhab.org/addons/bindings/yamahareceiver/readme.html)
+  * Fix [#2758](https://github.com/openhab/openhab2-addons/issues/2758): [YamahaReceiver] Problem with HDMI input.
+  * Fix [#3034](https://github.com/openhab/openhab2-addons/issues/3034): [YamahaReceiver] VolumeDB is not updated.
+  * Fix [#3062](https://github.com/openhab/openhab2-addons/issues/3062): [YamahaReceiver] ‘Zone_2’ of Yamaha HTR-xxx receiver completely incontrollable.
+  * Fix [RX-V3900 compatibility](https://community.openhab.org/t/yamahareceiver-zone-discovery-not-working-with-rx-v3900/38350).
+  * Fix Tuner: The Tuner play info was not working (tested on HTR-4069).
+  * Feature: Added `Straight` surround program.
+  * Feature: Introduced zone channel settings for minimum and maximum volume in dB. 
+  * Feature: Added setting for default album image URL.
+  * Minor improvement (compatibility discovery, optimizations, developer documentation).
+  * *Compatibility break*: Changed underlying settings name to follow the lower camel case convention (see discussion [here](https://github.com/openhab/openhab2-addons/pull/3264)).
+  For main thing settings changed from `HOST` to `host`, `PORT` to `port`. For zone thing settings changed from `ZONE` to `zone`. See the updated binding documentation. Recommended to re-add your things (via PaperUI) and set new settings.
 #### Paper UI
 
 ##### Enhancements
