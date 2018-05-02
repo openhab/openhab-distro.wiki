@@ -29,7 +29,7 @@ The following add-ons are newly introduced with the 2.3 release:
 * [Pentair Binding](https://docs.openhab.org/addons/bindings/pentair/readme.html)
 
 The following changes were done on existing 2.x add-ons:
-* [YamahaReceiver Binding](https://docs.openhab.org/addons/bindings/yamahareceiver/readme.html)
+* [Yamaha Receiver Binding](https://docs.openhab.org/addons/bindings/yamahareceiver/readme.html)
   * Fix [#2758](https://github.com/openhab/openhab2-addons/issues/2758): [YamahaReceiver] Problem with HDMI input.
   * Fix [#3034](https://github.com/openhab/openhab2-addons/issues/3034): [YamahaReceiver] VolumeDB is not updated.
   * Fix [#3062](https://github.com/openhab/openhab2-addons/issues/3062): [YamahaReceiver] ‘Zone_2’ of Yamaha HTR-xxx receiver completely incontrollable.
@@ -149,6 +149,10 @@ Now that openHAB has updated, you only need to run the above commands again for 
 
 
 #### General Changes
+
+##### Nest Binding
+
+The `camera` Thing Type now has channel groups. Add `camera#` before the channel ID in the channel UID of existing camera channels
 
 ##### Oceanic Binding
 
