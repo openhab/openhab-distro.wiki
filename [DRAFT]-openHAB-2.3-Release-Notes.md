@@ -152,7 +152,7 @@ Now that openHAB has updated, you only need to run the above commands again for 
 
 ##### Nest Binding
 
-The `camera` Thing Type now has channel groups. Add `camera#` before the channel ID in the channel UID of existing camera channels
+The `camera` Thing Type now has channel groups. Add `camera#` before the channel ID in the channel UID of existing camera channels. The `time_to_target_mins` channel of the `thermostat` Thing Type is renamed to `time_to_target`.
 
 ##### Oceanic Binding
 
