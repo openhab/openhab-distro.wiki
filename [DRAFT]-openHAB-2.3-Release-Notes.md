@@ -158,6 +158,8 @@ The `camera` Thing Type now has channel groups. Add `camera#` before the channel
 
 The Netatmo binding is now using the new unit of measurement system allowing easy unit conversions. Item types have to be updated like for example replacing `Number`by `Number:Temperature` for the temperature channnels.
 
+The following channels were removed: `BoilerOn`, `BoilerOff`, `Unit`, `WindUnit` and `PressureUnit`.
+
 ##### Oceanic Binding
 
 The ```softener``` Thing Type does no longer exist and is replaced by the ```serial``` and ```ethernet``` Thing Types
