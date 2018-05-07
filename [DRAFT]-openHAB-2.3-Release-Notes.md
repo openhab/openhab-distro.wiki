@@ -154,6 +154,14 @@ Now that openHAB has updated, you only need to run the above commands again for 
 
 The `camera` Thing Type now has channel groups. Add `camera#` before the channel ID in the channel UID of existing camera channels. The `time_to_target_mins` channel of the `thermostat` Thing Type is renamed to `time_to_target`.
 
+##### Netatmo Binding
+
+The Netatmo binding is now using the new unit of measurement system allowing easy unit conversions. Item types have to be updated like for example replacing `Number`by `Number:Temperature` for the temperature channnels.
+
 ##### Oceanic Binding
 
 The ```softener``` Thing Type does no longer exist and is replaced by the ```serial``` and ```ethernet``` Thing Types
+
+##### Weather Underground Binding
+
+The Weather Underground binding is now using the new unit of measurement system allowing easy unit conversions. Item types have to be updated like for example replacing `Number`by `Number:Temperature` for the temperature channnels.
