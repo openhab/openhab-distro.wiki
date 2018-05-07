@@ -150,6 +150,10 @@ Now that openHAB has updated, you only need to run the above commands again for 
 
 #### General Changes
 
+##### Chart settings
+
+The path to the chart settings was updated from `org.eclipse.smarthome.ui.chart` to `org.eclipse.smarthome.chart`.
+
 ##### Nest Binding
 
 The `camera` Thing Type now has channel groups. Add `camera#` before the channel ID in the channel UID of existing camera channels. The `time_to_target_mins` channel of the `thermostat` Thing Type is renamed to `time_to_target`.
