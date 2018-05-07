@@ -160,7 +160,7 @@ The `camera` Thing Type now has channel groups. Add `camera#` before the channel
 
 ##### Netatmo Binding
 
-The Netatmo binding is now using the new unit of measurement system allowing easy unit conversions. Item types have to be updated like for example replacing `Number`by `Number:Temperature` for the temperature channnels.
+The Netatmo binding is now using the new unit of measurement system allowing easy unit conversions. Item types have to be updated like for example replacing `Number`by `Number:Temperature` for the temperature channnels. An update of the rules based on these items could be necessary too.
 
 The following channels were removed: `BoilerOn`, `BoilerOff`, `Unit`, `WindUnit` and `PressureUnit`.
 
@@ -170,4 +170,4 @@ The ```softener``` Thing Type does no longer exist and is replaced by the ```ser
 
 ##### Weather Underground Binding
 
-The Weather Underground binding is now using the new unit of measurement system allowing easy unit conversions. Item types have to be updated like for example replacing `Number`by `Number:Temperature` for the temperature channnels.
+The Weather Underground binding is now using the new unit of measurement system allowing easy unit conversions. Item types have to be updated like for example replacing `Number`by `Number:Temperature` for the temperature channnels. An update of the rules based on these items could be necessary too.
