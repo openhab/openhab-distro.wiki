@@ -136,6 +136,6 @@ Major changes have been merged to support features such as security. All things 
 
 This binding is now using UoM. 'wind-speed-ms' and 'wind-speed-knots' channels have been replaced by a single 'wind-speed' channel.
 
-### Amazonechocontrol Binding
+### Amazonechocontrol Binding (Not yet merged in the snapshotbuild. Pending [PR](https://github.com/openhab/openhab2-addons/pull/4177)).
 
 The Account thing does not have settings anymore. The new version will not longer store your amazon credentials. You have to login at amazon once again through the proxy server http(s)://<YourOpenHAB>/amazonechocontrol. This will create a refresh token which is internal stored for the authentication. Furthermore is the polling replaced through a web socket connection.  
