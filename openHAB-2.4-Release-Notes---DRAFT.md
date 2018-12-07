@@ -124,6 +124,12 @@ The 'kilometer' and 'miles' channels have been replaced by a new 'distance' chan
 
 The 'currentWatt' and 'maxWatt' channels have been replaced with 'currentPower' and 'maxPower' channels
 
+#### Milight Binding
+
+* The various available bulb types do not appear in the Paper UI Inbox anymore.
+  The correct bulb need to be added manually.
+* The bulb "zone" is now a configuration. Bulb Things need to be recreated to apply this change.
+
 #### WeatherUnderground Binding
 
 A bridge has been added on top of the current things, you need to add a bridge containing your api-key.
