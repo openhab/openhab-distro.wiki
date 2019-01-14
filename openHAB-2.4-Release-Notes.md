@@ -485,6 +485,8 @@ As there are now new versions of the
 
 bindings, their version 1 has been moved to the legacy add-ons, which means that you need to activate "legacy add-on support" (in your addons.cfg or through Paper UI) in order to keep using them.
 
+Also note that Yahoo has shut down their weather API, so although the Yahoo Weather binding is available in the distro, it unfortunately won't function anymore.
+
 #### Astro Binding
 
 The 'kilometer' and 'miles' channels have been replaced by a new 'distance' channel
