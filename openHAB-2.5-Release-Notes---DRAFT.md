@@ -7,6 +7,13 @@ t.b.d.
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
-#### Abc Binding
+#### OneWire Binding
 
-blablabla...
+The thing types `ms-th` and `ms-tv` have been marked deprecated and will be updated to `ms-tx` automatically. 
+The thing types `counter2`, `digitalio`, `digitalio2`, `digitalio8`, `ibutton`, `temperature` have been marked deprecated and will be updated to `basic` automatically. 
+
+Please note that auto-upgraded things keep their thing UID _including the deprecated thing type_.
+
+Manually (via textual configuration) defined things need to be changed to `ms-tx` or `basic` respectively. 
+
+Deprecated thing types will will be removed with the next official release.
