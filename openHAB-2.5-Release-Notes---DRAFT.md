@@ -17,3 +17,7 @@ Please note that auto-upgraded things keep their thing UID _including the deprec
 Manually (via textual configuration) defined things need to be changed to `ms-tx` or `basic` respectively. 
 
 Deprecated thing types will will be removed with the next official release.
+
+#### Sen.se Persistence Service
+
+The Sen.se service has been discontinued, therefore there is no longer any use of this openHAB persistence service. It has thus be removed from the distribution.
