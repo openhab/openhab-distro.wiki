@@ -7,6 +7,11 @@ t.b.d.
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
+#### JSR223 Scripts
+
+All Java classes in the `org.eclipse.smarthome.automation` package have been moved to the `org.openhab.core.automation` package.
+When JSR223 scripts have imports referencing these packages they need to be updated.
+
 #### OneWire Binding
 
 The thing types `ms-th` and `ms-tv` have been marked deprecated and will be updated to `ms-tx` automatically. 
@@ -16,7 +21,7 @@ Please note that auto-upgraded things keep their thing UID _including the deprec
 
 Manually (via textual configuration) defined things need to be changed to `ms-tx` or `basic` respectively. 
 
-Deprecated thing types will will be removed with the next official release.
+Deprecated thing types will be removed with the next official release.
 
 #### Sen.se Persistence Service
 
