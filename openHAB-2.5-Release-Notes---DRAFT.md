@@ -12,6 +12,22 @@ t.b.d.
 All Java classes in the `org.eclipse.smarthome.automation` package have been moved to the `org.openhab.core.automation` package.
 When JSR223 scripts have imports referencing these packages they need to be updated.
 
+#### Legacy add-ons
+
+The following openHAB 1.x add-ons have been replaced by openHAB 2.x add-ons and are now part of the legacy add-ons:
+
+* Denon Binding
+* IHC Binding
+* KM200 Binding
+* Mail Action
+* Neohub Binding
+* Network UPS Tools Binding
+* Pushbullet Action
+* SNMP Binding
+
+To continue using legacy add-ons, enable "Include Legacy 1.x Bindings" in the UI system configuration.
+When using file based configuration add `legacy = true` to `addons.cfg`.
+
 #### OneWire Binding
 
 The thing types `ms-th` and `ms-tv` have been marked deprecated and will be updated to `ms-tx` automatically. 
