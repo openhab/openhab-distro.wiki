@@ -7,10 +7,15 @@ t.b.d.
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
-#### JSR223 Scripts
+#### Scripted Automation (JSR223)
 
 All Java classes in the `org.eclipse.smarthome.automation` package have been moved to the `org.openhab.core.automation` package.
-When JSR223 scripts have imports referencing these packages they need to be updated.
+When scripted automation has imports referencing these packages, they need to be updated.
+The latest helper libraries have been updated to check which libraries are available, so that they are also backwards compatible with previous openHAB versions.
+
+#### Next Generation Rule Engine
+
+Rules created through Paper UI, REST API and directly in JSON files will be have the DTO modified by the upgrate script. If the upgrate script is not used, OH will need to be shutdown and all references to org.eclipse.smarthome.automation.dto.RuleDTO need to be changed to org.openhab.core.automation.dto.RuleDTO in $OPENHAB_USERDATA/jsondb/automation_rules.json, $OPENHAB_USERDATA/jsondb/automation_rules_disabled.json, and in any backups of these files in $OPENHAB_USERDATA/jsondb/backup/.
 
 #### Legacy add-ons
 
