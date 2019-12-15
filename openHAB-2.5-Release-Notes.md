@@ -6,7 +6,7 @@ You can find the most relevant ones listed in detail below.
 ##### Quick links:
 
 * Notes about new [add-ons](#newaddons)
-* Notes about the [Core runtime](#core-runtime)
+* Notes about the [core runtime](#core-runtime)
 * Notes about the [add-ons](#addons)
 * Notes about the [legacy add-ons](#addons1)
 * Upgrade Process for [openHABian](#openhabian), [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
