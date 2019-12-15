@@ -541,7 +541,13 @@ Official update scripts are available that let you update your 2.4 installation 
 
 #### REST Docs
 
-This add-on is now part of the UIs. When previously installed using a UI, uninstall the REST Docs before updating and reinstall it after the update to prevent errors. When installing it using textual configuration, update 'services/addons.cfg' by removing 'restdocs' from 'misc' and add it to 'ui' instead.
+This add-on is now part of the UIs. When previously installed using a UI, uninstall the REST Docs before updating and reinstall it after the update to prevent errors. When installing it using textual configuration, update `services/addons.cfg` by removing `restdocs` from `misc` and add it to `ui` instead.
+
+#### Textual Configuration
+
+All add-ons (including UIs) now use the openHAB configuration namespace. 
+Because the openHAB namespace is the default namespace, update the add-on configuration files in the `services` directory by removing the namespace from the keys.
+For example replace `org.eclipse.smarthome.basicui:defaultSitemap=demo` in `services/basicui.cfg` with `defaultSitemap=demo` .
 
 #### Scripted Automation (JSR223)
 
