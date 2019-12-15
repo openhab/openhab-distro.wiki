@@ -539,6 +539,10 @@ Official update scripts are available that let you update your 2.4 installation 
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
+#### REST Docs
+
+This add-on is now part of the UIs. When previously installed using a UI, uninstall the REST Docs before updating and reinstall it after the update to prevent errors. When installing it using textual configuration, update 'services/addons.cfg' by removing 'restdocs' from 'misc' and add it to 'ui' instead.
+
 #### Scripted Automation (JSR223)
 
 All Java classes in the `org.eclipse.smarthome.automation` package have been moved to the `org.openhab.core.automation` package.
@@ -547,9 +551,9 @@ The latest helper libraries have been updated to check which libraries are avail
 
 #### Next Generation Rule Engine
 
-Rules created through Paper UI, REST API and directly in JSON files will be have the DTO modified by the upgrate script. If the upgrate script is not used, OH will need to be shutdown and all references to org.eclipse.smarthome.automation.dto.RuleDTO need to be changed to org.openhab.core.automation.dto.RuleDTO in $OPENHAB_USERDATA/jsondb/automation_rules.json, $OPENHAB_USERDATA/jsondb/automation_rules_disabled.json, and in any backups of these files in $OPENHAB_USERDATA/jsondb/backup/.
+Rules created through Paper UI, REST API and directly in JSON files will be have the DTO modified by the upgrade script. If the upgrade script is not used, openHAB will need to be shutdown and all references to `org.eclipse.smarthome.automation.dto.RuleDTO` need to be changed to `org.openhab.core.automation.dto.RuleDTO` in `$OPENHAB_USERDATA/jsondb/automation_rules.json`, `$OPENHAB_USERDATA/jsondb/automation_rules_disabled.json` and in any backups of these files in `$OPENHAB_USERDATA/jsondb/backup/`.
 
-#### Legacy add-ons
+#### Legacy Add-ons
 
 The following openHAB 1.x add-ons have been replaced by openHAB 2.x add-ons and are now part of the legacy add-ons:
 
@@ -565,7 +569,39 @@ The following openHAB 1.x add-ons have been replaced by openHAB 2.x add-ons and 
 To continue using legacy add-ons, enable "Include Legacy 1.x Bindings" in the UI system configuration.
 When using file based configuration add `legacy = true` to `addons.cfg`.
 
-#### OneWire Binding
+#### Discontinued Add-ons
+
+##### Azure IoT
+
+Due to changes in the Azure API, this add-on is no longer working and has been removed.
+
+##### Sen.se Persistence Service
+
+The Sen.se service has been discontinued, therefore there is no longer any use of this openHAB persistence service. It has thus be removed from the distribution.
+
+#### Breaking Changes in Add-ons
+
+##### DarkSky Binding
+
+The item type of 'rain' and 'snow' channels have been changed to 'Number:Speed'.
+
+##### EnOcean Binding
+
+Channel 'receivingState' has been removed, because this was a string containing many information. For this, there are three new channels: 'rssi', 'repeatCount' and 'lastReceived'.
+
+##### Homekit
+
+Some tags have been renamed. Old names will not be supported in future versions. Please check documentation.
+
+##### LGWebOS Binding
+
+The binding parameter 'localIP' has been removed. The binding now uses system defaults for network communication. The thing type parameter 'deviceId' is no longer a parameter, but a property. Parameters 'host' and 'key' have been added.
+
+##### MQTT Binding
+
+Homie channel names may have changed if special characters are used for MQTT topic names.
+
+##### OneWire Binding
 
 The thing types `ms-th` and `ms-tv` have been marked deprecated and will be updated to `ms-tx` automatically. 
 The thing types `counter2`, `digitalio`, `digitalio2`, `digitalio8`, `ibutton`, `temperature` have been marked deprecated and will be updated to `basic` automatically. 
@@ -576,6 +612,35 @@ Manually (via textual configuration) defined things need to be changed to `ms-tx
 
 Deprecated thing types will be removed with the next official release.
 
-#### Sen.se Persistence Service
+##### OpenSprinkler Binding
 
-The Sen.se service has been discontinued, therefore there is no longer any use of this openHAB persistence service. It has thus be removed from the distribution.
+The stationXX channels have been removed and replaced by a bridge/thing combination. See documentation for further information.
+
+##### OpenSprinkler Binding
+
+The Pi interface was removed, as it does not provide all of the features of the binding anymore. Please use the HTTP interface instead.
+
+##### senseBox Binding
+
+The senseBox binding is now using Units of Measurements, and the channel name for Illuminance has changed. The Items must be reconfigured.
+
+##### Somfytahoma Binding
+
+The following channels have been renamed: 'cyclic_button_state' to 'cyclic_button', 'battery_status_state' to 'battery_status' and 'lighting_led_pod_mod_state' to 'lighting_led_pod_mode'.
+
+##### Systeminfo Binding
+
+The 'cpu#load' channel has been removed because the OSHI library no longer provides this information.
+
+##### TP-Link Smart Home Binding
+
+The energy and rssi channels are now using Units of Measurements. Items must be adapted and the things must be recreated.
+
+##### Tesla Binding 
+
+The binding has been heavily refactored. It is required to delete old Tesla Things and set them up from scratch.
+
+##### Vitotronic Binding
+
+The following channels have been renamed: 'outsite_temp' to 'outside_temp', 'pelletburner:power' to 'pelletburner:powerlevel', 'party_temp' to 'party_temp_setpoint' and 'save_temp' to 'save_temp_setpoint'
+
