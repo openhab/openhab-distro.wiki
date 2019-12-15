@@ -59,7 +59,7 @@ The following add-ons are newly introduced with the 2.5 release:
 | [**Ruuvi Tag**](https://www.openhab.org/addons/bindings/bluetooth.ruuvitag/) | Binding | [#4913](https://github.com/openhab/openhab2-addons/pull/4913) |
 | [**Shelly**](https://www.openhab.org/addons/bindings/shelly/) | Binding | [#6320](https://github.com/openhab/openhab2-addons/pull/6320) |
 | [**Siemens RDS**](https://www.openhab.org/addons/bindings/siemensrds/) | Binding | [#5739](https://github.com/openhab/openhab2-addons/pull/5739) |
-| [**SinopÃ©**](https://www.openhab.org/addons/bindings/sinope/) | Binding | [#3099](https://github.com/openhab/openhab2-addons/pull/3099) |
+| [**Sinope**](https://www.openhab.org/addons/bindings/sinope/) | Binding | [#3099](https://github.com/openhab/openhab2-addons/pull/3099) |
 | [**SNMP**](https://www.openhab.org/addons/bindings/snmp/) | Binding | [#5591](https://github.com/openhab/openhab2-addons/pull/5591) |
 | [**SonyProjector**](https://www.openhab.org/addons/bindings/sonyprojector/) | Binding | [#4842](https://github.com/openhab/openhab2-addons/pull/4842) |
 | [**Spotify**](https://www.openhab.org/addons/bindings/spotify/) | Binding | [#2295](https://github.com/openhab/openhab2-addons/pull/2295) |
@@ -79,7 +79,7 @@ The following add-ons are newly introduced with the 2.5 release:
 | *New Feature* | [506](https://github.com/openhab/openhab-core/pull/506) |  Added Ephemeris service |
 |  | [611](https://github.com/openhab/openhab-core/pull/611) |  Binary to JSON converter initial contribution |
 | *Enhancements* | [6777](https://github.com/eclipse/smarthome/pull/6777) |  Added min, max and step parameters for slider widget |
-|  | [6810](https://github.com/eclipse/smarthome/pull/6810) |  Added support of unit "Deutsche Haerte (Â°dH)" |
+|  | [6810](https://github.com/eclipse/smarthome/pull/6810) |  Added support of unit "Deutsche Haerte (°dH)" |
 |  | [6864](https://github.com/eclipse/smarthome/pull/6864) | Update children of disabled bridge to UNINITIALIZED/BRIDGE_UNINITIALIZED |
 |  | [588](https://github.com/openhab/openhab-core/pull/588) |  Added units mm/h, in/h and MW/h |
 |  | [617](https://github.com/openhab/openhab-core/pull/617) |  Added standard gravity and dBm Units |
