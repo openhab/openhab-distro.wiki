@@ -68,6 +68,7 @@ The following add-ons are newly introduced with the 2.5 release:
 | [**Vektiva**](https://www.openhab.org/addons/bindings/vektiva/) | Binding | [#4626](https://github.com/openhab/openhab2-addons/pull/4626) |
 | [**VolvoOnCall**](https://www.openhab.org/addons/bindings/volvooncall/) | Binding | [#3740](https://github.com/openhab/openhab2-addons/pull/3740) |
 | [**XmlTV**](https://www.openhab.org/addons/bindings/xmltv/) | Binding | [#3688](https://github.com/openhab/openhab2-addons/pull/3688) |
+| [**XMPPClient**](https://www.openhab.org/addons/bindings/xmppclient/) | Binding | [#5433](https://github.com/openhab/openhab2-addons/pull/5433) |
 
 <a name="core-runtime">
 
@@ -571,6 +572,7 @@ The following openHAB 1.x add-ons have been replaced by openHAB 2.x add-ons and 
 * Network UPS Tools Binding
 * Pushbullet Action
 * SNMP Binding
+* XMPP Action
 
 To continue using legacy add-ons, enable "Include Legacy 1.x Bindings" in the UI system configuration.
 When using file based configuration add `legacy = true` to `addons.cfg`.
