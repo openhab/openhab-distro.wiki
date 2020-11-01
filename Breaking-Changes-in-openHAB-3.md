@@ -12,6 +12,8 @@ This page is meant to collect the breaking changes that users should be aware of
 * The compatibility layer is gone, so 1.x add-ons will no longer work. If you rely on them and there isn't a new add-on in openHAB 3 for it (yet), you can make use of the new "remote openHAB" binding, which allows to keep an old openHAB 2 instance running with the required add-ons and include it into an openHAB 3 setup.
 * The admininstration-related parts of the REST API are now secured, which eliminates many potential attacks from malware in the local network. As a side-effect, some inofficial/custom 3rd party integrations might not work anymore as expected.
 * The "Embedded broker" (Moquette) add-on has been removed due to Moquette being an abandoned project with majors bugs that won't be fixed anymore. Please use a separate MQTT broker like Mosquitto instead.
+* The updated rrd4j persistence service got changed **default** database setups. Users of the **default** database setup of rrd4j Version 1 should note the changed setup for the now three different defaults. By the further use of rrd4j with no custom database setup the history would be lost!
+In order to keep the history a custom setup, using the former default settings, is needed.
 
 ## Breaking Changes for Developers
 
