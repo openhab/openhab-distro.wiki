@@ -14,6 +14,7 @@ This page is meant to collect the breaking changes that users should be aware of
 * The "Embedded broker" (Moquette) add-on has been removed due to Moquette being an abandoned project with majors bugs that won't be fixed anymore. Please use a separate MQTT broker like Mosquitto instead.
 * The updated rrd4j persistence service got changed **default** database setups. Users of the **default** database setup of rrd4j Version 1 should note the changed setup for the now three different defaults. By the further use of rrd4j with no custom database setup the history would be lost!
 In order to keep the history a custom setup, using the former default settings, is needed.
+* The new Zoneminder binding in openHAB 3 is no longer compatible with Zoneminder versions earlier than 1.34.0. 
 
 ## Breaking Changes for Developers
 
