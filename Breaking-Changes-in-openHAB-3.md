@@ -14,6 +14,8 @@ This page is meant to collect the breaking changes that users should be aware of
 You can use the `openhab:users` in the console to add or change users.
 * Logging definitions have changed to XML format. Your definitions in `$OPENHAB_USERDATA/org.ops4j.pax.logging.cfg` will be replaced by new defaults in `log4j2.xml`.
 
+While there has not really been any substantial change, read [this updated docs section](https://www.openhab.org/docs/configuration/) for a summary of best pratices.
+
 ### Rules
 #### NGRE
 The next-gen rule engine (NGRE) of openHAB 2.5 has now become the official rule engine within openHAB.
