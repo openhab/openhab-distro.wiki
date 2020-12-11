@@ -22,9 +22,9 @@ If you do, rule execution will terminate with an exception saying `Cannot create
 
 #### rules DSL
 Good news is that rule DSL files are _almost_ not impacted by this change. Nonetheless, there is the need to revisit existing rules since there were a couple of breaking changes in the DSL syntax. Note it's best practice to make your rules compatible _ahead of time_ while you still run on OH2.5. 
-* Rules now use Java Time API instead of Jodatime so some expressions need to be adapted:
-  `getHourOfDay → getHour, getMinuteOfHour → getMinute, getMonthOfYear → MonthValue`
-  Some comparisons may no longer work and you may need to use `isAfter()/isBefore()` instead.
+* Rules now use Java Time API instead of Jodatime so some expressions need to be adapted:<br>
+  `getHourOfDay → getHour, getMinuteOfHour → getMinute, getMonthOfYear → getMonthValue`<br>
+  Some "simple" `>`and `<` comparisons may no longer work and you may need to use `isAfter()/isBefore()` instead.
   You can replace occurrences of `now` by `ZonedDateTime::now` in your 2.5 rules. Use `import java.time.ZonedDateTime`.
   See also [this thread](https://community.openhab.org/t/datetime-conversion-openhab-2-x/54266) for more information.
 * The action `executeCommandLine()` has a new syntax and needs to be adapted in DSL rule files.
