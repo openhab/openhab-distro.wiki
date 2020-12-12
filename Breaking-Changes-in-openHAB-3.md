@@ -19,8 +19,8 @@ While there has not really been any substantial change, read [this updated docs 
 ### Rules
 #### NGRE
 The next-gen rule engine (NGRE) of openHAB 2.5 has now become the official rule engine within openHAB.
-* you may no longer have overlapping triggers such as for two different states of the same Item or for an Item _and_ for a Member of <Group> with the Item being a member of the group.
-If you do, rule execution will terminate with an exception saying `Cannot create a duplicate value 'newState'`.
+* you should no longer have overlapping triggers such as for two different states of the same Item or for an Item _and_ for a Member of <Group> with the Item being a member of the group.
+If you do, rule execution _may_ terminate with an exception saying `Cannot create a duplicate value 'newState'`. (Subject to analysis, looking to reproduce)
 * The implicit variable `triggeringItem` is now only available for "Member of" triggers - all other item state/command triggers now have an implicit variable `triggeringItemName` instead.
 
 #### rules DSL
