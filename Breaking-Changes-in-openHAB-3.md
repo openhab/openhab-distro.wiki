@@ -34,6 +34,7 @@ Good news is that rule DSL files are _almost_ not impacted by this change. Nonet
 
 ### Add-ons
 
+* iCalendar: calendar is now a Bridge instead of a plain thing. Readding the calendar or changing the configuration in text files is necessary.
 * The "Embedded broker" (Moquette) add-on has been removed due to Moquette being an abandoned project with major bugs that won't be fixed anymore. Please use a separate MQTT broker like Mosquitto instead.
 * The new Zoneminder binding in openHAB 3 is no longer compatible with Zoneminder versions earlier than 1.34.0. 
 
