@@ -29,7 +29,7 @@ Good news is that rule DSL files are _almost_ not impacted by this change. Nonet
   `getHourOfDay → getHour, getMinuteOfHour → getMinute, getMonthOfYear → getMonthValue`<br>
   Some simple `>`and `<` comparisons may no longer work and you may need to use `isAfter()/isBefore()` instead.
   You can replace occurrences of `now` by `ZonedDateTime::now` in your 2.5 rules. Use `import java.time.ZonedDateTime`.
-  See also [this thread](https://community.openhab.org/t/datetime-conversion-openhab-2-x/54266) for more information.
+  See also [this thread](https://community.openhab.org/t/datetime-conversion-openhab-3-x/107197) for more information.
 * The action `executeCommandLine()` has a new syntax and needs to be adapted in DSL rule files.
 
 ### Add-ons
