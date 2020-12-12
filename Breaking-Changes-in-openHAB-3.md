@@ -38,6 +38,10 @@ Good news is that rule DSL files are _almost_ not impacted by this change. Nonet
 * The "Embedded broker" (Moquette) add-on has been removed due to Moquette being an abandoned project with major bugs that won't be fixed anymore. Please use a separate MQTT broker like Mosquitto instead.
 * The new Zoneminder binding in openHAB 3 is no longer compatible with Zoneminder versions earlier than 1.34.0. 
 
+### Old UIs
+
+* Sitemap: the server is no more providing a default sitemap.
+
 
 ## Breaking Changes for Developers
 
