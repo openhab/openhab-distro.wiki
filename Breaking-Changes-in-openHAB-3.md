@@ -41,6 +41,7 @@ Good news is that rule DSL files are _almost_ not impacted by this change. Nonet
 ### Old UIs
 
 * Sitemap: the server is no more providing a default sitemap.
+* Classic UI: Classic UI has been removed from the OH3 distribution.
 
 
 ## Breaking Changes for Developers
