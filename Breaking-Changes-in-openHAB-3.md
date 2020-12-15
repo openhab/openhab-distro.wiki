@@ -17,14 +17,10 @@ You can use the `openhab:users` in the console to add or change users.
 While there has not really been any substantial change, read [this updated docs section](https://www.openhab.org/docs/configuration/) for a summary of best pratices.
 
 ### Rules
-#### NGRE
-The next-gen rule engine (NGRE) of openHAB 2.5 has now become the official rule engine within openHAB.
-* you should no longer have overlapping triggers such as for two different states of the same Item or for an Item _and_ for a Member of <Group> with the Item being a member of the group.
-If you do, rule execution _may_ terminate with an exception saying `Cannot create a duplicate value 'newState'`. (Subject to analysis, looking to reproduce)
-* The implicit variable `triggeringItem` is now only available for "Member of" triggers - all other item state/command triggers now have an implicit variable `triggeringItemName` instead.
 
-#### rules DSL
+The next-gen rule engine (NGRE) of openHAB 2.5 has now become the official rule engine within openHAB.
 Good news is that rule DSL files are _almost_ not impacted by this change. Nonetheless, there is the need to revisit existing rules since there were a couple of breaking changes in the DSL syntax. Note it's best practice to make your rules compatible _ahead of time_ while you still run on OH2.5. 
+* The implicit variable `triggeringItem` is now only available for "Member of" triggers - all other item state/command triggers now have an implicit variable `triggeringItemName` instead.
 * Rules now use Java Time API instead of Jodatime so some expressions need to be adapted:<br>
   `getHourOfDay → getHour, getMinuteOfHour → getMinute, getMonthOfYear → getMonthValue`<br>
   Some simple `>`and `<` comparisons may no longer work and you may need to use `isAfter()/isBefore()` instead.
