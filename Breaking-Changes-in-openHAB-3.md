@@ -24,9 +24,12 @@ Good news is that rule DSL files are _almost_ not impacted by this change. Nonet
 * Rules now use Java Time API instead of Jodatime so some expressions need to be adapted:<br>
   `getHourOfDay → getHour, getMinuteOfHour → getMinute, getMonthOfYear → getMonthValue`<br>
   Some simple `>`and `<` comparisons may no longer work and you may need to use `isAfter()/isBefore()` instead.
-  You can replace occurrences of `now` by `ZonedDateTime::now` in your 2.5 rules. Use `import java.time.ZonedDateTime`.
+  You can replace occurrences of `now` by `ZonedDateTime::now` in your 2.5 rules. Use `import java.time.ZonedDateTime`.<br>
   See also [this thread](https://community.openhab.org/t/datetime-conversion-openhab-3-x/107197) for more information.
 * The action `executeCommandLine()` has a new syntax and needs to be adapted in DSL rule files.
+
+### Persistence
+* `rrd4j` persistence is now enabled by default. The default strategy is to persist on every change and once a minute. There is no `rrd4j.persist` file though.
 
 ### Add-ons
 
