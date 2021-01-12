@@ -1,3 +1,5 @@
+# [Placeholder for release notes for release 3.1]
+
 ## New and Noteworthy
 
 The openHAB 3.1 release contains many new features, enhancements and bug fixes, both for the core runtime and for many add-ons.
@@ -8,7 +10,6 @@ You can find the most relevant ones listed in detail below.
 * Notes about new [add-ons](#newaddons)
 * Notes about the [core runtime](#core-runtime)
 * Notes about the [add-ons](#addons)
-* Notes about the [legacy add-ons](#addons1)
 * [Breaking Changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade) that require manual interaction after the upgrade.
 
 ## Relevant Changes
