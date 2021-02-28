@@ -118,3 +118,8 @@ Official update scripts are available that let you update your 3.0 installation 
 
 With 3.1 release many channels have been converted from Number to a quanityType number. e.g. temperature channels have been changed from Number to Number:Temperature. You need to update your item definition to the new definitions. Please see the binding readme for the item details for your device.
 
+##### Keba Binding
+
+Units of Measurements were introduced for the relevant channels.
+The channel 'pwmpilotcurrent' was replaced by 'maxpilotcurrentdutycyle'. 
+Items must be adapted and things created through the UI must be recreated.
