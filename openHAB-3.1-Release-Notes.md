@@ -768,6 +768,15 @@ The following add-ons are newly introduced with the 3.1 release:
 | **yioremote** | *Enhancements* | [10480](https://github.com/openhab/openhab-addons/pull/10480) |  Update and improve of the reconnection of the plugin |
 |  | *Bug Fixes* | [9574](https://github.com/openhab/openhab-addons/pull/9574) |  BugFix sendIRCode action |
 | | | | |
+| **Zigbee** | *Enhancements* | [620](https://github.com/openhab/org.openhab.binding.zigbee/pull/620) | Refactor channel converter to support device configuration during discovery |
+|  |  | [621](https://github.com/openhab/org.openhab.binding.zigbee/pull/621) | Update Z-Smart Systems ZigBee library to 1.3.10 |
+|  |  | [630](https://github.com/openhab/org.openhab.binding.zigbee/pull/630) | Add fingerprint CLI command |
+|  |  | [631](https://github.com/openhab/org.openhab.binding.zigbee/pull/631) | Improve management of command response handling |
+|  |  | [646](https://github.com/openhab/org.openhab.binding.zigbee/pull/646) | Add metering channels |
+|  |  | [654](https://github.com/openhab/org.openhab.binding.zigbee/pull/654) | Update to ZSS 1.4.0 |
+|  | *Bug Fixes* | [645](https://github.com/openhab/org.openhab.binding.zigbee/pull/645) | Don't reinitialise network multiple times |
+|  |  | [648](https://github.com/openhab/org.openhab.binding.zigbee/pull/648) | Persist network configuration after network is ONLINE |
+| | | | |
 | **zoneminder** | *Bug Fixes* | [9600](https://github.com/openhab/openhab-addons/pull/9600) |  Rework discovery to not use the thing handler thread |
 |  |  | [9672](https://github.com/openhab/openhab-addons/pull/9672) |  Fixed most recent event query |
 
