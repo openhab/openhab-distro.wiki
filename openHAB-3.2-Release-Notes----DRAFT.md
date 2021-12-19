@@ -52,6 +52,34 @@ The following improvements were made:
 
 ### Runtime
 
+| Type | Issue | Change |
+|-|-|-|
+| | | |
+| *Enhancements* | [2405](https://github.com/openhab/openhab-core/pull/2405) | Community Marketplace Add-on Service |
+|  | [2428](https://github.com/openhab/openhab-core/pull/2428) | Add semantics to default system channel types |
+|  | [2437](https://github.com/openhab/openhab-core/pull/2437) | Consistent ordering of entries in jsondb |
+|  | [2456](https://github.com/openhab/openhab-core/pull/2456) |  Make ScriptLibraryWatcher accessible for other languages than JS |
+|  | [2459](https://github.com/openhab/openhab-core/pull/2459) | Implement a listener for ScriptEngineFactory changes |
+|  | [2477](https://github.com/openhab/openhab-core/pull/2477) | Refine Rest Auth config parameters |
+|  | [2502](https://github.com/openhab/openhab-core/pull/2502) | ChartServlet bug fixes and improvements |
+|  | [2519](https://github.com/openhab/openhab-core/pull/2519) | Add ser2net mDNS USB serial discovery |
+|  | [2531](https://github.com/openhab/openhab-core/pull/2531) | Prevent shutdown of shared thread pool |
+|  | [2533](https://github.com/openhab/openhab-core/pull/2533) | Align item endpoint with items endpoint |
+|  | [2540](https://github.com/openhab/openhab-core/pull/2540) |  Log item name in warnings of ItemStateConditionHandler |
+|  | [2547](https://github.com/openhab/openhab-core/pull/2547) | mDNS / UPnP discovery internationalization |
+|  | [2549](https://github.com/openhab/openhab-core/pull/2549) | New exception class that incorporates support for internationalization |
+|  | [2567](https://github.com/openhab/openhab-core/pull/2567) |  Add variable 'triggeringChannel' to DSL rules |
+|  | [2570](https://github.com/openhab/openhab-core/pull/2570) | Add Timer.isCancelled() method |
+|  | [2587](https://github.com/openhab/openhab-core/pull/2587) |  Add basic time-related classes for usage in script and rules |
+| *Bug Fixes* | [2435](https://github.com/openhab/openhab-core/pull/2435) |  Allow UoM in 'ItemStateCondition' |
+|  | [2470](https://github.com/openhab/openhab-core/pull/2470) |  Handle IP v6 in X-Forwarded-Host header |
+|  | [2486](https://github.com/openhab/openhab-core/pull/2486) | Metrics improvements and fixes |
+|  | [2493](https://github.com/openhab/openhab-core/pull/2493) | Prevent NSEE when there is no AddonService |
+|  | [2508](https://github.com/openhab/openhab-core/pull/2508) | Fix add-on type inconsistencies |
+|  | [2563](https://github.com/openhab/openhab-core/pull/2563) | Fix NPE in WatchQueueReader |
+|  | [2577](https://github.com/openhab/openhab-core/pull/2577) | Fix IllegalStateException in IconServlet |
+|  | [2579](https://github.com/openhab/openhab-core/pull/2579) | Fix ConcurrentModificationException in ExpiringUserSecurityContextCache |
+|  | [2602](https://github.com/openhab/openhab-core/pull/2602) | Use Accept-Language header for locale in ConfigurableServiceResource |
 
 <a name="uis">
 
