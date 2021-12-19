@@ -27,6 +27,24 @@ The following add-ons are newly introduced with the 3.1 release:
 
 | Add-on | Type | Issue |
 |-|-|-|
+| [**amplipi**](https://www.openhab.org/addons/bindings/amplipi/) | Binding | [#10983](https://github.com/openhab/openhab-addons/pull/10983) |
+| [**anel**](https://www.openhab.org/addons/bindings/anel/) | Binding | [#10952](https://github.com/openhab/openhab-addons/pull/10952) |
+| [**dbquery**](https://www.openhab.org/addons/bindings/dbquery/) | Binding | [#8780](https://github.com/openhab/openhab-addons/pull/8780) |
+| [**deutschebahn**](https://www.openhab.org/addons/bindings/deutschebahn/) | Binding | [#11384](https://github.com/openhab/openhab-addons/pull/11384) |
+| [**dominoswiss**](https://www.openhab.org/addons/bindings/dominoswiss/) | Binding | [#11585](https://github.com/openhab/openhab-addons/pull/11585) |
+| [**ekey**](https://www.openhab.org/addons/bindings/ekey/) | Binding | [#10996](https://github.com/openhab/openhab-addons/pull/10996) |
+| [**ipobserver**](https://www.openhab.org/addons/bindings/ipobserver/) | Binding | [#10567](https://github.com/openhab/openhab-addons/pull/10567) |
+| [**mikrotik**](https://www.openhab.org/addons/bindings/mikrotik/) | Binding | [#10014](https://github.com/openhab/openhab-addons/pull/10014) |
+| [**orbitbhyve**](https://www.openhab.org/addons/bindings/orbitbhyve/) | Binding | [#10426](https://github.com/openhab/openhab-addons/pull/10426) |
+| [**proteusecometer**](https://www.openhab.org/addons/bindings/proteusecometer/) | Binding | [#11333](https://github.com/openhab/openhab-addons/pull/11333) |
+| [**pushsafer**](https://www.openhab.org/addons/bindings/pushsafer/) | Binding | [#10790](https://github.com/openhab/openhab-addons/pull/10790) |
+| [**renault**](https://www.openhab.org/addons/bindings/renault/) | Binding | [#11467](https://github.com/openhab/openhab-addons/pull/11467) |
+| [**SNCF**](https://www.openhab.org/addons/bindings/SNCF/) | Binding | [#11607](https://github.com/openhab/openhab-addons/pull/11607) |
+| [**souliss**](https://www.openhab.org/addons/bindings/souliss/) | Binding | [#11083](https://github.com/openhab/openhab-addons/pull/11083) |
+| [**Tapocontrol**](https://www.openhab.org/addons/bindings/Tapocontrol/) | Binding | [#11111](https://github.com/openhab/openhab-addons/pull/11111) |
+| [**Twitter**](https://www.openhab.org/addons/bindings/Twitter/) | Binding | [#10241](https://github.com/openhab/openhab-addons/pull/10241) |
+| [**wolfsmartset**](https://www.openhab.org/addons/bindings/wolfsmartset/) | Binding | [#10751](https://github.com/openhab/openhab-addons/pull/10751) |
+| [**jrubyscripting**](https://www.openhab.org/addons/automations/jrubyscripting/) | Automation | [#11538](https://github.com/openhab/openhab-addons/pull/11538) |
 
 <a name="core-runtime">
 
