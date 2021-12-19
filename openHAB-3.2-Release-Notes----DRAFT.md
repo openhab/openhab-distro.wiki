@@ -85,6 +85,41 @@ The following improvements were made:
 
 ### User Interfaces
 
+| UI | Type | Issue | Change |
+|-|-|-|-|
+| | | | |
+| **Basic UI** | *Bug Fixes* | [1132](https://github.com/openhab/openhab-webui/pull/1132) |  Fix handling of buttons when only 1 button |
+|  |  | [1139](https://github.com/openhab/openhab-webui/pull/1139) |  Fix color selector placement |
+| | | | |
+| **Main UI** | *Enhancements* | [1100](https://github.com/openhab/openhab-webui/pull/1100) | Plan layout for floorplan-like pages with system/custom widgets |
+|  |  | [1145](https://github.com/openhab/openhab-webui/pull/1145) | Update alexa integration with new metadata syntax |
+|  |  | [1158](https://github.com/openhab/openhab-webui/pull/1158) | Replace Add-on Management UI with Add-on Store |
+|  |  | [1173](https://github.com/openhab/openhab-webui/pull/1173) | Add rule template support |
+|  |  | [1175](https://github.com/openhab/openhab-webui/pull/1175) | Add click action to oh-gauge-card |
+|  |  | [1179](https://github.com/openhab/openhab-webui/pull/1179) | Expand Blockly with new blocks (part 1) & update to latest version |
+|  |  | [1187](https://github.com/openhab/openhab-webui/pull/1187) | Addition of graphical layer management for canvas layouts |
+|  |  | [1209](https://github.com/openhab/openhab-webui/pull/1209) | Add a Blockly block to define key/value dictionaries |
+|  |  | [1212](https://github.com/openhab/openhab-webui/pull/1212) | Blockly enhancements - scripts, ephemeris, persistence |
+|  |  | [1220](https://github.com/openhab/openhab-webui/pull/1220) | Update alexa blind and channel attributes |
+|  |  | [1222](https://github.com/openhab/openhab-webui/pull/1222) | Update alexa thermostat hold attribute |
+|  |  | [1223](https://github.com/openhab/openhab-webui/pull/1223) | Update alexa position state and tilt angle attributes |
+|  |  | [1225](https://github.com/openhab/openhab-webui/pull/1225) | Add Block Libraries |
+|  |  | [1226](https://github.com/openhab/openhab-webui/pull/1226) | Add missing homekit configurations |
+|  |  | [1230](https://github.com/openhab/openhab-webui/pull/1230) | Update position state action mappings default value |
+|  | *Bug Fixes* | [1148](https://github.com/openhab/openhab-webui/pull/1148) | Fix detection of protected user API operations |
+|  |  | [1149](https://github.com/openhab/openhab-webui/pull/1149) | oh-icon component improvements, Iconify icon support |
+|  |  | [1151](https://github.com/openhab/openhab-webui/pull/1151) | Correct mimetype for disabling/enabling things call |
+|  |  | [1156](https://github.com/openhab/openhab-webui/pull/1156) | Fix oh-icon's f7/material icons on mobile |
+|  |  | [1167](https://github.com/openhab/openhab-webui/pull/1167) | Fix oh-icon not updating |
+|  |  | [1177](https://github.com/openhab/openhab-webui/pull/1177) | Fix home page initialization logic |
+|  |  | [1202](https://github.com/openhab/openhab-webui/pull/1202) | Fix addons details serviceId |
+|  |  | [1208](https://github.com/openhab/openhab-webui/pull/1208) | Remove alexa camera stream basic auth parameters |
+|  |  | [1231](https://github.com/openhab/openhab-webui/pull/1231) | Fix add link "compatible item" logic |
+|  |  | [1232](https://github.com/openhab/openhab-webui/pull/1232) | Add link: add semantic tags from channel/channel type |
+|  |  | [1233](https://github.com/openhab/openhab-webui/pull/1233) | Add missing style parameter to oh-icon |
+|  |  | [1236](https://github.com/openhab/openhab-webui/pull/1236) | Fix Blockly timer code |
+|  |  | [1240](https://github.com/openhab/openhab-webui/pull/1240) | JSScripting tern fixes |
+|  |  | [1243](https://github.com/openhab/openhab-webui/pull/1243) | Check config before allowing oh-icon style customization |
 
 <a name="addons">
 
