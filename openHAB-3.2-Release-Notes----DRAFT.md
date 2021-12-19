@@ -23,7 +23,7 @@ openHAB 3.2 is fully backward compatibility to openHAB 3.1 setups - there are on
 
 ### New Add-ons
 
-The following add-ons are newly introduced with the 3.1 release:
+The following add-ons are newly introduced with the 3.2 release:
 
 | Add-on | Type | Issue |
 |-|-|-|
