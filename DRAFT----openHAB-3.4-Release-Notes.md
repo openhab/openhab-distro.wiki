@@ -508,8 +508,6 @@ The following improvements were made:
 | | | | |
 | **mimictts** | *Enhancements* | [13239](https://github.com/openhab/openhab-addons/pull/13239) |  Use http method POST instead of GET |
 | | | | |
-| **misc** | *Enhancements* | [13407](https://github.com/openhab/openhab-addons/pull/13407) | Update Shelly and Tradfri bindings for upgrade to Californium 2.7.3 |
-| | | | |
 | **mqtt** | *Enhancements* | [13303](https://github.com/openhab/openhab-addons/pull/13303) |  Add missing broker connection configuration parameters |
 |  |  | [13575](https://github.com/openhab/openhab-addons/pull/13575) |  Support mired<->Kelvin unit conversion |
 |  |  | [13604](https://github.com/openhab/openhab-addons/pull/13604) |  Set the proper unit in the state description |
