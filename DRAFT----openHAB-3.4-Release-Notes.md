@@ -1,6 +1,6 @@
 This is the official release of openHAB 3.4.0.
 
-The binaries are [available on our download page][(https://openhab.jfrog.io/artifactory/libs-release-local/org/openhab/distro/openhab/3.3.0/)](https://www.openhab.org/download/) and via "Stable" on our [APT repository](https://openhab.jfrog.io/artifactory/openhab-linuxpkg/pool/main/3.4.0).
+The binaries are [available on our download page](https://www.openhab.org/download/) and via "Stable" on our [APT repository](https://openhab.jfrog.io/artifactory/openhab-linuxpkg/pool/main/3.4.0).
 
 ## New and Noteworthy
 
