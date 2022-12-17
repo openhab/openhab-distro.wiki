@@ -19,6 +19,8 @@ openHAB 3.4 is fully backward compatible to openHAB 3.3 setups - there are only 
 
 ## Relevant Changes
 
+<a name="newaddons">
+
 ### New Add-ons
 
 The following add-ons are newly introduced:
@@ -42,6 +44,8 @@ The following add-ons are newly introduced:
 | [**tplinkrouter**](https://www.openhab.org/addons/bindings/tplinkrouter/) | Binding | [#13369](https://github.com/openhab/openhab-addons/pull/13369) |
 | [**Vizio**](https://www.openhab.org/addons/bindings/vizio/) | Binding | [#13309](https://github.com/openhab/openhab-addons/pull/13309) |
 | [**WebexTeams**](https://www.openhab.org/addons/bindings/webexteams/) | Binding | [#13492](https://github.com/openhab/openhab-addons/pull/13492) |
+
+<a name="core-runtime">
 
 The following improvements were made:
 
@@ -133,6 +137,72 @@ The following improvements were made:
 |  | [3216](https://github.com/openhab/openhab-core/pull/3216) | Fix AbstractScriptFileWatcher missing deletes on Windows |
 |  | [3219](https://github.com/openhab/openhab-core/pull/3219) | Fix BasicAuthentication for websockets |
 |  | [3223](https://github.com/openhab/openhab-core/pull/3223) | Fix wrong websocket topics |
+
+<a name="uis">
+
+### User Interfaces
+
+| UI | Type | Issue | Change |
+|-|-|-|-|
+| **Basic UI** | *Bug Fixes* | [1547](https://github.com/openhab/openhab-webui/pull/1547) | Consider item state for the color picker |
+|  |  | [1548](https://github.com/openhab/openhab-webui/pull/1548) | Fix the color picker |
+| | | | |
+| **CometVisu** | *Bug Fixes* | [1535](https://github.com/openhab/openhab-webui/pull/1535) | Various fixes for the CometVisu-manager backend |
+| | | | |
+| **HABot** | *Enhancements* | [1445](https://github.com/openhab/openhab-webui/pull/1445) |  Add default translations for WebPushNotificationAction |
+| | | | |
+| **HABPanel** | *Enhancements* | [1572](https://github.com/openhab/openhab-webui/pull/1572) | New Crowdin updates |
+| | | | |
+| **Main UI** | *Enhancements* | [1444](https://github.com/openhab/openhab-webui/pull/1444) | Item expire metadata: clarify ignore state update reset rules |
+|  |  | [1450](https://github.com/openhab/openhab-webui/pull/1450) | Allow loading file-based ruby scripts in rule editor |
+|  |  | [1453](https://github.com/openhab/openhab-webui/pull/1453) | New SIP client component & widget |
+|  |  | [1454](https://github.com/openhab/openhab-webui/pull/1454) | Use the new foregroundService for the image widget |
+|  |  | [1469](https://github.com/openhab/openhab-webui/pull/1469) | adds poster image option to video widget |
+|  |  | [1470](https://github.com/openhab/openhab-webui/pull/1470) | Use concurrent lazy loading for images |
+|  |  | [1474](https://github.com/openhab/openhab-webui/pull/1474) | Refactor ring & ring back tone to catch exception in sip-client |
+|  |  | [1487](https://github.com/openhab/openhab-webui/pull/1487) | Add missing sitemap attributes |
+|  |  | [1489](https://github.com/openhab/openhab-webui/pull/1489) | Readd alexa camera stream basic auth parameters |
+|  |  | [1495](https://github.com/openhab/openhab-webui/pull/1495) | Fix date comparison |
+|  |  | [1496](https://github.com/openhab/openhab-webui/pull/1496) | Finally the right implementation for parsing date formats |
+|  |  | [1498](https://github.com/openhab/openhab-webui/pull/1498) | Thing "actions" config param handling made generic |
+|  |  | [1499](https://github.com/openhab/openhab-webui/pull/1499) | Monitor SSE Connection Health |
+|  |  | [1510](https://github.com/openhab/openhab-webui/pull/1510) | Access screen info in expressions context |
+|  |  | [1519](https://github.com/openhab/openhab-webui/pull/1519) | Evaluate expressions in configuration Arrays & Update `actionPhotos` docs |
+|  |  | [1521](https://github.com/openhab/openhab-webui/pull/1521) | Use a custom servlet for serving files to support caching of files |
+|  |  | [1522](https://github.com/openhab/openhab-webui/pull/1522) | Update widget expression capabilities |
+|  |  | [1524](https://github.com/openhab/openhab-webui/pull/1524) | put boxes arround addons cards for better seperation |
+|  |  | [1539](https://github.com/openhab/openhab-webui/pull/1539) | Update GA metadata to current state |
+|  |  | [1540](https://github.com/openhab/openhab-webui/pull/1540) | Filter rules/scripts by id and rule status |
+|  |  | [1543](https://github.com/openhab/openhab-webui/pull/1543) | add support for further HomeKit parameters |
+|  |  | [1544](https://github.com/openhab/openhab-webui/pull/1544) | Update alexa camera stream basic auth parameters |
+|  |  | [1545](https://github.com/openhab/openhab-webui/pull/1545) | New sub-component for oh-cards footers to allow several text layouts |
+|  |  | [1549](https://github.com/openhab/openhab-webui/pull/1549) |  Add new list, item, persistence, text blocks |
+|  |  | [1554](https://github.com/openhab/openhab-webui/pull/1554) | Fix canvas layout display in full screen. |
+|  |  | [1556](https://github.com/openhab/openhab-webui/pull/1556) |  Add possibility to edit JSON variable keys in widgets |
+|  |  | [1557](https://github.com/openhab/openhab-webui/pull/1557) |  Add robots.txt to disallow search crawler |
+|  |  | [1558](https://github.com/openhab/openhab-webui/pull/1558) |  Extend default standalone/item/cell widget selection |
+|  |  | [1582](https://github.com/openhab/openhab-webui/pull/1582) | Add context parameter to rule action |
+|  | *Bug Fixes* | [1435](https://github.com/openhab/openhab-webui/pull/1435) | Hide 'NULL' group labels in oh-label-item, second take. |
+|  |  | [1436](https://github.com/openhab/openhab-webui/pull/1436) | Revert equipment accordion link styling. |
+|  |  | [1447](https://github.com/openhab/openhab-webui/pull/1447) | Fix running the dev server |
+|  |  | [1458](https://github.com/openhab/openhab-webui/pull/1458) | Fix identification of ruby scripts in editor |
+|  |  | [1459](https://github.com/openhab/openhab-webui/pull/1459) | Fix foreground service with modal pop-ups |
+|  |  | [1462](https://github.com/openhab/openhab-webui/pull/1462) | Fix the stepper from making phantom commands when a value is outside of the min/max |
+|  |  | [1472](https://github.com/openhab/openhab-webui/pull/1472) | Fix z-index of oh-masonry component (#1466) |
+|  |  | [1490](https://github.com/openhab/openhab-webui/pull/1490) | Allow overview page to be a fixed layout page (unsupported feature) (#1338) |
+|  |  | [1501](https://github.com/openhab/openhab-webui/pull/1501) | Fix config sheet & parameter group padding |
+|  |  | [1525](https://github.com/openhab/openhab-webui/pull/1525) | Input elements fix datetime-local and add datepicker time |
+|  |  | [1527](https://github.com/openhab/openhab-webui/pull/1527) | Temporarily remove state options check in analyzer |
+|  |  | [1530](https://github.com/openhab/openhab-webui/pull/1530) | Improve sitemap validation |
+|  |  | [1531](https://github.com/openhab/openhab-webui/pull/1531) | Fix evaluating arrays - cached expressions can be overwritten |
+|  |  | [1559](https://github.com/openhab/openhab-webui/pull/1559) | Fix items disappear from model if stateDescription is added |
+|  |  | [1564](https://github.com/openhab/openhab-webui/pull/1564) | Fix oh-trend sampling property |
+|  |  | [1574](https://github.com/openhab/openhab-webui/pull/1574) | Improve sitemap handling |
+|  |  | [1575](https://github.com/openhab/openhab-webui/pull/1575) | oh-sipclient: Fix microphone access stays active when foreground is left on iOS |
+|  |  | [1578](https://github.com/openhab/openhab-webui/pull/1578) | Normalize channel label before suggesting it as item name |
+|  |  | [1583](https://github.com/openhab/openhab-webui/pull/1583) | Fix inconsistent cell max-width |
+
+<a name="addons">
 
 ### Add-ons
 
@@ -641,68 +711,6 @@ The following improvements were made:
 | **wundergroundupdatereceiver** | *Bug Fixes* | [13327](https://github.com/openhab/openhab-addons/pull/13327) |  Regenerate trigger channel with proper type and more metadata and normalize channel names |
 | | | | |
 | **Zigbee** | *Enhancements* | [767](https://github.com/openhab/org.openhab.binding.zigbee/pull/767) | Add ZigBee firmware provider backed by GitHub repository |
-
-### User Interfaces
-
-| UI | Type | Issue | Change |
-|-|-|-|-|
-| **Basic UI** | *Bug Fixes* | [1547](https://github.com/openhab/openhab-webui/pull/1547) | Consider item state for the color picker |
-|  |  | [1548](https://github.com/openhab/openhab-webui/pull/1548) | Fix the color picker |
-| | | | |
-| **CometVisu** | *Bug Fixes* | [1535](https://github.com/openhab/openhab-webui/pull/1535) | Various fixes for the CometVisu-manager backend |
-| | | | |
-| **HABot** | *Enhancements* | [1445](https://github.com/openhab/openhab-webui/pull/1445) |  Add default translations for WebPushNotificationAction |
-| | | | |
-| **HABPanel** | *Enhancements* | [1572](https://github.com/openhab/openhab-webui/pull/1572) | New Crowdin updates |
-| | | | |
-| **Main UI** | *Enhancements* | [1444](https://github.com/openhab/openhab-webui/pull/1444) | Item expire metadata: clarify ignore state update reset rules |
-|  |  | [1450](https://github.com/openhab/openhab-webui/pull/1450) | Allow loading file-based ruby scripts in rule editor |
-|  |  | [1453](https://github.com/openhab/openhab-webui/pull/1453) | New SIP client component & widget |
-|  |  | [1454](https://github.com/openhab/openhab-webui/pull/1454) | Use the new foregroundService for the image widget |
-|  |  | [1469](https://github.com/openhab/openhab-webui/pull/1469) | adds poster image option to video widget |
-|  |  | [1470](https://github.com/openhab/openhab-webui/pull/1470) | Use concurrent lazy loading for images |
-|  |  | [1474](https://github.com/openhab/openhab-webui/pull/1474) | Refactor ring & ring back tone to catch exception in sip-client |
-|  |  | [1487](https://github.com/openhab/openhab-webui/pull/1487) | Add missing sitemap attributes |
-|  |  | [1489](https://github.com/openhab/openhab-webui/pull/1489) | Readd alexa camera stream basic auth parameters |
-|  |  | [1495](https://github.com/openhab/openhab-webui/pull/1495) | Fix date comparison |
-|  |  | [1496](https://github.com/openhab/openhab-webui/pull/1496) | Finally the right implementation for parsing date formats |
-|  |  | [1498](https://github.com/openhab/openhab-webui/pull/1498) | Thing "actions" config param handling made generic |
-|  |  | [1499](https://github.com/openhab/openhab-webui/pull/1499) | Monitor SSE Connection Health |
-|  |  | [1510](https://github.com/openhab/openhab-webui/pull/1510) | Access screen info in expressions context |
-|  |  | [1519](https://github.com/openhab/openhab-webui/pull/1519) | Evaluate expressions in configuration Arrays & Update `actionPhotos` docs |
-|  |  | [1521](https://github.com/openhab/openhab-webui/pull/1521) | Use a custom servlet for serving files to support caching of files |
-|  |  | [1522](https://github.com/openhab/openhab-webui/pull/1522) | Update widget expression capabilities |
-|  |  | [1524](https://github.com/openhab/openhab-webui/pull/1524) | put boxes arround addons cards for better seperation |
-|  |  | [1539](https://github.com/openhab/openhab-webui/pull/1539) | Update GA metadata to current state |
-|  |  | [1540](https://github.com/openhab/openhab-webui/pull/1540) | Filter rules/scripts by id and rule status |
-|  |  | [1543](https://github.com/openhab/openhab-webui/pull/1543) | add support for further HomeKit parameters |
-|  |  | [1544](https://github.com/openhab/openhab-webui/pull/1544) | Update alexa camera stream basic auth parameters |
-|  |  | [1545](https://github.com/openhab/openhab-webui/pull/1545) | New sub-component for oh-cards footers to allow several text layouts |
-|  |  | [1549](https://github.com/openhab/openhab-webui/pull/1549) |  Add new list, item, persistence, text blocks |
-|  |  | [1554](https://github.com/openhab/openhab-webui/pull/1554) | Fix canvas layout display in full screen. |
-|  |  | [1556](https://github.com/openhab/openhab-webui/pull/1556) |  Add possibility to edit JSON variable keys in widgets |
-|  |  | [1557](https://github.com/openhab/openhab-webui/pull/1557) |  Add robots.txt to disallow search crawler |
-|  |  | [1558](https://github.com/openhab/openhab-webui/pull/1558) |  Extend default standalone/item/cell widget selection |
-|  |  | [1582](https://github.com/openhab/openhab-webui/pull/1582) | Add context parameter to rule action |
-|  | *Bug Fixes* | [1435](https://github.com/openhab/openhab-webui/pull/1435) | Hide 'NULL' group labels in oh-label-item, second take. |
-|  |  | [1436](https://github.com/openhab/openhab-webui/pull/1436) | Revert equipment accordion link styling. |
-|  |  | [1447](https://github.com/openhab/openhab-webui/pull/1447) | Fix running the dev server |
-|  |  | [1458](https://github.com/openhab/openhab-webui/pull/1458) | Fix identification of ruby scripts in editor |
-|  |  | [1459](https://github.com/openhab/openhab-webui/pull/1459) | Fix foreground service with modal pop-ups |
-|  |  | [1462](https://github.com/openhab/openhab-webui/pull/1462) | Fix the stepper from making phantom commands when a value is outside of the min/max |
-|  |  | [1472](https://github.com/openhab/openhab-webui/pull/1472) | Fix z-index of oh-masonry component (#1466) |
-|  |  | [1490](https://github.com/openhab/openhab-webui/pull/1490) | Allow overview page to be a fixed layout page (unsupported feature) (#1338) |
-|  |  | [1501](https://github.com/openhab/openhab-webui/pull/1501) | Fix config sheet & parameter group padding |
-|  |  | [1525](https://github.com/openhab/openhab-webui/pull/1525) | Input elements fix datetime-local and add datepicker time |
-|  |  | [1527](https://github.com/openhab/openhab-webui/pull/1527) | Temporarily remove state options check in analyzer |
-|  |  | [1530](https://github.com/openhab/openhab-webui/pull/1530) | Improve sitemap validation |
-|  |  | [1531](https://github.com/openhab/openhab-webui/pull/1531) | Fix evaluating arrays - cached expressions can be overwritten |
-|  |  | [1559](https://github.com/openhab/openhab-webui/pull/1559) | Fix items disappear from model if stateDescription is added |
-|  |  | [1564](https://github.com/openhab/openhab-webui/pull/1564) | Fix oh-trend sampling property |
-|  |  | [1574](https://github.com/openhab/openhab-webui/pull/1574) | Improve sitemap handling |
-|  |  | [1575](https://github.com/openhab/openhab-webui/pull/1575) | oh-sipclient: Fix microphone access stays active when foreground is left on iOS |
-|  |  | [1578](https://github.com/openhab/openhab-webui/pull/1578) | Normalize channel label before suggesting it as item name |
-|  |  | [1583](https://github.com/openhab/openhab-webui/pull/1583) | Fix inconsistent cell max-width |
 
 <a name="upgrade-process">
 
