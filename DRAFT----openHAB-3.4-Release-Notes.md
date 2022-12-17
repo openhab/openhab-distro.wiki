@@ -261,12 +261,7 @@ The following improvements were made:
 | **dsmr** | *Enhancements* | [13359](https://github.com/openhab/openhab-addons/pull/13359) |  Made additional key for smarty meter an option |
 |  | *Bug Fixes* | [13076](https://github.com/openhab/openhab-addons/pull/13076) |  Fix incorrect deriving of sub channel names when updating channels |
 | | | | |
-| **easee** | *Bug Fixes* | [13527](https://github.com/openhab/openhab-addons/pull/13527) |  Fix number conversion error |
-|  |  | [13654](https://github.com/openhab/openhab-addons/pull/13654) |  Adopt date parser due to changes in easeeAPI |
-| | | | |
 | **ecobee** | *Enhancements* | [13705](https://github.com/openhab/openhab-addons/pull/13705) |  Add air quality channels for Ecobee Smart Thermostat Premium |
-| | | | |
-| **ecowatt** | *Enhancements* | [13823](https://github.com/openhab/openhab-addons/pull/13823) |  Add channels for Day+2 and Day+3 |
 | | | | |
 | **enocean** | *Bug Fixes* | [13792](https://github.com/openhab/openhab-addons/pull/13792) |  Fix messages with MSC RORG |
 | | | | |
@@ -485,10 +480,6 @@ The following improvements were made:
 | | | | |
 | **MAP** | *Enhancements* | [13560](https://github.com/openhab/openhab-addons/pull/13560) |  Add fallback to original value when input not found |
 | | | | |
-| **meater** | *Enhancements* | [13601](https://github.com/openhab/openhab-addons/pull/13601) |  Add console extension for showing IDs |
-| | | | |
-| **mercedesme** | *Bug Fixes* | [13670](https://github.com/openhab/openhab-addons/pull/13670) |  New API Migration |
-| | | | |
 | **miele** | *Enhancements* | [13071](https://github.com/openhab/openhab-addons/pull/13071) |  Fix auto-update for stop channel and synchronize switch channel with appliance state |
 |  |  | [13147](https://github.com/openhab/openhab-addons/pull/13147) |  Allow hostname as gateway network address |
 |  |  | [13393](https://github.com/openhab/openhab-addons/pull/13393) |  Migrate start channel to full DateTime channel and add end channel |
@@ -506,8 +497,6 @@ The following improvements were made:
 |  |  | [13554](https://github.com/openhab/openhab-addons/pull/13554) |  Correct channel ambientBrightness to type Dimmer for Yeelight Screen Light Bar |
 |  |  | [13715](https://github.com/openhab/openhab-addons/pull/13715) |  Improve cloud login issues |
 |  |  | [13724](https://github.com/openhab/openhab-addons/pull/13724) |  Fix dimming channels for several yeelights |
-| | | | |
-| **mimictts** | *Enhancements* | [13239](https://github.com/openhab/openhab-addons/pull/13239) |  Use http method POST instead of GET |
 | | | | |
 | **mqtt** | *Enhancements* | [13303](https://github.com/openhab/openhab-addons/pull/13303) |  Add missing broker connection configuration parameters |
 |  |  | [13575](https://github.com/openhab/openhab-addons/pull/13575) |  Support mired<->Kelvin unit conversion |
@@ -561,8 +550,6 @@ The following improvements were made:
 | **nibeheatpump** | *Enhancements* | [13125](https://github.com/openhab/openhab-addons/pull/13125) |  Add new channels for F1x45 heat pumps |
 |  |  | [13190](https://github.com/openhab/openhab-addons/pull/13190) |  Add PRODINo ESP32 Ethernet v1 board support |
 |  | *Bug Fixes* | [13752](https://github.com/openhab/openhab-addons/pull/13752) |  Support 16-bit addressing |
-| | | | |
-| **nobohub** | *Enhancements* | [13326](https://github.com/openhab/openhab-addons/pull/13326) |  Add more component types with serial numbers. |
 | | | | |
 | **nuki** | *Enhancements* | [13331](https://github.com/openhab/openhab-addons/pull/13331) |  Disabled warning for things created from textual config |
 |  | *Bug Fixes* | [13470](https://github.com/openhab/openhab-addons/pull/13470) |  Fix nukiId migration for devices with shorter nukiId (#13088) |
