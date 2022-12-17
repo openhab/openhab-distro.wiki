@@ -71,7 +71,6 @@ The following improvements were made:
 |  | [3075](https://github.com/openhab/openhab-core/pull/3075) | Add visibility and color parameters to UI sitemap provider |
 |  | [3078](https://github.com/openhab/openhab-core/pull/3078) | Rethrow 'IOException' instead of swallowing it |
 |  | [3079](https://github.com/openhab/openhab-core/pull/3079) | Add default channel types for electrical energy |
-|  | [3085](https://github.com/openhab/openhab-core/pull/3085) | Upgrade Californium to 2.7.3 |
 |  | [3086](https://github.com/openhab/openhab-core/pull/3086) | Support sending a keepalive packet to SSE item state connections |
 |  | [3100](https://github.com/openhab/openhab-core/pull/3100) | Allow stop single dialogs and start dialog on an existing processor |
 |  | [3106](https://github.com/openhab/openhab-core/pull/3106) | Grant implicit user role by network |
@@ -472,7 +471,7 @@ The following improvements were made:
 | **lifx** | *Bug Fixes* | [13744](https://github.com/openhab/openhab-addons/pull/13744) |  Set tagged flag accordingly for unicast and broadcast messages |
 | | | | |
 | **linky** | *Enhancements* | [13589](https://github.com/openhab/openhab-addons/pull/13589) |  Console command completion |
-|  | *Bug Fixes* | [13482](https://github.com/openhab/openhab-addons/pull/13482) |  Avoid internal server error (getting power peak early in the … |
+|  | *Bug Fixes* | [13482](https://github.com/openhab/openhab-addons/pull/13482) |  Avoid internal server error (getting power peak early in the morning) |
 | | | | |
 | **linuxinput** | *Bug Fixes* | [13632](https://github.com/openhab/openhab-addons/pull/13632) |  Handle keys not known by libevdev |
 | | | | |
