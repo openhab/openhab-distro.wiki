@@ -41,7 +41,7 @@ The following add-ons are newly introduced:
 | [**Qolsys IQ**](https://www.openhab.org/addons/bindings/qolsysiq/) | Binding | [#13699](https://github.com/openhab/openhab-addons/pull/13699) |
 | [**SMSModem**](https://www.openhab.org/addons/bindings/smsmodem/) | Binding | [#12250](https://github.com/openhab/openhab-addons/pull/12250) |
 | [**SolarMax**](https://www.openhab.org/addons/bindings/solarmax/) | Binding | [#10414](https://github.com/openhab/openhab-addons/pull/10414) |
-| [**tplinkrouter**](https://www.openhab.org/addons/bindings/tplinkrouter/) | Binding | [#13369](https://github.com/openhab/openhab-addons/pull/13369) |
+| [**TP-Link Router**](https://www.openhab.org/addons/bindings/tplinkrouter/) | Binding | [#13369](https://github.com/openhab/openhab-addons/pull/13369) |
 | [**Vizio**](https://www.openhab.org/addons/bindings/vizio/) | Binding | [#13309](https://github.com/openhab/openhab-addons/pull/13309) |
 | [**WebexTeams**](https://www.openhab.org/addons/bindings/webexteams/) | Binding | [#13492](https://github.com/openhab/openhab-addons/pull/13492) |
 
