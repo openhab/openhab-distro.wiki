@@ -122,13 +122,11 @@ The following improvements were made:
 |  | [3157](https://github.com/openhab/openhab-core/pull/3157) | Fix config normalization in ThingUpdatedEvent |
 |  | [3162](https://github.com/openhab/openhab-core/pull/3162) | Fix bug in migrateThingType to not call managed thing provider directly |
 |  | [3168](https://github.com/openhab/openhab-core/pull/3168) | Refactor script dependency tracking |
-|  | [3172](https://github.com/openhab/openhab-core/pull/3172) | Fix createTimer for DSL rules |
 |  | [3178](https://github.com/openhab/openhab-core/pull/3178) | Fix transformRaw validation errors in DSL rules |
 |  | [3182](https://github.com/openhab/openhab-core/pull/3182) | Return the precise scheduled execution time for timers |
 |  | [3185](https://github.com/openhab/openhab-core/pull/3185) | Fix ScriptFileWatcher for entire directories |
 |  | [3188](https://github.com/openhab/openhab-core/pull/3188) | Fix CME when creating SCRIPT transformations |
 |  | [3190](https://github.com/openhab/openhab-core/pull/3190) | Fix start dialog with non default voice (broken recently) |
-|  | [3197](https://github.com/openhab/openhab-core/pull/3197) | Fix DSL action classes regression |
 |  | [3202](https://github.com/openhab/openhab-core/pull/3202) | Fix AVG calculation in GroupFunction |
 |  | [3204](https://github.com/openhab/openhab-core/pull/3204) | Fix timer cancellation in automation cache |
 |  | [3208](https://github.com/openhab/openhab-core/pull/3208) | Fix DataAmount dimension units |
@@ -243,7 +241,6 @@ The following improvements were made:
 |  |  | [13081](https://github.com/openhab/openhab-addons/pull/13081) |  Optimize coexistence with mobile app/other clients |
 |  |  | [13179](https://github.com/openhab/openhab-addons/pull/13179) |  Plot location on map |
 |  |  | [13192](https://github.com/openhab/openhab-addons/pull/13192) |  Provide faster channel updates |
-|  | *Bug Fixes* | [13086](https://github.com/openhab/openhab-addons/pull/13086) |  Fix duplicated calls during initialization |
 | | | | |
 | **boschshc** | *Enhancements* | [13533](https://github.com/openhab/openhab-addons/pull/13533) |  Support for Compact Smart Plugs |
 |  |  | [13631](https://github.com/openhab/openhab-addons/pull/13631) |  Support obtaining battery states |
@@ -383,7 +380,6 @@ The following improvements were made:
 | **jablotron** | *Enhancements* | [13361](https://github.com/openhab/openhab-addons/pull/13361) |  Add thermometers support for JA100F alarms |
 | | | | |
 | **jdbc** | *Enhancements* | [13038](https://github.com/openhab/openhab-addons/pull/13038) |  Upgrade derby from 10.12.1.1 to 10.14.2.0 |
-|  |  | [13221](https://github.com/openhab/openhab-addons/pull/13221) |  Update PostgreSQL JDBC driver to 42.4.1 |
 |  |  | [13242](https://github.com/openhab/openhab-addons/pull/13242) |  Upgrade MySQL JDBC driver to 8.0.30 |
 |  |  | [13429](https://github.com/openhab/openhab-addons/pull/13429) |  Fix warnings and apply null annotations |
 |  |  | [13483](https://github.com/openhab/openhab-addons/pull/13483) |  Consolidate and optimize datetime conversions |
@@ -396,15 +392,13 @@ The following improvements were made:
 |  |  | [13765](https://github.com/openhab/openhab-addons/pull/13765) |  Add console command for checking/repairing schema integrity |
 |  |  | [13770](https://github.com/openhab/openhab-addons/pull/13770) |  Update PostgreSQL JDBC driver to 42.4.3 |
 |  |  | [13797](https://github.com/openhab/openhab-addons/pull/13797) |  Add safety valve for suspicious migrations |
-|  | *Bug Fixes* | [13382](https://github.com/openhab/openhab-addons/pull/13382) |  Fix date cast exception |
-|  |  | [13660](https://github.com/openhab/openhab-addons/pull/13660) |  Fix MySQL deprecation notice on startup |
+|  | *Bug Fixes* | [13660](https://github.com/openhab/openhab-addons/pull/13660) |  Fix MySQL deprecation notice on startup |
 |  |  | [13728](https://github.com/openhab/openhab-addons/pull/13728) |  Fix possible index corruption when uninitialized |
 |  |  | [13734](https://github.com/openhab/openhab-addons/pull/13734) |  Fix date filter to be inclusive |
 |  |  | [13745](https://github.com/openhab/openhab-addons/pull/13745) |  Fix PostgreSQL query for storing timestamps |
 |  |  | [13817](https://github.com/openhab/openhab-addons/pull/13817) |  Fix Derby/H2/HSQLDB/SQLite queries for storing timestamps |
 |  |  | [13843](https://github.com/openhab/openhab-addons/pull/13843) |  Fix date filter to be inclusive (PostgreSQL) |
 |  |  | [13850](https://github.com/openhab/openhab-addons/pull/13850) |  Fix date filter to be inclusive (Derby) |
-|  |  | [13916](https://github.com/openhab/openhab-addons/pull/13916) |  Fix console command 'tables clean' |
 | | | | |
 | **jellyfin** | *Enhancements* | [13389](https://github.com/openhab/openhab-addons/pull/13389) |  Add play by id channels and update sdk |
 |  |  | [13436](https://github.com/openhab/openhab-addons/pull/13436) |  Add URL path support |
@@ -442,8 +436,6 @@ The following improvements were made:
 | **knx** | *Enhancements* | [12709](https://github.com/openhab/openhab-addons/pull/12709) |  Add support for KNX IP Secure |
 |  |  | [13293](https://github.com/openhab/openhab-addons/pull/13293) |  Improve localization |
 |  | *Bug Fixes* | [13897](https://github.com/openhab/openhab-addons/pull/13897) |  Improve handling of serial gateways |
-| | | | |
-| **kodi** | *Bug Fixes* | [13669](https://github.com/openhab/openhab-addons/pull/13669) |  Fix bridge initialization when parameter `group` is not configured |
 | | | | |
 | **konnected** | *Enhancements* | [13180](https://github.com/openhab/openhab-addons/pull/13180) |  Add support for Konnected Pro |
 |  |  | [13251](https://github.com/openhab/openhab-addons/pull/13251) |  Add base URL to config to allow for manually adding thing |
@@ -526,7 +518,6 @@ The following improvements were made:
 |  |  | [13865](https://github.com/openhab/openhab-addons/pull/13865) |  Add LONG_PRESSED tap detection |
 |  |  | [13881](https://github.com/openhab/openhab-addons/pull/13881) |  Support lines in visualization |
 |  |  | [13893](https://github.com/openhab/openhab-addons/pull/13893) |  More color for less network calls |
-|  | *Bug Fixes* | [13951](https://github.com/openhab/openhab-addons/pull/13951) |  Fix HANDLER_INITIALIZING_ERROR |
 | | | | |
 | **neohub** | *Enhancements* | [12915](https://github.com/openhab/openhab-addons/pull/12915) |  Add support for WebSocket connection to hub |
 | | | | |
@@ -631,8 +622,6 @@ The following improvements were made:
 | **sonos** | *Enhancements* | [13235](https://github.com/openhab/openhab-addons/pull/13235) |  Add support for RadioApp music service |
 |  |  | [13551](https://github.com/openhab/openhab-addons/pull/13551) |  New codec id 61 for Dolby Atmos |
 |  | *Bug Fixes* | [13241](https://github.com/openhab/openhab-addons/pull/13241) |  Ignore TRANSITIONING device state when updating channels |
-| | | | |
-| **squeezebox** | *Bug Fixes* | [13667](https://github.com/openhab/openhab-addons/pull/13667) |  Fix bridge initialization when parameter `quoteList` is not configured |
 | | | | |
 | **SunSpec** | *Enhancements* | [13480](https://github.com/openhab/openhab-addons/pull/13480) |  Add missing Inverter Status, Add Channel for Vendor-Specific Status |
 | | | | |
