@@ -143,7 +143,7 @@ The following improvements were made:
 
 | UI | Type | Issue | Change |
 |-|-|-|-|
-| **Main UI** | *Enhancements* | [1426](https://github.com/openhab/openhab-webui/pull/1426) | Add support for webaudio |
+| **Basic UI** | *Enhancements* | [1426](https://github.com/openhab/openhab-webui/pull/1426) | Add support for webaudio |
 |  | *Bug Fixes* | [1547](https://github.com/openhab/openhab-webui/pull/1547) | Consider item state for the color picker |
 |  |  | [1548](https://github.com/openhab/openhab-webui/pull/1548) | Fix the color picker |
 | | | | |
