@@ -187,8 +187,8 @@ The following improvements were made:
 |  |  | [1458](https://github.com/openhab/openhab-webui/pull/1458) | Fix identification of ruby scripts in editor |
 |  |  | [1459](https://github.com/openhab/openhab-webui/pull/1459) | Fix foreground service with modal pop-ups |
 |  |  | [1462](https://github.com/openhab/openhab-webui/pull/1462) | Fix the stepper from making phantom commands when a value is outside of the min/max |
-|  |  | [1472](https://github.com/openhab/openhab-webui/pull/1472) | Fix z-index of oh-masonry component (#1466) |
-|  |  | [1490](https://github.com/openhab/openhab-webui/pull/1490) | Allow overview page to be a fixed layout page (unsupported feature) (#1338) |
+|  |  | [1472](https://github.com/openhab/openhab-webui/pull/1472) | Fix z-index of oh-masonry component |
+|  |  | [1490](https://github.com/openhab/openhab-webui/pull/1490) | Allow overview page to be a fixed layout page (unsupported feature) |
 |  |  | [1501](https://github.com/openhab/openhab-webui/pull/1501) | Fix config sheet & parameter group padding |
 |  |  | [1525](https://github.com/openhab/openhab-webui/pull/1525) | Input elements fix datetime-local and add datepicker time |
 |  |  | [1527](https://github.com/openhab/openhab-webui/pull/1527) | Temporarily remove state options check in analyzer |
@@ -543,7 +543,7 @@ The following improvements were made:
 |  | *Bug Fixes* | [13752](https://github.com/openhab/openhab-addons/pull/13752) |  Support 16-bit addressing |
 | | | | |
 | **nuki** | *Enhancements* | [13331](https://github.com/openhab/openhab-addons/pull/13331) |  Disabled warning for things created from textual config |
-|  | *Bug Fixes* | [13470](https://github.com/openhab/openhab-addons/pull/13470) |  Fix nukiId migration for devices with shorter nukiId (#13088) |
+|  | *Bug Fixes* | [13470](https://github.com/openhab/openhab-addons/pull/13470) |  Fix nukiId migration for devices with shorter nukiId |
 | | | | |
 | **nuvo** | *Enhancements* | [12042](https://github.com/openhab/openhab-addons/pull/12042) |  Add NuvoNet source communication capabilities |
 |  |  | [13498](https://github.com/openhab/openhab-addons/pull/13498) |  Add Image channel for album art |
