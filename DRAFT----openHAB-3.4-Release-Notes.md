@@ -833,10 +833,8 @@ The undocumented action "sendRCButton" was removed while it is possible to achie
 Item Type of solar controllers channels using time and weekday format changed from Date to String. Items need to be adjusted accordingly.
 
 #### Systeminfo Binding
-Multiple Number channels now have a dimension added. You may need to remove and create your things again in case your things were previously created using UI and you want to use these channels. Linked items need to be recreated.
-
-#### Systeminfo Binding
-The default state description for DataAmount channels is now MiB. If you relied on MB, you may need to adjust.
+- Multiple Number channels now have a dimension added. You may need to remove and create your things again in case your things were previously created using UI and you want to use these channels. Linked items need to be recreated.
+- The default state description for DataAmount channels is now MiB. If you relied on MB, you may need to adjust.
 
 #### Velux Binding
 On window things the semantic category of the position channel has been corrected from 'blinds' to 'window'. Window things with such channels that had been created via the UI will need to be deleted and re-created.
