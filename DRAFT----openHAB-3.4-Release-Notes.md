@@ -143,7 +143,8 @@ The following improvements were made:
 
 | UI | Type | Issue | Change |
 |-|-|-|-|
-| **Basic UI** | *Bug Fixes* | [1547](https://github.com/openhab/openhab-webui/pull/1547) | Consider item state for the color picker |
+| **Main UI** | *Enhancements* | [1426](https://github.com/openhab/openhab-webui/pull/1426) | Add support for webaudio |
+|  | *Bug Fixes* | [1547](https://github.com/openhab/openhab-webui/pull/1547) | Consider item state for the color picker |
 |  |  | [1548](https://github.com/openhab/openhab-webui/pull/1548) | Fix the color picker |
 | | | | |
 | **CometVisu** | *Bug Fixes* | [1535](https://github.com/openhab/openhab-webui/pull/1535) | Various fixes for the CometVisu-manager backend |
@@ -152,7 +153,8 @@ The following improvements were made:
 | | | | |
 | **HABPanel** | *Enhancements* | [1572](https://github.com/openhab/openhab-webui/pull/1572) | New Crowdin updates |
 | | | | |
-| **Main UI** | *Enhancements* | [1444](https://github.com/openhab/openhab-webui/pull/1444) | Item expire metadata: clarify ignore state update reset rules |
+| **Main UI** | *Enhancements* | [1422](https://github.com/openhab/openhab-webui/pull/1422) | Add support for webaudio |
+|  |  | [1444](https://github.com/openhab/openhab-webui/pull/1444) | Item expire metadata: clarify ignore state update reset rules |
 |  |  | [1450](https://github.com/openhab/openhab-webui/pull/1450) | Allow loading file-based ruby scripts in rule editor |
 |  |  | [1453](https://github.com/openhab/openhab-webui/pull/1453) | New SIP client component & widget |
 |  |  | [1454](https://github.com/openhab/openhab-webui/pull/1454) | Use the new foregroundService for the image widget |
