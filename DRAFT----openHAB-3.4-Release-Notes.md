@@ -156,7 +156,7 @@ The following improvements were made:
 |  |  | [1450](https://github.com/openhab/openhab-webui/pull/1450) | Allow loading file-based ruby scripts in rule editor |
 |  |  | [1453](https://github.com/openhab/openhab-webui/pull/1453) | New SIP client component & widget |
 |  |  | [1454](https://github.com/openhab/openhab-webui/pull/1454) | Use the new foregroundService for the image widget |
-|  |  | [1469](https://github.com/openhab/openhab-webui/pull/1469) | adds poster image option to video widget |
+|  |  | [1469](https://github.com/openhab/openhab-webui/pull/1469) | Add poster image option to video widget |
 |  |  | [1470](https://github.com/openhab/openhab-webui/pull/1470) | Use concurrent lazy loading for images |
 |  |  | [1474](https://github.com/openhab/openhab-webui/pull/1474) | Refactor ring & ring back tone to catch exception in sip-client |
 |  |  | [1487](https://github.com/openhab/openhab-webui/pull/1487) | Add missing sitemap attributes |
@@ -169,17 +169,17 @@ The following improvements were made:
 |  |  | [1519](https://github.com/openhab/openhab-webui/pull/1519) | Evaluate expressions in configuration Arrays & Update `actionPhotos` docs |
 |  |  | [1521](https://github.com/openhab/openhab-webui/pull/1521) | Use a custom servlet for serving files to support caching of files |
 |  |  | [1522](https://github.com/openhab/openhab-webui/pull/1522) | Update widget expression capabilities |
-|  |  | [1524](https://github.com/openhab/openhab-webui/pull/1524) | put boxes arround addons cards for better seperation |
+|  |  | [1524](https://github.com/openhab/openhab-webui/pull/1524) | Put boxes arround addons cards for better seperation |
 |  |  | [1539](https://github.com/openhab/openhab-webui/pull/1539) | Update GA metadata to current state |
 |  |  | [1540](https://github.com/openhab/openhab-webui/pull/1540) | Filter rules/scripts by id and rule status |
 |  |  | [1543](https://github.com/openhab/openhab-webui/pull/1543) | add support for further HomeKit parameters |
 |  |  | [1544](https://github.com/openhab/openhab-webui/pull/1544) | Update alexa camera stream basic auth parameters |
 |  |  | [1545](https://github.com/openhab/openhab-webui/pull/1545) | New sub-component for oh-cards footers to allow several text layouts |
-|  |  | [1549](https://github.com/openhab/openhab-webui/pull/1549) |  Add new list, item, persistence, text blocks |
+|  |  | [1549](https://github.com/openhab/openhab-webui/pull/1549) | Add new list, item, persistence, text blocks |
 |  |  | [1554](https://github.com/openhab/openhab-webui/pull/1554) | Fix canvas layout display in full screen. |
-|  |  | [1556](https://github.com/openhab/openhab-webui/pull/1556) |  Add possibility to edit JSON variable keys in widgets |
-|  |  | [1557](https://github.com/openhab/openhab-webui/pull/1557) |  Add robots.txt to disallow search crawler |
-|  |  | [1558](https://github.com/openhab/openhab-webui/pull/1558) |  Extend default standalone/item/cell widget selection |
+|  |  | [1556](https://github.com/openhab/openhab-webui/pull/1556) | Add possibility to edit JSON variable keys in widgets |
+|  |  | [1557](https://github.com/openhab/openhab-webui/pull/1557) | Add robots.txt to disallow search crawler |
+|  |  | [1558](https://github.com/openhab/openhab-webui/pull/1558) | Extend default standalone/item/cell widget selection |
 |  |  | [1582](https://github.com/openhab/openhab-webui/pull/1582) | Add context parameter to rule action |
 |  | *Bug Fixes* | [1435](https://github.com/openhab/openhab-webui/pull/1435) | Hide 'NULL' group labels in oh-label-item, second take. |
 |  |  | [1436](https://github.com/openhab/openhab-webui/pull/1436) | Revert equipment accordion link styling. |
