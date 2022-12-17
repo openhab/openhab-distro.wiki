@@ -703,3 +703,136 @@ The following improvements were made:
 |  |  | [1575](https://github.com/openhab/openhab-webui/pull/1575) | oh-sipclient: Fix microphone access stays active when foreground is left on iOS |
 |  |  | [1578](https://github.com/openhab/openhab-webui/pull/1578) | Normalize channel label before suggesting it as item name |
 |  |  | [1583](https://github.com/openhab/openhab-webui/pull/1583) | Fix inconsistent cell max-width |
+
+<a name="upgrade-process">
+
+## Upgrade Process
+
+<a name="openhabian">
+
+### openHABian
+
+If you are working with an [openHABian](https://www.openhab.org/docs/installation/openhabian.html) setup, switching to openHAB 3.4.0 stable depends on what version you’re upgrading from:
+
+1. Use SSH to connect to the command line and run `sudo openhabian-config`.
+1. When being asked, answer that you want to update openHABian (note that’s not about openHAB itself).
+1. If needed check which version you run via menu option 00.
+1. a) If you have been running a snapshot or milestone release of 3.4, select the first of the three entries menu entry 41 (“Release”).
+  b) If you have been running a 3.x release version, select menu entry 02 “Upgrade System”.
+  c) If you are still on openHAB 2.x, please pay extra attention to all release notes from your version up to these.
+  You also need to upgrade openHABian: select menu entry 03 “Install openHAB” option.
+
+<a name="package-based-installations">
+
+### Package-based Installations
+
+##### APT (Debian / Ubuntu and derivatives)
+
+Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system can download .deb packages via HTTPS by following the instructions for a stable installation [in the docs](https://www.openhab.org/docs/installation/linux.html).
+
+If the above is correct, simply upgrade by using:
+
+```sh
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+Alternatively, you can force apt to install 3.4.0 and its optional add-ons with:
+
+```sh
+sudo apt-get install openhab=3.4.0-1
+
+## optional add-ons for offline installation ##
+sudo apt-get install openhab-addons=3.4.0-1
+```
+
+<a name="rpm">
+
+#### RPM
+
+openHAB is also distributed in RPM packages. To use them, make sure that openHAB is sourced from the latest location, and has the correct GPG signing key for verification by following the stable installation instructions outlined [in the docs](https://www.openhab.org/docs/installation/linux.html).
+
+If the above is correct, then simply upgrade using your systems package manager (yum, dnf, etc.)
+
+```sh
+sudo yum update
+```
+
+Alternatively, you can force apt to install 3.4.0 and its optional add-ons with:
+
+```sh
+sudo yum install openhab-3.4.0-1
+
+## optional addons for offline installation ##
+sudo yum install openhab-addons-3.4.0-1
+```
+
+<a name="manual-installations">
+
+### Manual Installations
+
+Official update scripts are available that let you update your 3.x installation to version 3.4:
+
+#### Linux/MacOS
+
+1. Change to your openHAB root directory (e.g. `cd /opt/openhab`)
+2. Create a backup by calling `sudo ./runtime/bin/backup`.
+2. Run the update command:
+
+  ```
+  sudo ./runtime/bin/update 3.4.0
+  ```
+
+#### Windows
+
+1. Make a backup of your openHAB installation folder.
+2. Run PowerShell as an administrator and change to your openHAB root directory (e.g. `cd C:\openHAB`)
+3. Run the update command:
+
+  ```
+. .\runtime\bin\update.ps1
+Update-openHAB -OHVersion 3.4.0
+  ```
+
+<a name="breaking-changes-that-require-manual-interaction-after-the-upgrade">
+
+### Breaking Changes that Require Manual Interaction after the Upgrade
+
+#### CORE
+Default units have been added for all dimensions. A state description defining the unit should be added to each item that uses a different unit.
+
+#### Automower Binding
+Due to Husqvarna Authentication API change, bridge now requires application secret instead of username and password. Delete any existing bridge and re-add it, please make sure to update all automower things to use the newly added bridge.
+
+#### JavaScript Scripting Automation
+- 'setTimeout' and 'setInterval' return a timerId (a positive integer value) as in standard JS instead of an openHAB Timer.
+- ItemHistory min/max between/since returns now a number instead of a string.
+- openHAB JavaScript library versions < 3.1.2 are not fully compatible anymore. If you have manually installed the JS library, please upgrade to a version >= 3.1.2.
+
+#### JRuby Scripting Automation
+The default `RUBYLIB` directory has changed to OPENHAB_CONF/automation/ruby/lib. Either explicitly configure the add-on to use the previous value, or move any files to the new location.
+
+#### Konnected Binding
+Things needs to be recreated because of added Konnected Pro panel support and manual configuration of things.
+
+#### LG webOS Binding
+The undocumented action "sendRCButton" was removed while it is possible to achieve the same action with "sendButton"; in case you were using "sendButton" with ENTER or DELETE as parameter, you should now use the new action "sendKeyboard".
+
+#### Miele@home Binding
+- The channel 'start' now contains date and time for start of scheduled program. Previously it was counting down duration until the program would start.
+- The channels 'duration', 'elapsed' and 'finish' are now Number:Time. You may need to remove and create your things again in case your things were previously created using UI and you want to use these channels. Linked items need to be recreated.
+
+#### Resol Binding
+Item Type of solar controllers channels using time and weekday format changed from Date to String. Items need to be adjusted accordingly.
+
+#### Systeminfo Binding
+Multiple Number channels now have a dimension added. You may need to remove and create your things again in case your things were previously created using UI and you want to use these channels. Linked items need to be recreated.
+
+#### Systeminfo Binding
+The default state description for DataAmount channels is now MiB. If you relied on MB, you may need to adjust.
+
+#### Velux Binding
+On window things the semantic category of the position channel has been corrected from 'blinds' to 'window'. Window things with such channels that had been created via the UI will need to be deleted and re-created.
+
+#### Xiaomi Wifi devices (Mi IO) Binding
+Channel Type change for some yeelights. The brightness channels with the Number type now have the Dimmer type. This affects only nightlight and ambilight channels for some models.
