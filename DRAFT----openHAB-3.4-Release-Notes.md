@@ -455,7 +455,7 @@ The following improvements were made:
 |  | *Bug Fixes* | [13690](https://github.com/openhab/openhab-addons/pull/13690) |  Fix setting of variables |
 | | | | |
 | **lgwebos** | *Enhancements* | [13590](https://github.com/openhab/openhab-addons/pull/13590) |  Console command completion |
-|  |  | [13618](https://github.com/openhab/openhab-addons/pull/13618) |  Add actions sendButton updated, sendRCButton removed, sendKeyboard |
+|  |  | [13618](https://github.com/openhab/openhab-addons/pull/13618) |  Action sendKeyboard added, sendButton updated, sendRCButton removed |
 | | | | |
 | **lifx** | *Bug Fixes* | [13744](https://github.com/openhab/openhab-addons/pull/13744) |  Set tagged flag accordingly for unicast and broadcast messages |
 | | | | |
