@@ -781,7 +781,7 @@ Update-openHAB -OHVersion 3.4.0
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
-#### CORE
+#### Core Runtime
 Default units have been added for all dimensions. A state description defining the unit should be added to each item that uses a different unit.
 
 #### Automower Binding
