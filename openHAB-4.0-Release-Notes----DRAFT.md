@@ -60,8 +60,7 @@ If you are working with an [openHABian](https://www.openhab.org/docs/installatio
 1. When being asked, answer that you want to update openHABian (note that’s not about openHAB itself).
 1. If needed check which version you run via menu option 00.
 1. a) If you have been running a snapshot or milestone release of 4.0, select the first of the three entries menu entry 41 (“Release”).
-  b) If you have been running a 3.x release version, select menu entry 02 “Upgrade System”.
-  You also need to upgrade openHABian: select menu entry 03 “Install openHAB” option.
+1. b) If you have been running a 3.x release version, select menu entry 03 “Install or upgrade to latest openHAB” option.
 
 <a name="package-based-installations">
 
@@ -152,7 +151,7 @@ Unfortunately this still has issues, e.g. it invalidates your persisted data whe
 
 ##### The new concept
 
-The new concept follow these priniples:
+The new concept follows these principles:
 
 1. A `Number` item never shows a unit. 
 Linking thing channels to such an item results in the unit being dropped (i.e. if the thing sends `23 °C`), the item state will be `23`. 
