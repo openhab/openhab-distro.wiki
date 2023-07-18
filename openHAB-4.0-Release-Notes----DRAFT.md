@@ -194,6 +194,18 @@ Set the `unit` metadata to `Wh`.
 Number:Energy Electrical_Consumption "Electrical Consumption [%.0f Wh]" { unit="Wh", channel="myenergybinding:meterthing:totalmeter" }
 ```
 
+Another example:
+
+```
+Number:Dimensionless Relative_Humidity "Relative Humidity" { channel="myweatherbinding:hygrometerthing:humidity" }
+```
+
+might need adjustment when channel is of type `system.atmospheric-humidity` because it has state description "%.0f %%" and system default is "Abstract unit one (one)". Set the `unit` metadata to %:
+
+```
+Number:Dimensionless Relative_Humidity "Relative Humidity" { unit="%", channel="myweatherbinding:hygrometerthing:humidity" }
+```
+
 ###### Managed configuration (UI)
 
 An upgradetool was added to the update scripts.
