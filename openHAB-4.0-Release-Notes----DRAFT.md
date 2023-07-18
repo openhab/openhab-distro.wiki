@@ -26,6 +26,25 @@ openHAB 4.0 is backward compatible to openHAB 3.x setups - there are only a few 
 The following add-ons are newly introduced:
 
 | Add-on | Type | Issue |
+|-|-|-|
+| [**AndroidTV**](https://www.openhab.org/addons/bindings/androidtv/) | Binding | [#14282](https://github.com/openhab/openhab-addons/pull/14282) |
+| [**Anthem**](https://www.openhab.org/addons/bindings/anthem/) | Binding | [#14311](https://github.com/openhab/openhab-addons/pull/14311) |
+| [**Asuswrt**](https://www.openhab.org/addons/bindings/asuswrt/) | Binding | [#13815](https://github.com/openhab/openhab-addons/pull/13815) |
+| [**Bluetooth**](https://www.openhab.org/addons/bindings/bluetooth/) | Binding | [#11958](https://github.com/openhab/openhab-addons/pull/11958) |
+| [**ChatGPT**](https://www.openhab.org/addons/bindings/chatgpt/) | Binding | [#14809](https://github.com/openhab/openhab-addons/pull/14809) |
+| [**Ecovacs**](https://www.openhab.org/addons/bindings/ecovacs/) | Binding | [#12231](https://github.com/openhab/openhab-addons/pull/12231) |
+| [**Energi Data Service**](https://www.openhab.org/addons/bindings/energidataservice/) | Binding | [#14376](https://github.com/openhab/openhab-addons/pull/14376) |
+| [**FreeboxOS**](https://www.openhab.org/addons/bindings/Freeboxos/) | Binding | [#12342](https://github.com/openhab/openhab-addons/pull/12342) |
+| [**InMemory**](https://www.openhab.org/addons/persistence/inmemory/) | Persistence | [#15063](https://github.com/openhab/openhab-addons/pull/15063) |
+| [**jsscriptingnashorn**](https://www.openhab.org/addons/automations/jsscriptingnashorn/) | Automation | [#14013](https://github.com/openhab/openhab-addons/pull/14013) |
+| [**LiquidCheck**](https://www.openhab.org/addons/bindings/liquidcheck/) | Binding | [#13287](https://github.com/openhab/openhab-addons/pull/13287) |
+| [**MQTT**](https://www.openhab.org/addons/bindings/mqtt/) | Binding | [#13315](https://github.com/openhab/openhab-addons/pull/13315) |
+| [**MyNice**](https://www.openhab.org/addons/bindings/mynice/) | Binding | [#12940](https://github.com/openhab/openhab-addons/pull/12940) |
+| [**PLEX**](https://www.openhab.org/addons/bindings/plex/) | Binding | [#15057](https://github.com/openhab/openhab-addons/pull/15057) |
+| [**Rollershutter Position Emulation Profile Service**](https://www.openhab.org/addons/transformations/rollershutterposition/) | Transformation | [#13259](https://github.com/openhab/openhab-addons/pull/13259) |
+| [**Speedtest**](https://www.openhab.org/addons/bindings/speedtest/) | Binding | [#9913](https://github.com/openhab/openhab-addons/pull/9913) |
+| [**transform.vat**](https://www.openhab.org/addons/transformations/transform.vat/) | Transformation | [#14529](https://github.com/openhab/openhab-addons/pull/14529) |
+| [**Volumio**](https://www.openhab.org/addons/bindings/volumio/) | Binding | [#14525](https://github.com/openhab/openhab-addons/pull/14525) |
 
 <a name="upgrade-process">
 
@@ -188,3 +207,62 @@ Have a close look at the output of the script during the upgrade process and che
 Older openHAB versions (before 3.4) had no system default unit for a lot of dimensions.
 If you upgrade from such a version, it is recommended to set the `unit` metadata to those that you see in UI.
 
+#### Core Changes
+
+- core.GenericEventTrigger and core.GenericEventCondition parameters have have changed. See https://www.openhab.org/docs/configuration/rules-ng.html#system-module-types.
+- Rules are now triggered by ItemStateUpdatedEvent instead of ItemStateEvent. If you use JSR223 scripting without helper libraries and expect a certain Java type, code changes might be needed.
+- The syntax for an item category/icon in a textual configuration file no longer accepts a value enclosed in quotes. So <temperature> is valid but not <"temperature">. Please update the definition of your items if necessary.
+- SCRIPT transformation has been removed and replaced with language-specific transformations: JS, RB, PY, DSL, GROOVY, etc. See https://www.openhab.org/docs/configuration/transformations.html#script-transformation
+- UoM has been refactored. Please consult https://www.openhab.org/docs/concepts/units-of-measurement.html and https://www.openhab.org/docs/installation/#upgrading BEFORE starting openHAB, otherwise your persisted data may be corrupted.
+
+#### Changes in Add-ons
+
+##### Airthings Binding
+- The channels `radon_st_avg` and `radon_lt_avg` are now of dimension `RadiationSpecificActivity` instead of `Density`. Please update your linked items accordingly.
+
+##### Bosch Indego Binding
+- Due to changes in the cloud services, the authentication method has changed. Please follow the authorization flow described in the documentation. Furthermore, a bridge is now required and must be assigned to the `indego` thing. Configuration of username and password is no longer required/supported.
+
+##### ComfoAir Binding
+- The channel `enthalpy#enthalpyTime` now represents the set time (in minutes) instead of the internal number value that is sent to the device (`minutes / 12`).
+
+##### DanfossAirUnit Binding
+- The deprecated channel 'manual_fan_speed' has been removed. Please use channel 'manual_fan_step' introduced in 3.2.
+
+##### Dark Sky Binding
+- Due to EOL of their API, this add-on has been removed.
+
+##### Generac MobileLink Binding
+- Due to an API change, existing Generator Things will need to be deleted and added again. Additionally, existing Items will need to be adjusted to reflect the updated Generator Thing channels.
+
+##### HomeKit
+- Add-on wide configuration of mappings for thermostat modes is no longer supported. Please use item-level configuration as described in the README.
+
+##### Hue emulation
+- The uniqueid value has been changed to resolve discovery issues with Alexa. You may need to rediscover "devices" in all services that use the hue emulation (Amazon Echo, Logitech Harmony, etc).
+
+##### Hunter Douglas (Luxaflex) PowerView Binding
+- Deprecated scene channels have been removed. Please use the scene channels introduced in 3.2 (in channel group 'scenes').
+
+##### JavaScript
+- JavaScript engines have changed their MIME types: NashornJS is application/javascript:version=ECMAScript-5.1 and GraalJS is application/javascript. Please update your scripts to either make them compatible with GraalJS or change the MIME type to continue to use NashornJS. For Blockly migration, visit the Blockly documentation.
+
+##### JavaScript NashornJS
+- NashornJS has been removed from core and isn't included by default. If you still need or want to use it, you can install it as an add-on.
+
+##### JavaScript Scripting Automation
+- The old "metadata" and "itemchannellink" APIs have been replaced by a new API with extended functionality on the "items" namespace.
+- ItemHistory: historicState, maximumBetween, maximumSince, minimumBetween, minimumSince & previousState now return a HistoricItem instead of just the state. previousStateTimestamp has been removed, the timestamp is available on the HistoricItem.
+
+##### KNX Binding
+- Units of Measurements have been introduced, make sure you use correct units in the state description. Rules may need to be adapted. Several items changed from PercentType to QuantityType, i.e. raw values increase by a factor of 100.
+
+##### LuftdatenInfo Binding
+- The binding was renamed to Sensor.Community Binding to match the new naming of the service. Things need to be recreated.
+
+##### Netatmo Binding
+- Due to API authorization process change scheduled on the 2023/04/17 - refresh Token is no more stored in thing configuration, thus can be removed from things config files. If it remains, it'll be ignored.
+- New scope has been added for the introduction of the Carbon Monoxide Alarm. Authorization process has to be replayed (and former refreshToken can be removed from things config files -- see above).
+
+##### Windcentrale Binding
+- The binding has been reworked to support the new API that requires authentication. Delete old 'mill' Things, add an 'account' Bridge and add new 'windmill' Things using the 'account' as Bridge. The channel names now follow the naming conventions. Items must be adapted for these changes.
