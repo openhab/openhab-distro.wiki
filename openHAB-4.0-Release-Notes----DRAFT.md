@@ -59,7 +59,7 @@ If you are working with an [openHABian](https://www.openhab.org/docs/installatio
 1. Use SSH to connect to the command line and run `sudo openhabian-config`.
 1. When being asked, answer that you want to update openHABian (note that’s not about openHAB itself).
 1. If needed check which version you run via menu option 00.
-1. a) If you have been running a snapshot or milestone release of 4.0, select the first of the three entries menu entry 41 (“Release”).
+1. a) If you have been running a snapshot or milestone release of 4.0, select the first of the three entries menu entry 41 (“Release”).<br>
    b) If you have been running a 3.x release version, select menu entry 03 “Install or upgrade to latest openHAB” option.
 
 <a name="package-based-installations">
