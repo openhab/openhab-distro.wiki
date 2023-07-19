@@ -50,6 +50,22 @@ The following add-ons are newly introduced:
 
 ## Upgrade Process
 
+<a name="backup">
+### Preparations: Backup your system
+
+Create a backup of your configuration first.
+If you are on [openHABian](https://www.openhab.org/docs/installation/openhabian.html), `sudo openhabian-config` menu option 50 will do for you,
+else use `sudo openhab-cli backup` from the command line.
+Make sure you copy the resulting file in `$OPENHAB_USERDATA/backups` to some system of yours, $OPENHAB_USERDATA is available as a Samba share on openHABian or `/var/lib/openhab/` on your system.
+
+If you are running your system off an SD card like with a Raspberry, take advantage of the opportunity and get another SD card - best: get an "Endurance" labelled one - and create an image copy.
+`openhabian-config` menu option 54 will do for you on the live system, else there's tools such as `dd` or WinDiskImager. 
+
+Should you ever decide you need to revert to your old openHAB system or to re-do the upgrade process, you can simply change SD cards and repeat starting from where you have been before you started upgrading.
+
+
+[TODO anyone: Windoze instructions ? Mac ?]
+
 <a name="openhabian">
 
 ### openHABian
