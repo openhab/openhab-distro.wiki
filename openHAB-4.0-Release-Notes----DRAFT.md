@@ -62,7 +62,7 @@ Make sure you copy the resulting file in `$OPENHAB_USERDATA/backups` to some sys
 If you are running your system off an SD card like with a Raspberry, take advantage of the opportunity and get another SD card - best: get an "Endurance" labelled one - and an USB card writer to create an image copy.
 `openhabian-config` menu option 54 will do for you on the live system, else there's tools such as `dd` or WinDiskImager. 
 
-Should you ever decide you need to revert to your old openHAB system or to re-do the upgrade process, you can simply change SD cards and repeat starting from where you have been before you started upgrading.
+Should you ever decide you need to revert to your old openHAB system or to re-do the upgrade process, you can simply change SD cards and repeat starting from where you have been before you started to upgrade.
 
 
 [TODO anyone: Windoze instructions ? Mac ?]
