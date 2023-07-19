@@ -51,6 +51,7 @@ The following add-ons are newly introduced:
 ## Upgrade Process
 
 <a name="backup">
+
 ### Preparations: Backup your system
 
 Create a backup of your configuration first.
