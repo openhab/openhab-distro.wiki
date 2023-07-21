@@ -43,7 +43,7 @@ The following add-ons are newly introduced:
 | [**PLEX**](https://www.openhab.org/addons/bindings/plex/) | Binding | [#15057](https://github.com/openhab/openhab-addons/pull/15057) |
 | [**Rollershutter Position Emulation Profile Service**](https://www.openhab.org/addons/transformations/rollershutterposition/) | Transformation | [#13259](https://github.com/openhab/openhab-addons/pull/13259) |
 | [**Speedtest**](https://www.openhab.org/addons/bindings/speedtest/) | Binding | [#9913](https://github.com/openhab/openhab-addons/pull/9913) |
-| [**transform.vat**](https://www.openhab.org/addons/transformations/transform.vat/) | Transformation | [#14529](https://github.com/openhab/openhab-addons/pull/14529) |
+| [**Value-Added Tax**](https://www.openhab.org/addons/transformations/transform.vat/) | Transformation | [#14529](https://github.com/openhab/openhab-addons/pull/14529) |
 | [**Volumio**](https://www.openhab.org/addons/bindings/volumio/) | Binding | [#14525](https://github.com/openhab/openhab-addons/pull/14525) |
 
 <a name="upgrade-process">
