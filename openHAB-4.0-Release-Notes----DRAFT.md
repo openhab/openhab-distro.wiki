@@ -236,6 +236,13 @@ Have a close look at the output of the script during the upgrade process and che
 Older openHAB versions (before 3.4) had no system default unit for a lot of dimensions.
 If you upgrade from such a version, it is recommended to set the `unit` metadata to those that you see in UI.
 
+#### Changes in JavaScript Automation
+
+The `application/javascript` MIME type has moved from NashornJS to GraalJS due to the removal of NashornJS in Java 14.
+All UI-based JavaScript scripts including Blocklies are broken now. To make them work again:
+- Migrate your Blocklies (see [Rules Blockly | openHAB](https://next.openhab.org/docs/configuration/blockly/#openhab-3-openhab-4-migration))
+- Install the JavaScript Nashorn add-on and change the MIME type of your old `application/javascript` scripts to `application/javascript;version=ECMAScript-5.1`. The UI has a picker for the MIME type of existing scripts inside the "Script Details" menu inside the script editor. (Or rewrite them for GraalJS, where the openhab-js library will ease your life.)
+
 #### Core Changes
 
 - core.GenericEventTrigger and core.GenericEventCondition parameters have have changed. See https://www.openhab.org/docs/configuration/rules-ng.html#system-module-types.
