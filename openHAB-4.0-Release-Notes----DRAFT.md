@@ -231,7 +231,7 @@ The following improvements were made:
 |  |  | [1622](https://github.com/openhab/openhab-webui/pull/1622) | Add alexa playback step attribute |
 |  |  | [1623](https://github.com/openhab/openhab-webui/pull/1623) | Show custom namespaces for items in metadata menu |
 |  |  | [1642](https://github.com/openhab/openhab-webui/pull/1642) | Add style to overview page |
-|  |  | [1647](https://github.com/openhab/openhab-webui/pull/1647) | Allow customisation of temperature, humidity and luminance badges |
+|  |  | [1647](https://github.com/openhab/openhab-webui/pull/1647) | Allow customization of temperature, humidity and luminance badges |
 |  |  | [1648](https://github.com/openhab/openhab-webui/pull/1648) | Update Google Assistant Metadata Definitions |
 |  |  | [1649](https://github.com/openhab/openhab-webui/pull/1649) | Generalize evaluating expressions for charts & fix diff_last aggregates |
 |  |  | [1652](https://github.com/openhab/openhab-webui/pull/1652) | Add visible property to `oh-plan-marker` |
