@@ -897,7 +897,7 @@ If you are working with an [openHABian](https://www.openhab.org/docs/installatio
 1. When being asked, answer that you want to update openHABian (note that’s not about openHAB itself).
 1. If needed check which version you run via menu option 00.
 1. If on Raspberry, create an image copy of your SD card using menu option 54.
-1. Switching to openHAB 4.0.0 release depends on what version you’re upgrading from:
+1. Switching to openHAB 4.0.0 release depends on what version you’re upgrading from:<br>
    a) If you have been running a 3.x release version, select menu entry 03 “Install or upgrade to latest openHAB” option.<br>
    b) If you have been running a snapshot or milestone release of 4.0, select the first entry in menu option 41 (“Release”).
 
