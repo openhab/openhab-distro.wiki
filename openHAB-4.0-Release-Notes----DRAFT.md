@@ -12,7 +12,7 @@ openHAB 4.0 is backward compatible to openHAB 3.x setups - there are only a few 
 
 * Notes about new [add-ons](#newaddons)
 * Notes about the [core runtime](#core-runtime)
-* Notes about the [uis](#uis)
+* Notes about the [UIs](#uis)
 * Notes about the [add-ons](#addons)
 * Upgrade Process for [openHABian](#openhabian), [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
 * [Breaking Changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade) that require manual interaction after the upgrade.
@@ -36,9 +36,9 @@ The following add-ons are newly introduced:
 | [**Energi Data Service**](https://www.openhab.org/addons/bindings/energidataservice/) | Binding | [#14376](https://github.com/openhab/openhab-addons/pull/14376) |
 | [**FreeboxOS**](https://www.openhab.org/addons/bindings/Freeboxos/) | Binding | [#12342](https://github.com/openhab/openhab-addons/pull/12342) |
 | [**InMemory**](https://www.openhab.org/addons/persistence/inmemory/) | Persistence | [#15063](https://github.com/openhab/openhab-addons/pull/15063) |
-| [**jsscriptingnashorn**](https://www.openhab.org/addons/automations/jsscriptingnashorn/) | Automation | [#14013](https://github.com/openhab/openhab-addons/pull/14013) |
+| [**JavaScript Scripting (Nashorn)**](https://www.openhab.org/addons/automation/jsscriptingnashorn/) | Automation | [#14013](https://github.com/openhab/openhab-addons/pull/14013) |
 | [**LiquidCheck**](https://www.openhab.org/addons/bindings/liquidcheck/) | Binding | [#13287](https://github.com/openhab/openhab-addons/pull/13287) |
-| [**MQTT Ruuvi Gateway/**](https://www.openhab.org/addons/bindings/mqtt.ruuvigateway/) | Binding | [#13315](https://github.com/openhab/openhab-addons/pull/13315) |
+| [**MQTT Ruuvi Gateway**](https://www.openhab.org/addons/bindings/mqtt.ruuvigateway/) | Binding | [#13315](https://github.com/openhab/openhab-addons/pull/13315) |
 | [**MyNice**](https://www.openhab.org/addons/bindings/mynice/) | Binding | [#12940](https://github.com/openhab/openhab-addons/pull/12940) |
 | [**PLEX**](https://www.openhab.org/addons/bindings/plex/) | Binding | [#15057](https://github.com/openhab/openhab-addons/pull/15057) |
 | [**Rollershutter Position Emulation Profile Service**](https://www.openhab.org/addons/transformations/rollershutterposition/) | Transformation | [#13259](https://github.com/openhab/openhab-addons/pull/13259) |
@@ -883,7 +883,7 @@ The following improvements were made:
 Create a backup of your configuration first.
 If you are on [openHABian](https://www.openhab.org/docs/installation/openhabian.html), `sudo openhabian-config` menu option 50 will do for you,
 else use `sudo openhab-cli backup`.
-Copy the resulting file fromm `$OPENHAB_USERDATA/backups` to some system of yours, `$OPENHAB_USERDATA` is available as a Samba share on openHABian or `/var/lib/openhab/` on your system.
+Copy the resulting file from `$OPENHAB_USERDATA/backups` to some system of yours, `$OPENHAB_USERDATA` is available as a Samba share on openHABian or `/var/lib/openhab/` on your system.
 
 If you are running your system off an SD card like with a Raspberry, take advantage of the opportunity and get another SD card - best: get an "Endurance" labelled one - and create an image copy.
 `openhabian-config` menu option 54 will do for you on the live system, else there's tools such as `dd` or WinDiskImager. 
