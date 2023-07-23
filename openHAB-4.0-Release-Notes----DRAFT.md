@@ -885,7 +885,7 @@ else use `sudo openhab-cli backup`. Get the resulting file from `$OPENHAB_USERDA
 
 If you run a Raspberry, get another SD card (an "Endurance" labelled one) and create a mirror copy.
 `openhabian-config` menu option 54 will do for you on the live system, else there's tools such as `dd` or WinDiskImager. 
-Should you ever need to revert to your old openHAB system or to re-do the upgrade process, you can simply change SD cards and start over from where you have been before.
+Should you ever need to revert to your old openHAB system or to re-do the upgrade process, simply change SD cards and start over from where you have been before.
 
 <a name="openhabian">
 
