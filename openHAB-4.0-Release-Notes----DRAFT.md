@@ -294,7 +294,7 @@ The following improvements were made:
 |  |  | [1963](https://github.com/openhab/openhab-webui/pull/1963) | `oh-repeater`: Make caching configurable |
 |  | *Bug Fixes* | [1607](https://github.com/openhab/openhab-webui/pull/1607) | Fix add-on information issues |
 |  |  | [1619](https://github.com/openhab/openhab-webui/pull/1619) |  Update autocompletion for new MIME types |
-|  |  | [1645](https://github.com/openhab/openhab-webui/pull/1645) | Add Command-Click for MacOs to select list entries |
+|  |  | [1645](https://github.com/openhab/openhab-webui/pull/1645) | Add Command-Click for macOS to select list entries |
 |  |  | [1656](https://github.com/openhab/openhab-webui/pull/1656) | Z-Wave map: show only current network, link fixes |
 |  |  | [1657](https://github.com/openhab/openhab-webui/pull/1657) | Blockly: Fix UoM on Nashorn message & Adjust to library change |
 |  |  | [1670](https://github.com/openhab/openhab-webui/pull/1670) | Fix redirection for reverse proxy with authentication not working |
@@ -956,7 +956,7 @@ sudo yum install openhab-addons-4.0.0-1
 
 Official update scripts are available that let you update your 3.x installation to version 4.0:
 
-#### Linux/MacOS
+#### Linux/macOS
 
 1. Change to your openHAB root directory (e.g. `cd /opt/openhab`)
 2. Create a backup by calling `sudo ./runtime/bin/backup`.
