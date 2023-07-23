@@ -1069,7 +1069,7 @@ All UI-based JavaScript scripts including Blocklies are broken now. To make them
 
 - core.GenericEventTrigger and core.GenericEventCondition parameters have have changed. See https://www.openhab.org/docs/configuration/rules-ng.html#system-module-types.
 - Rules are now triggered by ItemStateUpdatedEvent instead of ItemStateEvent. If you use JSR223 scripting without helper libraries and expect a certain Java type, code changes might be needed.
-- The syntax for an item category/icon in a textual configuration file no longer accepts a value enclosed in quotes. So <temperature> is valid but not <"temperature">. Please update the definition of your items if necessary.
+- The syntax for an item category/icon in a textual configuration file no longer accepts a value enclosed in quotes. So `<temperature>` is valid but not `<"temperature">`. Please update the definition of your items if necessary.
 - SCRIPT transformation has been removed and replaced with language-specific transformations: JS, RB, PY, DSL, GROOVY, etc. See https://www.openhab.org/docs/configuration/transformations.html#script-transformation
 
 #### Changes in Add-ons
