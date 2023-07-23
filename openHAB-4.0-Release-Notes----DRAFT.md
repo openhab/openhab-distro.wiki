@@ -911,6 +911,8 @@ If you are working with an [openHABian](https://www.openhab.org/docs/installatio
 
 Make sure that openHAB is sourced from the latest location, has the correct GPG signing key and that your system can download .deb packages via HTTPS by following the instructions for a stable installation [in the docs](https://www.openhab.org/docs/installation/linux.html).
 
+Please specifically note that the "old" signing key expired on July 24, 2023 - if you are still using this, you will need to download the latest key. See https://community.openhab.org/t/linux-repo-public-key-is-expiring-soon/147905 for details.
+
 If the above is correct, simply upgrade by using:
 
 ```sh
