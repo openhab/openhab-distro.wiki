@@ -881,12 +881,10 @@ The following improvements were made:
 ### Backup your configuration
 
 If you are on [openHABian](https://www.openhab.org/docs/installation/openhabian.html), `sudo openhabian-config` menu option 50 will do for you,
-else use `sudo openhab-cli backup`.
-Get the resulting file from `$OPENHAB_USERDATA/backups`, `$OPENHAB_USERDATA` is accessible as a Samba share. Using SSH it is `/var/lib/openhab/` on your system.
+else use `sudo openhab-cli backup`. Get the resulting file from `$OPENHAB_USERDATA/backups`, `$OPENHAB_USERDATA` is accessible as a Samba share. Using SSH it is `/var/lib/openhab/` on your system.
 
-If you run on Raspberry, take advantage of the opportunity and get another SD card - best: an "Endurance" labelled one - and create a mirror copy.
+If you run a Raspberry, get another SD card (an "Endurance" labelled one) and create a mirror copy.
 `openhabian-config` menu option 54 will do for you on the live system, else there's tools such as `dd` or WinDiskImager. 
-
 Should you ever need to revert to your old openHAB system or to re-do the upgrade process, you can simply change SD cards and start over from where you have been before.
 
 <a name="openhabian">
