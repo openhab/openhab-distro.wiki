@@ -1016,7 +1016,7 @@ It is strongly recommended to check if something needs to be done BEFORE upgradi
 
 For textual configuration (`.items` files), you should check all `Number:....` items:
 
-- If you see a unit in MainUI that is the same as the system default (https://www.openhab.org/docs/concepts/units-of-measurement.html#quantitytype), technically no change is needed.
+- If you see a unit in Main UI that is the same as the system default (https://www.openhab.org/docs/concepts/units-of-measurement.html#quantitytype), technically no change is needed.
 However it is strongly recommended to set unit metadata (see below).
 - If you have set a state description and the unit is different from the system default (please be aware that this can also be the result of an automatic state description from a linked channel) you are required to set unit metadata.
 Failing to do so, will result in corrupted data in your persisted data.
