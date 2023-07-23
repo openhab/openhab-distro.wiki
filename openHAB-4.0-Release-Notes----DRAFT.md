@@ -571,6 +571,8 @@ The following improvements were made:
 |  |  | [14985](https://github.com/openhab/openhab-addons/pull/14985) |  Allow configuring from add-on page |
 |  |  | [15193](https://github.com/openhab/openhab-addons/pull/15193) |  Implement NodeJS-like parameter handling for timer polyfills |
 | | | | |
+| **jsonpath** | *Bug Fixes* | [15283](https://github.com/openhab/openhab-addons/pull/15283) |  Fix exception when input string is empty |
+| | | | |
 | **kaleidescape** | *Bug Fixes* | [15161](https://github.com/openhab/openhab-addons/pull/15161) |  Fix image channel MIME type |
 | | | | |
 | **km200** | *Bug Fixes* | [14384](https://github.com/openhab/openhab-addons/pull/14384) |  Fix initialization warning: "tried updating the thing status although the handler was already disposed." |
