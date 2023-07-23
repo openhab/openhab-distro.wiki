@@ -14,7 +14,7 @@ openHAB 4.0 is backward compatible to openHAB 3.x setups - there are only a few 
 * Notes about the [core runtime](#core-runtime)
 * Notes about the [UIs](#uis)
 * Notes about the [add-ons](#addons)
-* Upgrade Process for [openHABian](#openhabian), [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
+* [Upgrade Process](#upgrade-process) for [openHABian](#openhabian), [APT](#package-based-installations), [RPM](#rpm), [Manual Installations](#manual-installations)
 * [Breaking Changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade) that require manual interaction after the upgrade.
 
 ## Relevant Changes
