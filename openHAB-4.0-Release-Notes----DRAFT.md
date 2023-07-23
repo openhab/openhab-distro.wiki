@@ -878,19 +878,16 @@ The following improvements were made:
 
 <a name="backup">
 
-### Preparations: Backup your system
+### Backup your configuration
 
-Create a backup of your configuration first.
 If you are on [openHABian](https://www.openhab.org/docs/installation/openhabian.html), `sudo openhabian-config` menu option 50 will do for you,
 else use `sudo openhab-cli backup`.
-Copy the resulting file from `$OPENHAB_USERDATA/backups` to some system of yours, `$OPENHAB_USERDATA` is available as a Samba share on openHABian or `/var/lib/openhab/` on your system.
+Get the resulting file from `$OPENHAB_USERDATA/backups`, `$OPENHAB_USERDATA` is accessible as a Samba share. Using SSH it is `/var/lib/openhab/` on your system.
 
-If you are running your system off an SD card like with a Raspberry, take advantage of the opportunity and get another SD card - best: get an "Endurance" labelled one - and create an image copy.
+If you run on Raspberry, take advantage of the opportunity and get another SD card - best: an "Endurance" labelled one - and create a mirror copy.
 `openhabian-config` menu option 54 will do for you on the live system, else there's tools such as `dd` or WinDiskImager. 
 
 Should you ever need to revert to your old openHAB system or to re-do the upgrade process, you can simply change SD cards and start over from where you have been before.
-
-[TODO anyone: Windoze instructions ? Mac ?]
 
 <a name="openhabian">
 
@@ -969,7 +966,7 @@ Official update scripts are available that let you update your 3.x installation 
 #### Windows
 
 1. Make a backup of your openHAB installation folder.
-2. Run PowerShell as an administrator and change to your openHAB root directory (e.g. `cd C:\openHAB`)
+2. Run PowerShell as administrator and change to your openHAB root directory (e.g. `cd C:\openHAB`)
 3. Run the update command:
 
   ```
