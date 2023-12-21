@@ -50,6 +50,8 @@ The following add-ons were removed from the distribution:
 
 ### Runtime
 
+The following improvements were made to the core and the distro:
+
 | Type | Issue | Change |
 |-|-|-|
 | | | |
