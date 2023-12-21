@@ -682,8 +682,6 @@ Update-openHAB -OHVersion 4.1.0
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
-**Please read the following information carefully BEFORE starting the upgrade, since you might have to do some manual steps upfront.**
-
 #### Changes in Add-ons
 
 ##### Energi Data Service Binding
