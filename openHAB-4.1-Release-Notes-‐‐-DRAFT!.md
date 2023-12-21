@@ -48,8 +48,6 @@ The following add-ons were removed from the distribution:
 
 <a name="core-runtime">
 
-The following improvements were made:
-
 ### Runtime
 
 | Type | Issue | Change |
