@@ -518,9 +518,6 @@ The following improvements were made:
 |  |  | [15898](https://github.com/openhab/openhab-addons/pull/15898) |  Fix Gen2 auth, improved security for Gen1 auth, improved discovery |
 |  |  | [15922](https://github.com/openhab/openhab-addons/pull/15922) |  Misc changes (small fixes, log improvements, hardened leak prevention on |
 | | | | |
-| **solax** | *Enhancements* | [15710](https://github.com/openhab/openhab-addons/pull/15710) |  Support for three phase inverter X3 Hybrid G4 |
-|  |  | [15958](https://github.com/openhab/openhab-addons/pull/15958) |  Implement refresh command and improve thread safety |
-| | | | |
 | **somfytahoma** | *Enhancements* | [15489](https://github.com/openhab/openhab-addons/pull/15489) |  Improvements to avoid cloud login throttling |
 |  |  | [15671](https://github.com/openhab/openhab-addons/pull/15671) |  Add support for noise and CO2 sensor |
 |  | *Bug Fixes* | [15442](https://github.com/openhab/openhab-addons/pull/15442) |  Fix `NullPointerException` when HttpClient fails to start |
