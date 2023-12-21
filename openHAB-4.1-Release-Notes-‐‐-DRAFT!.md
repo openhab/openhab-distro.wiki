@@ -702,6 +702,9 @@ Update-openHAB -OHVersion 4.1.0
 ##### MyBMW Binding
 - Vehicle channels "charge-info" and "motion" removed, "charge-remaining", "last-fetched", "estimated-fuel-l-100km" and "estimated-fuel-mpg" added. Image options changed - now "VehicleStatus", "FrontView", "RearView", "FrontLeft" and "FrontRight" are available.
 
+##### MyQ Binding
+- Removed from distribution since Chamberlain [decided to block 3rd party integrations](https://github.com/openhab/openhab-addons/issues/15910).
+
 ##### Porcupine Keyword Spotter
 - Removed from the distribution as it was unmaintained.
 
