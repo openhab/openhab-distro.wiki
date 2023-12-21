@@ -57,12 +57,11 @@ The following improvements were made:
 |  | [3751](https://github.com/openhab/openhab-core/pull/3751) | Fix logging in AbstractProvider implementations |
 |  | [3766](https://github.com/openhab/openhab-core/pull/3766) |  Allow stopping play |
 |  | [3767](https://github.com/openhab/openhab-core/pull/3767) | Migrate to java.nio.file.createTempFile |
-|  | [3786](https://github.com/openhab/openhab-core/pull/3786) | Use JUnit TempDir which automatically removes temp dirs |
 |  | [3796](https://github.com/openhab/openhab-core/pull/3796) |  Add uptime to /systeminfo endpoint |
 |  | [3798](https://github.com/openhab/openhab-core/pull/3798) |  Add dialog group and location |
 |  | [3802](https://github.com/openhab/openhab-core/pull/3802) | Make QuantityType.toUnitRelative accept a String |
 |  | [3804](https://github.com/openhab/openhab-core/pull/3804) |  Provide information about widget label source to clients |
-|  | [3806](https://github.com/openhab/openhab-core/pull/3806) | Service to find suggested addons to install |
+|  | [3806](https://github.com/openhab/openhab-core/pull/3806) | Service to find suggested add-ons to install |
 |  | [3809](https://github.com/openhab/openhab-core/pull/3809) |  Accept an optional icon for each value/label mapping |
 |  | [3810](https://github.com/openhab/openhab-core/pull/3810) |  Introduce "Buttongrid" as new sitemap element |
 |  | [3817](https://github.com/openhab/openhab-core/pull/3817) | Upgrade Xtext/Xtend to 2.32.0, LSP4J to 0.21.0 |
@@ -71,13 +70,10 @@ The following improvements were made:
 |  | [3821](https://github.com/openhab/openhab-core/pull/3821) | FolderObserver improvements |
 |  | [3824](https://github.com/openhab/openhab-core/pull/3824) | Upgrade hivemq-mqtt-client to 1.3.3, Netty to 4.1.99.Final |
 |  | [3826](https://github.com/openhab/openhab-core/pull/3826) | Upgrade CXF to 3.6.2 |
-|  | [3831](https://github.com/openhab/openhab-core/pull/3831) | Simplify code using Stream.toList |
-|  | [3836](https://github.com/openhab/openhab-core/pull/3836) | Simplify code that creates List, Map and Set objects |
 |  | [3838](https://github.com/openhab/openhab-core/pull/3838) |  Add caching for UoM info |
 |  | [3840](https://github.com/openhab/openhab-core/pull/3840) | Use 'uid' instead of 'UID' as method parameters |
-|  | [3845](https://github.com/openhab/openhab-core/pull/3845) | Address warnings in StringUtils class |
 |  | [3849](https://github.com/openhab/openhab-core/pull/3849) | Add conversion for HSB to RGBW and back |
-|  | [3853](https://github.com/openhab/openhab-core/pull/3853) |  Support item descriptions in built-in interpreter. |
+|  | [3853](https://github.com/openhab/openhab-core/pull/3853) |  Support item descriptions in built-in interpreter |
 |  | [3859](https://github.com/openhab/openhab-core/pull/3859) | Add log web socket |
 |  | [3879](https://github.com/openhab/openhab-core/pull/3879) |  Expose ColorUtil methods to DSL rules |
 |  | [3881](https://github.com/openhab/openhab-core/pull/3881) |  Add support for passing extra fields to oauth token request |
@@ -85,15 +81,15 @@ The following improvements were made:
 |  | [3884](https://github.com/openhab/openhab-core/pull/3884) | Use a single thread to watch all event executors |
 |  | [3889](https://github.com/openhab/openhab-core/pull/3889) | Add time-series support for websockets |
 |  | [3897](https://github.com/openhab/openhab-core/pull/3897) |  Support custom rules on item metadata |
-|  | [3904](https://github.com/openhab/openhab-core/pull/3904) | Service to suggest addons based on running processes |
-|  | [3920](https://github.com/openhab/openhab-core/pull/3920) | Service to suggest addons via generic IP scan |
 |  | [3921](https://github.com/openhab/openhab-core/pull/3921) | Make logger for jar file add-ons configurable in UI |
-|  | [3933](https://github.com/openhab/openhab-core/pull/3933) | UPnP add M-SEARCH for root devices |
+|  | [1588](https://github.com/openhab/openhab-distro/pull/1588) | Blacklist Karaf related bundles in Demo App |
+|  | [1589](https://github.com/openhab/openhab-distro/pull/1589) | Check that JVM version is 17 |
+|  | [1591](https://github.com/openhab/openhab-distro/pull/1591) | Upgrade to Karaf 4.4.4 |
+|  | [1613](https://github.com/openhab/openhab-distro/pull/1613) | New folder config/tags |
 | *Bug Fixes* | [3714](https://github.com/openhab/openhab-core/pull/3714) | Fix CommunicationManager command handling |
 |  | [3727](https://github.com/openhab/openhab-core/pull/3727) |  Handle `null` value for `relative` & `inverted` props of filters |
 |  | [3730](https://github.com/openhab/openhab-core/pull/3730) | Fix limitToOptions in script profile |
 |  | [3734](https://github.com/openhab/openhab-core/pull/3734) |  Check a label is provided when creating a new semantic tag |
-|  | [3742](https://github.com/openhab/openhab-core/pull/3742) | Move factory interface to public package |
 |  | [3748](https://github.com/openhab/openhab-core/pull/3748) | Fix StackOverflowError in SemanticsMetadataProvider |
 |  | [3754](https://github.com/openhab/openhab-core/pull/3754) | Fix CME in RuleEngineImpl |
 |  | [3756](https://github.com/openhab/openhab-core/pull/3756) | Use workaround to fix high CPU usage by LinkedTransferQueue |
@@ -114,22 +110,9 @@ The following improvements were made:
 |  | [3885](https://github.com/openhab/openhab-core/pull/3885) | Do not leak running pools from the internal collection |
 |  | [3888](https://github.com/openhab/openhab-core/pull/3888) | Fix AutoUpdatePolicy for channel |
 |  | [3906](https://github.com/openhab/openhab-core/pull/3906) | Fix handling of mDNS instances when an IP address changed |
-|  | [3931](https://github.com/openhab/openhab-core/pull/3931) | Don't log errors on NotFoundExceptions in Jetty |
-|  | [3938](https://github.com/openhab/openhab-core/pull/3938) | Sitemap generator: fix button parsing for Buttongrid |
 |  | [3940](https://github.com/openhab/openhab-core/pull/3940) | Improve HTTP 404 handling and logging |
-|  | [3947](https://github.com/openhab/openhab-core/pull/3947) | Fix CME during startup from AddonSuggestionService |
-| | | |
-| *Enhancements* | [1578](https://github.com/openhab/openhab-distro/pull/1578) | Resolve app.bndrun runbundles for Jackson upgrade |
-|  | [1588](https://github.com/openhab/openhab-distro/pull/1588) | Blacklist Karaf related bundles in Demo App |
-|  | [1589](https://github.com/openhab/openhab-distro/pull/1589) | Check that JVM version is 17 |
-|  | [1591](https://github.com/openhab/openhab-distro/pull/1591) | Upgrade to Karaf 4.4.4 |
-|  | [1613](https://github.com/openhab/openhab-distro/pull/1613) | New folder config/tags |
-| *Bug Fixes* | [1559](https://github.com/openhab/openhab-distro/pull/1559) | Disable "Improved ZIP64 Extra Field Validation" |
+|  | [1559](https://github.com/openhab/openhab-distro/pull/1559) | Disable "Improved ZIP64 Extra Field Validation" |
 |  | [1561](https://github.com/openhab/openhab-distro/pull/1561) | Make sure updated log4j2.xml configuration is used |
-|  | [1562](https://github.com/openhab/openhab-distro/pull/1562) | Add missing PhaseInterceptorChain logger config to app |
-|  | [1615](https://github.com/openhab/openhab-distro/pull/1615) | Fix addon discovery XML not overwritten |
-| | | |
-| *Enhancements* | [1614](https://github.com/openhab/openhab-distro/pull/1614) |  Remove add-ons porcupineks and actiontemplatehli. |
 
 <a name="uis">
 
@@ -163,8 +146,10 @@ The following improvements were made:
 |  |  | [1993](https://github.com/openhab/openhab-webui/pull/1993) | Delay toast on SSE communication failure by one second |
 |  |  | [1994](https://github.com/openhab/openhab-webui/pull/1994) | Action module wizard: Update texts to mention scenes and scripts |
 |  |  | [1997](https://github.com/openhab/openhab-webui/pull/1997) | Redesign settings page & Add doc links |
+|  |  | [1999](https://github.com/openhab/openhab-webui/pull/1999) | Support staticIcon parameter in sitemap configuration |
 |  |  | [2000](https://github.com/openhab/openhab-webui/pull/2000) |  Add Quantity support to round block |
 |  |  | [2009](https://github.com/openhab/openhab-webui/pull/2009) | Alexa metadata: Add UoM support to use new Item unit symbol property |
+|  |  | [2031](https://github.com/openhab/openhab-webui/pull/2031) |  Allow stopping play |
 |  |  | [2037](https://github.com/openhab/openhab-webui/pull/2037) |  Allow `item xxx` to be used for `get xxx of item` |
 |  |  | [2041](https://github.com/openhab/openhab-webui/pull/2041) |  Support Quantity in more math blocks |
 |  |  | [2045](https://github.com/openhab/openhab-webui/pull/2045) |  Sitemap parser parse and discard comments |
@@ -242,9 +227,7 @@ The following improvements were made:
 |  |  | [2221](https://github.com/openhab/openhab-webui/pull/2221) | Fix unwanted model card back navigation |
 |  |  | [2226](https://github.com/openhab/openhab-webui/pull/2226) | Disable suggestion for installed add-ons |
 | | | | |
-| **mainui** | *Enhancements* | [1999](https://github.com/openhab/openhab-webui/pull/1999) |  support staticIcon parameter in sitemap configuration |
 | | | | |
-| **webaudio** | *Enhancements* | [2031](https://github.com/openhab/openhab-webui/pull/2031) |  Allow stopping play |
 
 <a name="addons">
 
@@ -252,12 +235,9 @@ The following improvements were made:
 
 | Add-on | Type | Issue | Change |
 |-|-|-|-|
-| | | | |
-| **actiontemplatehli** | *Enhancements* | [15972](https://github.com/openhab/openhab-addons/pull/15972) |  Remove add-on |
-| | | | |
 | **androiddebugbridge** | *Enhancements* | [15788](https://github.com/openhab/openhab-addons/pull/15788) |  Reconnect on max timeouts and improve volume channel |
 | | | | |
-| **androidtv** | *Enhancements* | [15317](https://github.com/openhab/openhab-addons/pull/15317) |  Adds gtvEnabled Option |
+| **androidtv** | *Enhancements* | [15317](https://github.com/openhab/openhab-addons/pull/15317) |  Add gtvEnabled option |
 |  | *Bug Fixes* | [15453](https://github.com/openhab/openhab-addons/pull/15453) |  Fix GoogleTV Login Error |
 | | | | |
 | **avmfritz** | *Bug Fixes* | [15479](https://github.com/openhab/openhab-addons/pull/15479) |  Fix NPE when Fritz!Box sends empty alert state element |
@@ -406,16 +386,16 @@ The following improvements were made:
 |  |  | [15727](https://github.com/openhab/openhab-addons/pull/15727) |  Add integration tests |
 |  |  | [16033](https://github.com/openhab/openhab-addons/pull/16033) |  Add discovery service |
 |  | *Bug Fixes* | [15573](https://github.com/openhab/openhab-addons/pull/15573) |  Adapt to core, temperature differences |
-|  |  | [15723](https://github.com/openhab/openhab-addons/pull/15723) |  Bugfix problem with DPT 251.600 |
+|  |  | [15723](https://github.com/openhab/openhab-addons/pull/15723) |  Fix problem with DPT 251.600 |
 |  |  | [15730](https://github.com/openhab/openhab-addons/pull/15730) |  Fix IOOB exception with missing DPT in number channels |
 | | | | |
 | **lcn** | *Enhancements* | [15545](https://github.com/openhab/openhab-addons/pull/15545) |  Fix deprecation warnings, refactor, add test cases |
-|  | *Bug Fixes* | [15488](https://github.com/openhab/openhab-addons/pull/15488) |  Fixes problems with fingerprint codes which were received in decimal |
+|  | *Bug Fixes* | [15488](https://github.com/openhab/openhab-addons/pull/15488) |  Fix problems with fingerprint codes which were received in decimal |
 |  |  | [15649](https://github.com/openhab/openhab-addons/pull/15649) |  Fix processing of logic function "all fulfilled" status message |
 | | | | |
 | **lifx** | *Enhancements* | [15957](https://github.com/openhab/openhab-addons/pull/15957) |  Add support for new LIFX products |
 | | | | |
-| **lutron** | *Enhancements* | [15541](https://github.com/openhab/openhab-addons/pull/15541) |  initial submission for RA3 support |
+| **lutron** | *Enhancements* | [15541](https://github.com/openhab/openhab-addons/pull/15541) |  Add support for RA3 |
 | | | | |
 | **luxtronikheatpump** | *Bug Fixes* | [15855](https://github.com/openhab/openhab-addons/pull/15855) |  Fix control signal circulating pump |
 | | | | |
@@ -426,21 +406,15 @@ The following improvements were made:
 | | | | |
 | **miio** | *Enhancements* | [14210](https://github.com/openhab/openhab-addons/pull/14210) |  Add support Mi Robot Vacuum-Mop 2 Pro (ijai.vacuum.v3) |
 |  |  | [15358](https://github.com/openhab/openhab-addons/pull/15358) |  Add support for Roborock Q Revo |
-|  |  | [15582](https://github.com/openhab/openhab-addons/pull/15582) |  add DreameBot L10s Ultra |
-|  |  | [15586](https://github.com/openhab/openhab-addons/pull/15586) |  add support for newer Roborock vacuums |
-|  |  | [15591](https://github.com/openhab/openhab-addons/pull/15591) |  add new robo map blocks to map parser |
+|  |  | [15582](https://github.com/openhab/openhab-addons/pull/15582) |  Add DreameBot L10s Ultra |
+|  |  | [15586](https://github.com/openhab/openhab-addons/pull/15586) |  Add support for newer Roborock vacuums |
+|  |  | [15591](https://github.com/openhab/openhab-addons/pull/15591) |  Add new robo map blocks to map parser |
 |  |  | [15675](https://github.com/openhab/openhab-addons/pull/15675) |  New gen vacuums cleaning map and rooms |
 |  |  | [15676](https://github.com/openhab/openhab-addons/pull/15676) |  Add support "Mi Smart Antibacterial Humidifier" - |
-|  | *Bug Fixes* | [15611](https://github.com/openhab/openhab-addons/pull/15611) |  fix reported brightness for yeelight |
+|  | *Bug Fixes* | [15611](https://github.com/openhab/openhab-addons/pull/15611) |  Fix reported brightness for yeelight |
 |  |  | [15944](https://github.com/openhab/openhab-addons/pull/15944) |  Fix cleaning record for newer vacuums |
 | | | | |
 | **millheat** | *Enhancements* | [15342](https://github.com/openhab/openhab-addons/pull/15342) |  Increase http comm timeout to 30 seconds |
-| | | | |
-| **misc** | *Enhancements* | [15473](https://github.com/openhab/openhab-addons/pull/15473) | Resolve runbundles for CXF upgrade |
-|  |  | [15505](https://github.com/openhab/openhab-addons/pull/15505) | Set explicit timeout for http request |
-|  |  | [15694](https://github.com/openhab/openhab-addons/pull/15694) | Upgrade Netty dependencies to 4.1.99.Final |
-|  |  | [15817](https://github.com/openhab/openhab-addons/pull/15817) | Make bindings discoverable on system startup |
-|  | *Bug Fixes* | [15389](https://github.com/openhab/openhab-addons/pull/15389) | Disable "Improved ZIP64 Extra Field Validation" in itests |
 | | | | |
 | **modbus** | *Enhancements* | [16054](https://github.com/openhab/openhab-addons/pull/16054) |  Improve error message if data thing is configured for reading but not connected to a polling bridge. |
 | | | | |
@@ -451,24 +425,23 @@ The following improvements were made:
 |  |  | [15897](https://github.com/openhab/openhab-addons/pull/15897) |  Interpet incoming NaN as UNDEF for NumberValues |
 | | | | |
 | **mqtt.espmilighthub** | *Enhancements* | [13801](https://github.com/openhab/openhab-addons/pull/13801) |  Use system channel types for color temp and brightness |
-|  | *Bug Fixes* | [16066](https://github.com/openhab/openhab-addons/pull/16066) |  use ColorUtil instead of deprecated HSBType.fromXY |
+|  | *Bug Fixes* | [16066](https://github.com/openhab/openhab-addons/pull/16066) |  Use ColorUtil instead of deprecated HSBType.fromXY |
 | | | | |
 | **mqtt.homeassistant** | *Enhancements* | [14241](https://github.com/openhab/openhab-addons/pull/14241) |  Add support for Update component |
 |  |  | [14839](https://github.com/openhab/openhab-addons/pull/14839) |  Support color temp on JSON schema lights |
 |  |  | [15875](https://github.com/openhab/openhab-addons/pull/15875) |  Improve Cover support |
 |  |  | [15892](https://github.com/openhab/openhab-addons/pull/15892) |  Add support for Button component |
-|  |  | [15914](https://github.com/openhab/openhab-addons/pull/15914) |  implement effect channel for light |
+|  |  | [15914](https://github.com/openhab/openhab-addons/pull/15914) |  Implement effect channel for light |
 |  |  | [15916](https://github.com/openhab/openhab-addons/pull/15916) |  Add support for Scene component |
 |  |  | [15918](https://github.com/openhab/openhab-addons/pull/15918) |  Handle empty device name |
 |  |  | [15937](https://github.com/openhab/openhab-addons/pull/15937) |  VETO updates to read only channels |
-|  |  | [15977](https://github.com/openhab/openhab-addons/pull/15977) |  handle multiple availability topics |
-|  | *Bug Fixes* | [15427](https://github.com/openhab/openhab-addons/pull/15427) |  handle null component name |
-|  |  | [15925](https://github.com/openhab/openhab-addons/pull/15925) |  interpret a dimmable light as OFF properly from zigbee2mqtt |
+|  |  | [15977](https://github.com/openhab/openhab-addons/pull/15977) |  Handle multiple availability topics |
+|  | *Bug Fixes* | [15427](https://github.com/openhab/openhab-addons/pull/15427) |  Handle null component name |
+|  |  | [15925](https://github.com/openhab/openhab-addons/pull/15925) |  Interpret a dimmable light as OFF properly from zigbee2mqtt |
 | | | | |
 | **mybmw** | *Enhancements* | [14452](https://github.com/openhab/openhab-addons/pull/14452) |  Upgrade to new BMW API |
 | | | | |
 | **myq** | *Enhancements* | [15755](https://github.com/openhab/openhab-addons/pull/15755) |  Fix broken authentication due to changes in the myQ Cloud API |
-|  | *Bug Fixes* | [15911](https://github.com/openhab/openhab-addons/pull/15911) |  Remove MyQ Binding |
 | | | | |
 | **myStrom** | *Enhancements* | [15294](https://github.com/openhab/openhab-addons/pull/15294) |  Add energy consumption since last API call channel for MyStrom Plug |
 | | | | |
@@ -503,8 +476,8 @@ The following improvements were made:
 | | | | |
 | **openweathermap** | *Enhancements* | [15963](https://github.com/openhab/openhab-addons/pull/15963) |  Add support for persisting OneCall API forecasts |
 | | | | |
-| **openwebnet** | *Enhancements* | [15837](https://github.com/openhab/openhab-addons/pull/15837) |  Energy: add totalizers channels for energy kWh consumed for today and current month |
-|  |  | [15924](https://github.com/openhab/openhab-addons/pull/15924) |  fix CEN/CEN+ scenario control buttons param descriptions |
+| **openwebnet** | *Enhancements* | [15837](https://github.com/openhab/openhab-addons/pull/15837) |  Add totalizers channels for energy kWh consumed for today and current month |
+|  |  | [15924](https://github.com/openhab/openhab-addons/pull/15924) |  Fix CEN/CEN+ scenario control buttons param descriptions |
 | | | | |
 | **oppo** | *Enhancements* | [15662](https://github.com/openhab/openhab-addons/pull/15662) |  Update Play/Pause status to Player channel widget |
 | | | | |
@@ -519,11 +492,9 @@ The following improvements were made:
 | | | | |
 | **plugwise** | *Bug Fixes* | [15339](https://github.com/openhab/openhab-addons/pull/15339) |  Prevent possible chomp bug |
 | | | | |
-| **porcupineks** | *Enhancements* | [16063](https://github.com/openhab/openhab-addons/pull/16063) |  Remove from add-on repo. |
-| | | | |
 | **pulseaudio** | *Bug Fixes* | [15314](https://github.com/openhab/openhab-addons/pull/15314) |  For source, default timeout should be disconnection ASAP |
 | | | | |
-| **pushover** | *Enhancements* | [15289](https://github.com/openhab/openhab-addons/pull/15289) |  Add support for Expiring Messages |
+| **pushover** | *Enhancements* | [15289](https://github.com/openhab/openhab-addons/pull/15289) |  Add support for expiring messages |
 | | | | |
 | **radiothermostat** | *Enhancements* | [15492](https://github.com/openhab/openhab-addons/pull/15492) |  Disable Remote Temp and Message Area on shutdown |
 | | | | |
@@ -586,7 +557,7 @@ The following improvements were made:
 | | | | |
 | **transform.vat** | *Enhancements* | [15873](https://github.com/openhab/openhab-addons/pull/15873) |  Add support for time series |
 | | | | |
-| **twitter** | *Enhancements* | [15809](https://github.com/openhab/openhab-addons/pull/15809) |  rename binding to X |
+| **twitter** | *Enhancements* | [15809](https://github.com/openhab/openhab-addons/pull/15809) |  Rename binding to X |
 | | | | |
 | **vigicrues** | *Bug Fixes* | [15832](https://github.com/openhab/openhab-addons/pull/15832) |  Fix `NullPointerException` when API does not provide station details |
 | | | | |
