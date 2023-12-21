@@ -11,6 +11,7 @@ openHAB 4.1 is backward compatible to openHAB 4.0 setups - there are only a few 
 ### Quick links:
 
 * Notes about new [add-ons](#newaddons)
+* Notes about removed [add-ons](#removedaddons)
 * Notes about the [core runtime](#core-runtime)
 * Notes about the [UIs](#uis)
 * Notes about the [add-ons](#addons)
@@ -32,6 +33,18 @@ The following add-ons are newly introduced:
 | [**PPC SMGW**](https://www.openhab.org/addons/bindings/smgw/) | Binding | [#16017](https://github.com/openhab/openhab-addons/pull/16017) |
 | [**Solax**](https://www.openhab.org/addons/bindings/solax/) | Binding | [#14880](https://github.com/openhab/openhab-addons/pull/14880) |
 | [**TasmotaPlug**](https://www.openhab.org/addons/bindings/tasmotaplug/) | Binding | [#15857](https://github.com/openhab/openhab-addons/pull/15857) |
+
+<a name="removedaddons">
+
+### Removed Add-ons
+
+The following add-ons were removed from the distribution:
+
+| Add-on | Type | Reason |
+|-|-|-|
+| **MyQ** | Binding | Chamberlain [decided to block 3rd party integrations](https://github.com/openhab/openhab-addons/issues/15910) |
+| **Action Template Interpreter** | Voice & Speech | The functionality is now covered by the Standard Interpreter |
+| **Porcupine Keyword Spotter** | Voice & Speech | Add-on was unmaintained |
 
 <a name="core-runtime">
 
@@ -115,8 +128,6 @@ The following improvements were made:
 |  | [1561](https://github.com/openhab/openhab-distro/pull/1561) | Make sure updated log4j2.xml configuration is used |
 
 <a name="uis">
-
-### User Interfaces
 
 ### User Interfaces
 
@@ -675,9 +686,6 @@ Update-openHAB -OHVersion 4.1.0
 
 #### Changes in Add-ons
 
-##### Action Template Interpreter
-- Removed from the distribution, functionality is covered by the Standard Interpreter.
-
 ##### Energi Data Service Binding
 - The channels 'net-tariff' and 'transmission-net-tariff' have been renamed to 'grid-tariff' and 'transmission-grid-tariff' respectively. Items should be relinked to the new channels.
 
@@ -701,12 +709,6 @@ Update-openHAB -OHVersion 4.1.0
 
 ##### MyBMW Binding
 - Vehicle channels "charge-info" and "motion" removed, "charge-remaining", "last-fetched", "estimated-fuel-l-100km" and "estimated-fuel-mpg" added. Image options changed - now "VehicleStatus", "FrontView", "RearView", "FrontLeft" and "FrontRight" are available.
-
-##### MyQ Binding
-- Removed from distribution since Chamberlain [decided to block 3rd party integrations](https://github.com/openhab/openhab-addons/issues/15910).
-
-##### Porcupine Keyword Spotter
-- Removed from the distribution as it was unmaintained.
 
 ##### Twitter Binding has become X
 - All related references to Twitter and Tweets have been replaced, please check your configuration (rules, actions, channels etc).
