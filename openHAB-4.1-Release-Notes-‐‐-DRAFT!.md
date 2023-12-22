@@ -516,7 +516,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **rustpotterks** | *Enhancements* | [15556](https://github.com/openhab/openhab-addons/pull/15556) |  Upgrade to version 3 |
 | | | | |
-| **Senec** | *Bug Fixes* | [15535](https://github.com/openhab/openhab-addons/pull/15535) |  Fix for Senec firmware update |
+| **senec** | *Bug Fixes* | [15535](https://github.com/openhab/openhab-addons/pull/15535) |  Fix for Senec firmware update |
 | | | | |
 | **sensorcommunity** | *Enhancements* | [15692](https://github.com/openhab/openhab-addons/pull/15692) |  State pattern for dB, Percent and Microgram/m3 added |
 | | | | |
