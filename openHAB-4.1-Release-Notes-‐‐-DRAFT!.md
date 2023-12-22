@@ -55,8 +55,6 @@ The following improvements were made to the core and the distro:
 | Type | Issue | Change |
 |-|-|-|
 | | | |
-| *Bug Fixes* | [1579](https://github.com/openhab/openhab-distro/pull/1579) |  Reencode the doorbell.mp3 sample file |
-| | | |
 | *Enhancements* | [3503](https://github.com/openhab/openhab-core/pull/3503) |  Add currency handling  |
 |  | [3564](https://github.com/openhab/openhab-core/pull/3564) |  Add interface to represent a remote keyword spotter |
 |  | [3597](https://github.com/openhab/openhab-core/pull/3597) | Allow sending historic states and forecasts |
@@ -126,6 +124,8 @@ The following improvements were made to the core and the distro:
 |  | [3940](https://github.com/openhab/openhab-core/pull/3940) | Improve HTTP 404 handling and logging |
 |  | [1559](https://github.com/openhab/openhab-distro/pull/1559) | Disable "Improved ZIP64 Extra Field Validation" |
 |  | [1561](https://github.com/openhab/openhab-distro/pull/1561) | Make sure updated log4j2.xml configuration is used |
+|  | [1579](https://github.com/openhab/openhab-distro/pull/1579) |  Reencode the doorbell.mp3 sample file |
+| | | |
 
 <a name="uis">
 
