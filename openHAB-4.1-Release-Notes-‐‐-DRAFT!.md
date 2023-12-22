@@ -29,7 +29,7 @@ The following add-ons are newly introduced:
 | Add-on | Type | Issue |
 |-|-|-|
 | [**Govee Lan-API**](https://www.openhab.org/addons/bindings/govee/) | Binding | [#15696](https://github.com/openhab/openhab-addons/pull/15696) |
-| [**grundfosalpha**](https://www.openhab.org/addons/bindings/grundfosalpha/) | Binding | [#15907](https://github.com/openhab/openhab-addons/pull/15907) |
+| [**Grundfos Alpha**](https://www.openhab.org/addons/bindings/grundfosalpha/) | Binding | [#15907](https://github.com/openhab/openhab-addons/pull/15907) |
 | [**PPC SMGW**](https://www.openhab.org/addons/bindings/smgw/) | Binding | [#16017](https://github.com/openhab/openhab-addons/pull/16017) |
 | [**Solax**](https://www.openhab.org/addons/bindings/solax/) | Binding | [#14880](https://github.com/openhab/openhab-addons/pull/14880) |
 | [**TasmotaPlug**](https://www.openhab.org/addons/bindings/tasmotaplug/) | Binding | [#15857](https://github.com/openhab/openhab-addons/pull/15857) |
