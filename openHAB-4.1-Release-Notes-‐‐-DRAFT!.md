@@ -394,6 +394,7 @@ The following improvements were made to the core and the distro:
 | **keba** | *Enhancements* | [15531](https://github.com/openhab/openhab-addons/pull/15531) |  Split channel ENABLED to USER and SYSTEM channels |
 | | | | |
 | **knx** | *Enhancements* | [15297](https://github.com/openhab/openhab-addons/pull/15297) |  Refactor manufacturer map |
+|  |  | [16042](https://github.com/openhab/openhab-addons/pull/16042) |  New modified to set mainGA write-only |
 |  |  | [15727](https://github.com/openhab/openhab-addons/pull/15727) |  Add integration tests |
 |  |  | [16033](https://github.com/openhab/openhab-addons/pull/16033) |  Add discovery service |
 |  | *Bug Fixes* | [15573](https://github.com/openhab/openhab-addons/pull/15573) |  Adapt to core, temperature differences |
