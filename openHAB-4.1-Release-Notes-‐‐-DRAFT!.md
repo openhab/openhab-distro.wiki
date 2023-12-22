@@ -452,8 +452,6 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **mybmw** | *Enhancements* | [14452](https://github.com/openhab/openhab-addons/pull/14452) |  Upgrade to new BMW API |
 | | | | |
-| **myq** | *Enhancements* | [15755](https://github.com/openhab/openhab-addons/pull/15755) |  Fix broken authentication due to changes in the myQ Cloud API |
-| | | | |
 | **myStrom** | *Enhancements* | [15294](https://github.com/openhab/openhab-addons/pull/15294) |  Add energy consumption since last API call channel for MyStrom Plug |
 | | | | |
 | **neeo** | *Bug Fixes* | [15571](https://github.com/openhab/openhab-addons/pull/15571) |  Convert to OH jetty HttpClient |
