@@ -341,7 +341,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **hue** | *Enhancements* | [15388](https://github.com/openhab/openhab-addons/pull/15388) |  Support smart scenes (API v2) |
 |  |  | [15408](https://github.com/openhab/openhab-addons/pull/15408) |  Support timed effects (API v2) |
-|  |  | [15477](https://github.com/openhab/openhab-addons/pull/15477) |  Improve connection stability |
+|  |  | [15477](https://github.com/openhab/openhab-addons/pull/15477) |  Improve connection stability (API v2) |
 |  |  | [15552](https://github.com/openhab/openhab-addons/pull/15552) |  Add channels for time of last sensor update (API v2) |
 |  |  | [15601](https://github.com/openhab/openhab-addons/pull/15601) |  Support new home security products (API v2) |
 |  |  | [15732](https://github.com/openhab/openhab-addons/pull/15732) |  Support additional effect types (API v2) |
@@ -350,8 +350,8 @@ The following improvements were made to the core and the distro:
 |  |  | [16020](https://github.com/openhab/openhab-addons/pull/16020) |  Improve handling of unknown resource ID (API v2) |
 |  | *Bug Fixes* | [15169](https://github.com/openhab/openhab-addons/pull/15169) |  Fix reconnection, parallel commands, trigger channels, and light level formula |
 |  |  | [15316](https://github.com/openhab/openhab-addons/pull/15316) |  Reintroduce LK Wiser dimmer work-around for API v2 |
-|  |  | [15324](https://github.com/openhab/openhab-addons/pull/15324) |  Fix bug due to parallel PUT commands |
-|  |  | [15475](https://github.com/openhab/openhab-addons/pull/15475) |  Fix exception text in bridge status description |
+|  |  | [15324](https://github.com/openhab/openhab-addons/pull/15324) |  Fix bug due to parallel PUT commands (API v2) |
+|  |  | [15475](https://github.com/openhab/openhab-addons/pull/15475) |  Fix exception text in bridge status description (API v2) |
 |  |  | [15622](https://github.com/openhab/openhab-addons/pull/15622) |  Fix NUPnP discovery after firmware change |
 |  |  | [15736](https://github.com/openhab/openhab-addons/pull/15736) |  Fix channel refresh (API v2) |
 |  |  | [15905](https://github.com/openhab/openhab-addons/pull/15905) |  Fix multiple state updates (API v2) |
