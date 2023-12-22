@@ -574,7 +574,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **Zigbee** | *Enhancements* | [809](https://github.com/openhab/org.openhab.binding.zigbee/pull/809) | Update ZSS library to 1.4.12 |
 | | *Bug Fixes* | [814](https://github.com/openhab/org.openhab.binding.zigbee/pull/814) | Remove deprecations from battery voltage converter | 
-| | [817](https://github.com/openhab/org.openhab.binding.zigbee/pull/817) | Fix battery voltage cluster reference |
+| | | [817](https://github.com/openhab/org.openhab.binding.zigbee/pull/817) | Fix battery voltage cluster reference |
 
 <a name="upgrade-process">
 
