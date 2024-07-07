@@ -166,6 +166,8 @@ The following improvements were made to the core and the distro:
 |  | [4278](https://github.com/openhab/openhab-core/pull/4278) |  Avoid text concatenation on speech recognition errors |
 |  | [4279](https://github.com/openhab/openhab-core/pull/4279) | Extend Stringutils with padRight |
 |  | [4281](https://github.com/openhab/openhab-core/pull/4281) |  Add hlis argument to interpret command |
+|  | [1628](https://github.com/openhab/openhab-distro/pull/1628) | Clear marketplace cache during upgrade |
+|  | [1633](https://github.com/openhab/openhab-distro/pull/1633) | Add suggestion finder parameters to addons.cfg |
 | *Bug Fixes* | [3847](https://github.com/openhab/openhab-core/pull/3847) |  reduce log level when modbus slave returns DEVICE_BUSY exception |
 |  | [3961](https://github.com/openhab/openhab-core/pull/3961) | Fix duplicate UIDs in remote add-on services |
 |  | [3964](https://github.com/openhab/openhab-core/pull/3964) | Fix month, week, day not supported |
@@ -224,6 +226,8 @@ The following improvements were made to the core and the distro:
 |  | [4291](https://github.com/openhab/openhab-core/pull/4291) | YAML files: ignore files inside automation sub-folder |
 |  | [4298](https://github.com/openhab/openhab-core/pull/4298) |  Fix TimeSeries policy `REPLACE` not being applied |
 |  | [4299](https://github.com/openhab/openhab-core/pull/4299) | Fix AccessDeniedException in YamlModelRepository |
+|  | [1663](https://github.com/openhab/openhab-distro/pull/1663) | Remove unused audit.log |
+|  | [1665](https://github.com/openhab/openhab-distro/pull/1665) | Fix demo setup for dev (Basic UI + transform) |
 
 <a name="uis">
 
