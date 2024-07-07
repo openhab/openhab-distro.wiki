@@ -1069,33 +1069,6 @@ Update-openHAB -OHVersion 4.2.0
 
 #### Changes in Add-ons
 
-##### Energi Data Service Binding
-- The channels 'net-tariff' and 'transmission-net-tariff' have been renamed to 'grid-tariff' and 'transmission-grid-tariff' respectively. Items should be relinked to the new channels.
-
-##### Hue Binding
-- The auto update policy for API v2 light channels has been changed to avoid multiple state updates. For this to work, you may need to remove and create your things again in case your things were previously created using UI.
-
-##### JavaScript Scripting Automation
-- The "useIncludedLibrary" configuration parameter has been renamed to "injectionCachingEnabled". In case you changed it, make sure to apply that change to the new parameter.
-
-##### JDBC Persistence
-- The add-on now uses H2 database 2.2. If you use H2 for storing data, your database needs to be migrated as described in https://h2database.com/html/migration-to-v2.html. It is also required to add ';NON_KEYWORDS=VALUE' to your H2 JDBC URL. See also https://github.com/openhab/openhab-addons/pull/15726 for a Bash migration script.
-
-##### LuxtronikHeatpump Binding
-- The channel 'controlSignalCirculatingPump' has been changed to type 'Number:Dimensionless'. Items linked to this channel will need to have their Type manually updated.
-
-##### Miele@home Binding
-- The channel 'powerConsumption' has been renamed to 'energyConsumption'. Items should be relinked to the new channel.
-
-##### MQTT EspMilightHub Binding
-- Color bulbs no longer have a `level` channel. You may need to re-add your things for it to be removed. Link to the `colour` channel instead, even for `Dimmer` items.
-
-##### MyBMW Binding
-- Vehicle channels "charge-info" and "motion" removed, "charge-remaining", "last-fetched", "estimated-fuel-l-100km" and "estimated-fuel-mpg" added. Image options changed - now "VehicleStatus", "FrontView", "RearView", "FrontLeft" and "FrontRight" are available.
-
-##### Twitter Binding has become X
-- All related references to Twitter and Tweets have been replaced, please check your configuration (rules, actions, channels etc).
-
 ##### AndroidTV Binding
 - The thing configuration of 'port' has been renamed and split to 'googletvPort' and 'shieldtvPort'
 
