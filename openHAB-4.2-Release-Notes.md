@@ -27,31 +27,31 @@ The following add-ons are newly introduced:
 
 | Add-on | Type | Issue |
 |-|-|-|
-| [**ABB/Busch-free@home Smart Home binding**](https://next.openhab.org/addons/bindings/freeathome/) | Binding | [#13703](https://github.com/openhab/openhab-addons/pull/13703) |
-| [**AirGradient**](https://next.openhab.org/addons/bindings/airgradient/) | Binding | [#16584](https://github.com/openhab/openhab-addons/pull/16584) |
-| [**Amber Electric**](https://next.openhab.org/addons/bindings/amberelectric/) | Binding | [#16850](https://github.com/openhab/openhab-addons/pull/16850) |
-| [**ArgoClima**](https://next.openhab.org/addons/bindings/argoclima/) | Binding | [#15481](https://github.com/openhab/openhab-addons/pull/15481) |
-| [**Basic Profiles**](https://next.openhab.org/addons/transformations/basicprofiles/) | Transformation | [#16754](https://github.com/openhab/openhab-addons/pull/16754) |
-| [**DolbyCP**](https://next.openhab.org/addons/bindings/dolbycp/) | Binding | [#16216](https://github.com/openhab/openhab-addons/pull/16216) |
-| [**Emotiva**](https://next.openhab.org/addons/bindings/emotiva/) | Binding | [#16499](https://github.com/openhab/openhab-addons/pull/16499) |
-| [**Ephemeris**](https://next.openhab.org/addons/bindings/Ephemeris/) | Binding | [#16628](https://github.com/openhab/openhab-addons/pull/16628) |
-| [**Freecurrency**](https://next.openhab.org/addons/bindings/freecurrency/) | Binding | [#16194](https://github.com/openhab/openhab-addons/pull/16194) |
-| [**French Government Energy Data**](https://next.openhab.org/addons/bindings/frenchgovtenergydata/) | Binding | [#16713](https://github.com/openhab/openhab-addons/pull/16713) |
-| [**GridBox**](https://next.openhab.org/addons/bindings/gridbox/) | Binding | [#16664](https://github.com/openhab/openhab-addons/pull/16664) |
-| [**Growatt**](https://next.openhab.org/addons/bindings/growatt/) | Binding | [#15120](https://github.com/openhab/openhab-addons/pull/15120) |
-| [**IoTaWatt**](https://next.openhab.org/addons/bindings/iotawatt/) | Binding | [#16491](https://github.com/openhab/openhab-addons/pull/16491) |
-| [**MfFan**](https://next.openhab.org/addons/bindings/mffan/) | Binding | [#16786](https://github.com/openhab/openhab-addons/pull/16786) |
-| [**Panasonic Blu-ray Player**](https://next.openhab.org/addons/bindings/panasonicbdp/) | Binding | [#16122](https://github.com/openhab/openhab-addons/pull/16122) |
-| [**PegelOnline**](https://next.openhab.org/addons/bindings/pegelonline/) | Binding | [#16831](https://github.com/openhab/openhab-addons/pull/16831) |
-| [**Piper Text-to-Speech**](https://next.openhab.org/addons/voice/PiperTTS/) | Voice | [#15965](https://github.com/openhab/openhab-addons/pull/15965) |
-| [**Radio Browser**](https://next.openhab.org/addons/bindings/radiobrowser/) | Binding | [#16392](https://github.com/openhab/openhab-addons/pull/16392) |
-| [**SAICiSMART**](https://next.openhab.org/addons/bindings/saicismart/) | Binding | [#15894](https://github.com/openhab/openhab-addons/pull/15894) |
-| [**Salus**](https://next.openhab.org/addons/bindings/salus/) | Binding | [#16065](https://github.com/openhab/openhab-addons/pull/16065) |
-| [**SiemensHVAC**](https://next.openhab.org/addons/bindings/siemenshvac/) | Binding | [#14263](https://github.com/openhab/openhab-addons/pull/14263) |
-| [**SolarForecast**](https://next.openhab.org/addons/bindings/solarforecast/) | Binding | [#13308](https://github.com/openhab/openhab-addons/pull/13308) |
-| [**sungrow**](https://next.openhab.org/addons/bindings/sungrow/) | Binding | [#15130](https://github.com/openhab/openhab-addons/pull/15130) |
-| [**TeslaPowerwall**](https://next.openhab.org/addons/bindings/teslapowerwall/) | Binding | [#16876](https://github.com/openhab/openhab-addons/pull/16876) |
-| [**Whisper Speech-to-Text**](https://next.openhab.org/addons/voice/WhisperSTT/) | Voice | [#15166](https://github.com/openhab/openhab-addons/pull/15166) |
+| [**ABB/Busch-free@home Smart Home binding**](https://www.openhab.org/addons/bindings/freeathome/) | Binding | [#13703](https://github.com/openhab/openhab-addons/pull/13703) |
+| [**AirGradient**](https://www.openhab.org/addons/bindings/airgradient/) | Binding | [#16584](https://github.com/openhab/openhab-addons/pull/16584) |
+| [**Amber Electric**](https://www.openhab.org/addons/bindings/amberelectric/) | Binding | [#16850](https://github.com/openhab/openhab-addons/pull/16850) |
+| [**ArgoClima**](https://www.openhab.org/addons/bindings/argoclima/) | Binding | [#15481](https://github.com/openhab/openhab-addons/pull/15481) |
+| [**Basic Profiles**](https://www.openhab.org/addons/transformations/basicprofiles/) | Transformation | [#16754](https://github.com/openhab/openhab-addons/pull/16754) |
+| [**DolbyCP**](https://www.openhab.org/addons/bindings/dolbycp/) | Binding | [#16216](https://github.com/openhab/openhab-addons/pull/16216) |
+| [**Emotiva**](https://www.openhab.org/addons/bindings/emotiva/) | Binding | [#16499](https://github.com/openhab/openhab-addons/pull/16499) |
+| [**Ephemeris**](https://www.openhab.org/addons/bindings/Ephemeris/) | Binding | [#16628](https://github.com/openhab/openhab-addons/pull/16628) |
+| [**Freecurrency**](https://www.openhab.org/addons/bindings/freecurrency/) | Binding | [#16194](https://github.com/openhab/openhab-addons/pull/16194) |
+| [**French Government Energy Data**](https://www.openhab.org/addons/bindings/frenchgovtenergydata/) | Binding | [#16713](https://github.com/openhab/openhab-addons/pull/16713) |
+| [**GridBox**](https://www.openhab.org/addons/bindings/gridbox/) | Binding | [#16664](https://github.com/openhab/openhab-addons/pull/16664) |
+| [**Growatt**](https://www.openhab.org/addons/bindings/growatt/) | Binding | [#15120](https://github.com/openhab/openhab-addons/pull/15120) |
+| [**IoTaWatt**](https://www.openhab.org/addons/bindings/iotawatt/) | Binding | [#16491](https://github.com/openhab/openhab-addons/pull/16491) |
+| [**MfFan**](https://www.openhab.org/addons/bindings/mffan/) | Binding | [#16786](https://github.com/openhab/openhab-addons/pull/16786) |
+| [**Panasonic Blu-ray Player**](https://www.openhab.org/addons/bindings/panasonicbdp/) | Binding | [#16122](https://github.com/openhab/openhab-addons/pull/16122) |
+| [**PegelOnline**](https://www.openhab.org/addons/bindings/pegelonline/) | Binding | [#16831](https://github.com/openhab/openhab-addons/pull/16831) |
+| [**Piper Text-to-Speech**](https://www.openhab.org/addons/voice/PiperTTS/) | Voice | [#15965](https://github.com/openhab/openhab-addons/pull/15965) |
+| [**Radio Browser**](https://www.openhab.org/addons/bindings/radiobrowser/) | Binding | [#16392](https://github.com/openhab/openhab-addons/pull/16392) |
+| [**SAICiSMART**](https://www.openhab.org/addons/bindings/saicismart/) | Binding | [#15894](https://github.com/openhab/openhab-addons/pull/15894) |
+| [**Salus**](https://www.openhab.org/addons/bindings/salus/) | Binding | [#16065](https://github.com/openhab/openhab-addons/pull/16065) |
+| [**SiemensHVAC**](https://www.openhab.org/addons/bindings/siemenshvac/) | Binding | [#14263](https://github.com/openhab/openhab-addons/pull/14263) |
+| [**SolarForecast**](https://www.openhab.org/addons/bindings/solarforecast/) | Binding | [#13308](https://github.com/openhab/openhab-addons/pull/13308) |
+| [**Sungrow**](https://www.openhab.org/addons/bindings/sungrow/) | Binding | [#15130](https://github.com/openhab/openhab-addons/pull/15130) |
+| [**TeslaPowerwall**](https://www.openhab.org/addons/bindings/teslapowerwall/) | Binding | [#16876](https://github.com/openhab/openhab-addons/pull/16876) |
+| [**Whisper Speech-to-Text**](https://www.openhab.org/addons/voice/WhisperSTT/) | Voice | [#15166](https://github.com/openhab/openhab-addons/pull/15166) |
 
 <a name="core-runtime">
 
