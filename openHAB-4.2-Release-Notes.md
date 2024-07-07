@@ -396,7 +396,6 @@ The following improvements were made to the core and the distro:
 |  |  | [2423](https://github.com/openhab/openhab-webui/pull/2423) | Help sidebar: Reduce list indentation |
 |  |  | [2426](https://github.com/openhab/openhab-webui/pull/2426) | oh-player-controls: Hide default tooltip |
 |  |  | [2440](https://github.com/openhab/openhab-webui/pull/2440) | Add-on logo: Fix jdbc logos not loading & list-item logo distorted |
-|  |  | [2442](https://github.com/openhab/openhab-webui/pull/2442) | Script Editor: Fix script loading |
 |  |  | [2452](https://github.com/openhab/openhab-webui/pull/2452) | Item details: Fix editing groups with uneditable members & Sort members |
 |  |  | [2453](https://github.com/openhab/openhab-webui/pull/2453) | Item list & details: Hide group type if not set |
 |  |  | [2470](https://github.com/openhab/openhab-webui/pull/2470) | Fix dirty warning shown on delete |
