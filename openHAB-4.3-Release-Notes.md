@@ -6,6 +6,8 @@ The binaries are [available on our download page](https://www.openhab.org/downlo
 
 The openHAB 4.3 release is a feature release that contains many new features, enhancements and bug fixes, both for the core runtime and for many add-ons. You can find the most relevant ones listed in detail below.
 
+Please also note [our release blog post](https://openhab.org/blog), which describes the major new features in depth.
+
 openHAB 4.3 is backward compatible to openHAB 4.x setups - there are only a few exceptions where manual action is required to adapt an existing setup, so please carefully check the [section on breaking changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade).
 
 ### Quick links:
