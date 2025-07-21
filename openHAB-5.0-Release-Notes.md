@@ -984,6 +984,7 @@ There have been both types of openHABian images for Raspberries and many of you 
 
 
 If you are on 64 bit, proceed to
+
 <a name="openhabian-upgrade">
 
 #### upgrade</a>
@@ -997,6 +998,7 @@ If you are on 64 bit, proceed to
 
 
 If you are still on 32 bit OS, you can stay with your current openHAB 4 setup or
+
 <a name="openhabian-reinstall">
 
 #### reinstall your OS to 64 bit</a>
