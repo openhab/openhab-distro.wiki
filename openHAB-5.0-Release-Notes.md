@@ -1003,11 +1003,13 @@ If you are still on 32 bit OS, you can stay with your current openHAB 4 setup or
 
 #### reinstall your OS to 64 bit</a>
 If you have 64 bit capable ARM hardware and want to run openHAB 5, you will need to reinstall your system with a 64 bit OS.
+
 Cross-check with the [HW docs section](https://www.openhab.org/docs/installation/openhabian.html#hardware).
 Use another SD card to have your working one available as a fallback if things should go wrong.
 You should be installing latest openHABian as provided when using the Raspi imager.
 Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu and make sure to choose the 64 bit image.
-Export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it).
+
+While installation is ongoing, export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it).
 See [these instructions](https://next.openhab.org/docs/installation/openhabian.html#first-boot-configuration) how to automatically re-import it during installation process.
 
 <a name="package-based-installations">
