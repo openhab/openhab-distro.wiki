@@ -975,6 +975,7 @@ Should you ever need to revert to your old openHAB system or to redo the upgrade
 If you are working with an [openHABian](https://www.openhab.org/docs/installation/openhabian.html) setup,
 
 <a name="openhabian-compatibility">
+
 #### check for compatibility</a>
 openHABian will refuse to install or upgrade to openHAB 5 when it detects a 32 bit operating system.
 This is because openHAB needs Java 21 but as of today, there is no JVM 21 package available known to work on 32 bit ARM *OS* platforms.
@@ -984,6 +985,7 @@ There have been both types of openHABian images for Raspberries and many of you 
 If you are on 64 bit, proceed to
 
 <a name="openhabian-upgrade">
+
 #### upgrade
 </a>1. Use SSH to connect to the command line and run `sudo openhabian-config`.
 1. When being asked, answer that you want to update openHABian (note that’s not about openHAB itself).
