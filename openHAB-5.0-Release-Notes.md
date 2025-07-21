@@ -375,11 +375,11 @@ The following improvements were made to the core and the distro:
 |  |  | [3266](https://github.com/openhab/openhab-webui/pull/3266) | Config description: Fix external links not opening correctly |
 |  |  | [3269](https://github.com/openhab/openhab-webui/pull/3269) | Semantic tags maintenance: Fix tooltip icon hardly visible in light mode 
 | | | | |
-| **Blockly** | *Enhancements* | [3166](https://github.com/openhab/openhab-webui/pull/3166) |  add previous state item fields |
+| **Blockly** | *Enhancements* | [3166](https://github.com/openhab/openhab-webui/pull/3166) | Add previous state item fields |
+| | | [3082](https://github.com/openhab/openhab-webui/pull/3082) | oh_taggeditems block: Fix multiple tags in vars & Add array support |
 |  | *Bug Fixes* | [3210](https://github.com/openhab/openhab-webui/pull/3210) |  Fix typed var not working for dictionary |
 |  |  | [3234](https://github.com/openhab/openhab-webui/pull/3234) |  Fix blockly persistence code generation |
-| | | | |
-| | *Enhancements* | [3082](https://github.com/openhab/openhab-webui/pull/3082) | oh_taggeditems block: Fix multiple tags in vars & Add array support |
+
 
 <a name="addons">
 
