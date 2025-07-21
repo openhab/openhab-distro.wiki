@@ -978,7 +978,7 @@ If you are working with an [openHABian](https://www.openhab.org/docs/installatio
 
 #### check for compatibility</a>
 openHABian will refuse to install or upgrade to openHAB 5 when it detects a 32 bit operating system.
-This is because openHAB needs Java 21 but as of today, there is no JVM 21 package available known to work on 32 bit ARM *OS* platforms.
+This is because openHAB needs Java 21 but as of today, there is no JVM 21 package available known to work on 32 bit ARM platforms.
 Note: this is not about the processor type but about 32/64 bitness of the operating system.
 There have been both types of openHABian images for Raspberries and many of you users will still be on the 32 bit OS (check the output of `getconf LONG_BIT` if you don't know what you're on).
 
@@ -1009,7 +1009,7 @@ Use another SD card to have your working one available as a fallback if things s
 You should be installing latest openHABian as provided when using the Raspi imager.
 Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu and make sure to choose the 64 bit image.
 
-While installation is ongoing, export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it).
+While flashing and before you place the card in your box, export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it).
 See [these instructions](https://next.openhab.org/docs/installation/openhabian.html#first-boot-configuration) how to automatically re-import it during installation process.
 
 <a name="package-based-installations">
