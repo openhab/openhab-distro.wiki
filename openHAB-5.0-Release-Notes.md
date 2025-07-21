@@ -40,7 +40,7 @@ The following add-ons are newly introduced:
 | [**Listener**](https://www.openhab.org/addons/bindings/bluetooth.listener/) | Binding | [#18733](https://github.com/openhab/openhab-addons/pull/18733) |
 | [**Matter**](https://www.openhab.org/addons/bindings/matter/) | Binding | [#18486](https://github.com/openhab/openhab-addons/pull/18486) |
 | [**Meross**](https://www.openhab.org/addons/bindings/meross/) | Binding | [#18564](https://github.com/openhab/openhab-addons/pull/18564) |
-| [**mqtt.awtrix3**](https://www.openhab.org/addons/bindings/mqtt.awtrix3/) | Binding | [#18242](https://github.com/openhab/openhab-addons/pull/18242) |
+| [**MQTT Awtrix3**](https://www.openhab.org/addons/bindings/mqtt.awtrix3/) | Binding | [#18242](https://github.com/openhab/openhab-addons/pull/18242) |
 | [**Ondilo**](https://www.openhab.org/addons/bindings/ondilo/) | Binding | [#18914](https://github.com/openhab/openhab-addons/pull/18914) |
 | [**OpenAI Text-to-Speech**](https://www.openhab.org/addons/voice/openaitts/) | Voice | [#17733](https://github.com/openhab/openhab-addons/pull/17733) |
 | [**pythonscripting**](https://www.openhab.org/addons/automations/pythonscripting/) | Automation | [#18499](https://github.com/openhab/openhab-addons/pull/18499) |
