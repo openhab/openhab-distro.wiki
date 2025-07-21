@@ -8,7 +8,7 @@ The openHAB 5.0 release is a feature release that contains many new features, en
 
 Please also note [our release blog post](https://openhab.org/blog), which describes the major new features in depth.
 
-openHAB 5.0 is backward compatible to openHAB 4.x setups - there are only a few exceptions where manual action is required to adapt an existing setup, so please carefully check the [section on breaking changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade).
+openHAB 5.0 is backward compatible to openHAB 4.x setups, though there are a few exceptions where manual action is required to adapt an existing setup, so please carefully check the [section on breaking changes](#breaking-changes-that-require-manual-interaction-after-the-upgrade). It is especially important to know that openHAB 5.0 now requires Java 21, so in case you haven't yet upgraded, this is mandatory this time.
 
 ### Quick links:
 
