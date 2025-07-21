@@ -1009,8 +1009,8 @@ Use another SD card to have your working one available as a fallback if things s
 You should be installing latest openHABian as provided when using the Raspi imager.
 Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu and make sure to choose the 64 bit image.
 
-While flashing and before you place the card in your box, export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it).
-See [these instructions](https://next.openhab.org/docs/installation/openhabian.html#first-boot-configuration) how to automatically re-import it during installation process.
+While flashing, export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it). Configure your fresh image to automatically import it before you place the card in your box.
+See [these instructions](https://next.openhab.org/docs/installation/openhabian.html#first-boot-configuration).
 
 <a name="package-based-installations">
 
