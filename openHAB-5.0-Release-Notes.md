@@ -152,6 +152,10 @@ The following improvements were made to the core and the distro:
 |  | [4885](https://github.com/openhab/openhab-core/pull/4885) | Remove duplicate synonyms/labels in semantic tags |
 |  | [4888](https://github.com/openhab/openhab-core/pull/4888) | Log the link in the ScriptProfile execution error message |
 |  | [4893](https://github.com/openhab/openhab-core/pull/4893) |  Add logging to script actions/conditions pre-compilation |
+|  | [1691](https://github.com/openhab/openhab-distro/pull/1691) | Upgrade Karaf from 4.4.6 to 4.4.7 |
+|  | [1711](https://github.com/openhab/openhab-distro/pull/1711) | Enable HTTP/2 for HTTPS |
+|  | [1720](https://github.com/openhab/openhab-distro/pull/1720) | Resolve app.bndrun runbundles for Jollyday upgrade |
+|  | [1746](https://github.com/openhab/openhab-distro/pull/1746) | Create Maven "dev" profile |
 | *Bug Fixes* | [4502](https://github.com/openhab/openhab-core/pull/4502) | Fix UI persistence item exclude config |
 |  | [4516](https://github.com/openhab/openhab-core/pull/4516) | Enhance `DateTimeType` to parse `ZonedDateTime` with time-zone ID |
 |  | [4524](https://github.com/openhab/openhab-core/pull/4524) | Clean up arguments after executing Script Transformation |
@@ -188,11 +192,6 @@ The following improvements were made to the core and the distro:
 |  | [4905](https://github.com/openhab/openhab-core/pull/4905) | Restrict CORS logging to a single time |
 |  | [4907](https://github.com/openhab/openhab-core/pull/4907) | Prevent file system access for WatchService DELETE events in FolderObserver |
 |  | [4912](https://github.com/openhab/openhab-core/pull/4912) | Fix translations for system-channel-type electric:energy |
-| | | |
-| *Enhancements* | [1691](https://github.com/openhab/openhab-distro/pull/1691) | Upgrade Karaf from 4.4.6 to 4.4.7 |
-|  | [1711](https://github.com/openhab/openhab-distro/pull/1711) | Enable HTTP/2 for HTTPS |
-|  | [1720](https://github.com/openhab/openhab-distro/pull/1720) | Resolve app.bndrun runbundles for Jollyday upgrade |
-|  | [1746](https://github.com/openhab/openhab-distro/pull/1746) | Create Maven "dev" profile |
 
 
 <a name="uis">
@@ -210,16 +209,9 @@ The following improvements were made to the core and the distro:
 |  |  | [3182](https://github.com/openhab/openhab-webui/pull/3182) |  Enable dynamic icons for Chart element |
 |  |  | [3237](https://github.com/openhab/openhab-webui/pull/3237) |  Fix multiline buttons to optimize width when set to visible |
 | | | | |
-| **Blockly** | *Enhancements* | [3166](https://github.com/openhab/openhab-webui/pull/3166) |  add previous state item fields |
-|  | *Bug Fixes* | [3210](https://github.com/openhab/openhab-webui/pull/3210) |  Fix typed var not working for dictionary |
-|  |  | [3234](https://github.com/openhab/openhab-webui/pull/3234) |  Fix blockly persistence code generation |
+| **LogViewer** | *Enhancements* | [3030](https://github.com/openhab/openhab-webui/pull/3030) |  Support history |
 | | | | |
-| **blockly ** | *Enhancements* | [3082](https://github.com/openhab/openhab-webui/pull/3082) | oh_taggeditems block: Fix multiple tags in vars & Add array support |
-| | | | |
-| **logviewer** | *Enhancements* | [3030](https://github.com/openhab/openhab-webui/pull/3030) |  Support history |
-| | | | |
-| **Main UI** | *Enhancements* | [2798](https://github.com/openhab/openhab-webui/pull/2798) | Upgrade Karaf from 4.4.6 to 4.4.7 |
-|  |  | [2893](https://github.com/openhab/openhab-webui/pull/2893) |  Riemann sum persistence extension and js tern definitions |
+| **Main UI** | *Enhancements* | [2893](https://github.com/openhab/openhab-webui/pull/2893) |  Riemann sum persistence extension and js tern definitions |
 |  |  | [2904](https://github.com/openhab/openhab-webui/pull/2904) | Sitemap editor: Add drag & drop |
 |  |  | [2907](https://github.com/openhab/openhab-webui/pull/2907) | Refactor websocket code to `$oh` namespace & Pass access token through header |
 |  |  | [2915](https://github.com/openhab/openhab-webui/pull/2915) | Import treeview items locally & Clean-up sitemap page components |
@@ -382,6 +374,12 @@ The following improvements were made to the core and the distro:
 |  |  | [3264](https://github.com/openhab/openhab-webui/pull/3264) | Transformation Edit: Fix missing documentation link |
 |  |  | [3266](https://github.com/openhab/openhab-webui/pull/3266) | Config description: Fix external links not opening correctly |
 |  |  | [3269](https://github.com/openhab/openhab-webui/pull/3269) | Semantic tags maintenance: Fix tooltip icon hardly visible in light mode 
+| | | | |
+| **Blockly** | *Enhancements* | [3166](https://github.com/openhab/openhab-webui/pull/3166) |  add previous state item fields |
+|  | *Bug Fixes* | [3210](https://github.com/openhab/openhab-webui/pull/3210) |  Fix typed var not working for dictionary |
+|  |  | [3234](https://github.com/openhab/openhab-webui/pull/3234) |  Fix blockly persistence code generation |
+| | | | |
+| | *Enhancements* | [3082](https://github.com/openhab/openhab-webui/pull/3082) | oh_taggeditems block: Fix multiple tags in vars & Add array support |
 
 <a name="addons">
 
