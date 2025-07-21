@@ -986,8 +986,8 @@ There have been both types of openHABian images for Raspberries and many of you 
 If you are on 64 bit, proceed to
 <a name="openhabian-upgrade">
 
-#### upgrade
-</a>1. Use SSH to connect to the command line and run `sudo openhabian-config`.
+#### upgrade</a>
+1. Use SSH to connect to the command line and run `sudo openhabian-config`.
 1. When being asked, answer that you want to update openHABian (note that’s not about openHAB itself).
 1. If needed check which version you run via menu option 00.
 1. If on Raspberry, create an image copy of your SD card using menu option 54.
@@ -999,8 +999,7 @@ If you are on 64 bit, proceed to
 If you are still on 32 bit OS, you can stay with your current openHAB 4 setup or
 <a name="openhabian-reinstall">
 
-#### reinstall your OS to 64 bit
-</a>
+#### reinstall your OS to 64 bit</a>
 If you have 64 bit capable ARM hardware and want to run openHAB 5, you will need to reinstall your system with a 64 bit OS.
 Cross-check with the [HW docs section](https://www.openhab.org/docs/installation/openhabian.html#hardware).
 Use another SD card to have your working one available as a fallback if things should go wrong.
