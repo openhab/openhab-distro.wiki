@@ -974,6 +974,13 @@ Should you ever need to revert to your old openHAB system or to redo the upgrade
 
 If you are working with an [openHABian](https://www.openhab.org/docs/installation/openhabian.html) setup,
 
+<a name="openhabian-compatibility">
+
+#### check for compatibility 
+openHABian will refuse to install or upgrade to openHAB 5 when it detects a 32 bit operating system because as of today, there is no JVM 21 package available known to work on 32 bit ARM *OS* platforms.
+Note: this is not about the processor type but about 32/64 bitness of the operating system.
+There have been both types of openHABian images for Raspberries and many of you users will still be on the 32 bit OS (check the output of `getconf LONG_BIT` if you don't know what you're on).
+
 1. Use SSH to connect to the command line and run `sudo openhabian-config`.
 1. When being asked, answer that you want to update openHABian (note that’s not about openHAB itself).
 1. If needed check which version you run via menu option 00.
@@ -981,6 +988,16 @@ If you are working with an [openHABian](https://www.openhab.org/docs/installatio
 1. Switching to openHAB 5.0.0 release depends on what version you’re upgrading from:<br>
    a) If you have been running a 4.x release version, select menu entry 03 “Install or upgrade to latest openHAB” option.<br>
    b) If you have been running a snapshot or milestone release of 5.0, select the first entry in menu option 41 (“Release”).
+
+<a name="openhabian-reinstall">
+
+#### reinstall your OS to 64 bit
+If you want to upgrade to openHAB 5 but are still on 32 bit OS but with a Raspberry Pi 3 or other 64 bit capable hardware, you will need to reinstall your system.
+Use another SD card to have your working one available as a fallback if things should go wrong.
+You should be installing latest openHABian as provided when using the Raspi imager.
+Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu.
+Export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it).
+See [these instructions](https://next.openhab.org/docs/installation/openhabian.html#first-boot-configuration) how to automatically re-import it during installation process.
 
 <a name="package-based-installations">
 
