@@ -982,8 +982,8 @@ This is because openHAB needs Java 21 but as of today, there is no JVM 21 packag
 Note: this is not about the processor type but about 32/64 bitness of the operating system.
 There have been both types of openHABian images for Raspberries and many of you users will still be on the 32 bit OS (check the output of `getconf LONG_BIT` if you don't know what you're on).
 
-If you are on 64 bit, proceed to
 
+If you are on 64 bit, proceed to
 <a name="openhabian-upgrade">
 
 #### upgrade
@@ -995,14 +995,17 @@ If you are on 64 bit, proceed to
    a) If you have been running a 4.x release version, select menu entry 03 “Install or upgrade to latest openHAB” option.<br>
    b) If you have been running a snapshot or milestone release of 5.0, select the first entry in menu option 41 (“Release”).
 
+
+If you are still on 32 bit OS, you can stay with your current openHAB 4 setup or
 <a name="openhabian-reinstall">
 
 #### reinstall your OS to 64 bit
 </a>
-If you want to upgrade to openHAB 5 but are still on 32 bit OS but with a Raspberry Pi 3 or other 64 bit capable hardware, you will need to reinstall your system.
+If you have 64 bit capable ARM hardware and want to run openHAB 5, you will need to reinstall your system with a 64 bit OS.
+Cross-check with the [HW docs section](https://www.openhab.org/docs/installation/openhabian.html#hardware).
 Use another SD card to have your working one available as a fallback if things should go wrong.
 You should be installing latest openHABian as provided when using the Raspi imager.
-Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu.
+Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu and make sure to choose the 64 bit image.
 Export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it).
 See [these instructions](https://next.openhab.org/docs/installation/openhabian.html#first-boot-configuration) how to automatically re-import it during installation process.
 
