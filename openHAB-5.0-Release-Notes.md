@@ -27,6 +27,29 @@ openHAB 5.0 is backward compatible to openHAB 4.x setups - there are only a few 
 
 The following add-ons are newly introduced:
 
+| Add-on | Type | Issue |
+|-|-|-|
+| [**AirParif**](https://next.openhab.org/addons/bindings/airparif/) | Binding | [#17625](https://github.com/openhab/openhab-addons/pull/17625) |
+| [**BambuLab**](https://next.openhab.org/addons/bindings/bambulab/) | Binding | [#18369](https://github.com/openhab/openhab-addons/pull/18369) |
+| [**CasoKitchen**](https://next.openhab.org/addons/bindings/casokitchen/) | Binding | [#18243](https://github.com/openhab/openhab-addons/pull/18243) |
+| [**DIRIGERA**](https://next.openhab.org/addons/bindings/dirigera/) | Binding | [#17719](https://github.com/openhab/openhab-addons/pull/17719) |
+| [**EcoFlow**](https://next.openhab.org/addons/bindings/ecoflow/) | Binding | [#18525](https://github.com/openhab/openhab-addons/pull/18525) |
+| [**Emby**](https://next.openhab.org/addons/bindings/emby/) | Binding | [#18607](https://github.com/openhab/openhab-addons/pull/18607) |
+| [**Fronius Wattpilot**](https://next.openhab.org/addons/bindings/froniuswattpilot/) | Binding | [#18471](https://github.com/openhab/openhab-addons/pull/18471) |
+| [**LG ThinQ**](https://next.openhab.org/addons/bindings/lgthinq/) | Binding | [#12149](https://github.com/openhab/openhab-addons/pull/12149) |
+| [**Listener**](https://next.openhab.org/addons/bindings/bluetooth.listener/) | Binding | [#18733](https://github.com/openhab/openhab-addons/pull/18733) |
+| [**Matter**](https://next.openhab.org/addons/bindings/matter/) | Binding | [#18486](https://github.com/openhab/openhab-addons/pull/18486) |
+| [**Meross**](https://next.openhab.org/addons/bindings/meross/) | Binding | [#18564](https://github.com/openhab/openhab-addons/pull/18564) |
+| [**mqtt.awtrix3**](https://next.openhab.org/addons/bindings/mqtt.awtrix3/) | Binding | [#18242](https://github.com/openhab/openhab-addons/pull/18242) |
+| [**Ondilo**](https://next.openhab.org/addons/bindings/ondilo/) | Binding | [#18914](https://github.com/openhab/openhab-addons/pull/18914) |
+| [**OpenAI Text-to-Speech**](https://next.openhab.org/addons/voice/openaitts/) | Voice | [#17733](https://github.com/openhab/openhab-addons/pull/17733) |
+| [**pythonscripting**](https://next.openhab.org/addons/automations/pythonscripting/) | Automation | [#18499](https://github.com/openhab/openhab-addons/pull/18499) |
+| [**Ring**](https://next.openhab.org/addons/bindings/ring/) | Binding | [#18668](https://github.com/openhab/openhab-addons/pull/18668) |
+| [**Sbus**](https://next.openhab.org/addons/bindings/sbus/) | Binding | [#18019](https://github.com/openhab/openhab-addons/pull/18019) |
+| [**SenseEnergy**](https://next.openhab.org/addons/bindings/senseenergy/) | Binding | [#18244](https://github.com/openhab/openhab-addons/pull/18244) |
+| [**Tuya**](https://next.openhab.org/addons/bindings/tuya/) | Binding | [#17937](https://github.com/openhab/openhab-addons/pull/17937) |
+| [**Z-Wave JS**](https://next.openhab.org/addons/bindings/zwavejs/) | Binding | [#18694](https://github.com/openhab/openhab-addons/pull/18694) |
+
 <a name="core-runtime">
 
 ### Runtime
