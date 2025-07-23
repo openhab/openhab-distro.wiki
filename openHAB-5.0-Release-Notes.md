@@ -980,7 +980,8 @@ If you are working with an [openHABian](https://www.openhab.org/docs/installatio
 openHABian will refuse to install or upgrade to openHAB 5 when it detects a 32 bit operating system.
 This is because openHAB needs Java 21 but as of today, there is no JVM 21 package available known to work on 32 bit ARM platforms.
 Note: this is not about the processor type but about 32/64 bitness of the operating system.
-There have been both types of openHABian images for Raspberries and many of you users will still be on the 32 bit OS (check the output of `getconf LONG_BIT` if you don't know what you're on).
+There have been both types of openHABian images for Raspberries and many of you users will still be on the 32 bit OS.
+Check the output of `getconf LONG_BIT` to see what you're on.
 
 
 If you are on 64 bit, proceed to
