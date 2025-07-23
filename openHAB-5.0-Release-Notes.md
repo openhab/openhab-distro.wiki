@@ -1010,7 +1010,7 @@ You should be installing latest openHABian as provided when using the Raspi imag
 Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu and make sure to choose the 64 bit image.
 
 While flashing, export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it). Configure your fresh image to automatically import it before you place the card in your box.
-See [these instructions](https://next.openhab.org/docs/installation/openhabian.html#first-boot-configuration).
+Use the [initialconfig](https://www.openhab.org/docs/installation/openhabian.html#initialconfig) option in `openhabian.conf`, see [these instructions](https://www.openhab.org/docs/installation/openhabian.html#first-boot-configuration).
 
 <a name="package-based-installations">
 
