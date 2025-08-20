@@ -1010,13 +1010,16 @@ Use another SD card to have your working one available as a fallback should thin
 You should be installing latest openHABian as provided when using the Raspi imager.
 Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu and make sure to choose the 64 bit image.
 
-Now see [these instructions](https://www.openhab.org/docs/installation/openhabian.html#first-boot-configuration) how to edit `openhabian.conf`.
+#### install openHAB 4 first
+Now see [these instructions](https://www.openhab.org/docs/installation/openhabian.html#first-boot-configuration) how to edit the `openhabian.conf` config file.
 Set `clonebranch=openHAB4` and `java_opt=Temurin21`.
 Configure your fresh image to automatically import it: make the [initialconfig](https://www.openhab.org/docs/installation/openhabian.html#initialconfig) option point to your configuration backup zipfile.
 To migrate your config, export ("backup") your working config using menu option 50 and copy it over to your PC - your openHABian box will provide a Windows share to access it. 
 
 Next place the card in your RPi and boot to start the installation process. You will be installed latest openHAB 4, 4.3.7 at the time of writing.
-Now finally, login and run openHABian menu option 03 to upgrade to OH 5. This process will migrate parts of your config where needed.
+
+Finally, login and run openHABian menu option 03 to upgrade to OH 5. This process will migrate parts of your config where needed.
+That's it, you're running openHAB 5 now.
 
 <a name="package-based-installations">
 
