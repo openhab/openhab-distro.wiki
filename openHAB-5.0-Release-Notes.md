@@ -991,8 +991,7 @@ If you are on 64 bit, proceed to
 #### upgrade</a>
 1. Use SSH to connect to the command line and run `sudo openhabian-config`.
 1. When being asked, answer that you want to update openHABian (note that’s not about openHAB itself).
-1. If needed check which version you run via menu option 00.
-1. If on Raspberry, create an image copy of your SD card using menu option 54.
+1. If on Raspberry, it's optional but recommended to create an image copy of your SD card using menu option 54.
 1. Switching to openHAB 5.0.0 release depends on what version you’re upgrading from:<br>
    a) If you have been running a 4.x release version, select menu entry 03 “Install or upgrade to latest openHAB” option.<br>
    b) If you have been running a snapshot or milestone release of 5.0, select the first entry in menu option 41 (“Release”).
@@ -1003,15 +1002,21 @@ If you are still on 32 bit OS, you can stay with your current openHAB 4 setup or
 <a name="openhabian-reinstall">
 
 #### reinstall your OS to 64 bit</a>
-If you have 64 bit capable ARM hardware and want to run openHAB 5, you will need to reinstall your system with a 64 bit OS.
+If you have 64 bit capable ARM hardware (RPi3 or newer) and want to run openHAB 5, you will need to reinstall your system with a 64 bit OS.
+The next instructions also apply if you want to change hardware.
 
 Cross-check with the [HW docs section](https://www.openhab.org/docs/installation/openhabian.html#hardware).
-Use another SD card to have your working one available as a fallback if things should go wrong.
+Use another SD card to have your working one available as a fallback should things go wrong.
 You should be installing latest openHABian as provided when using the Raspi imager.
 Select your image from the 'Other specific-purpose OS -> Home assistants and home automation -> openHAB' menu and make sure to choose the 64 bit image.
 
-While flashing, export ("backup") your working config using menu option 50 and copy it over to your PC (your openHABian box will provide a Windows share to access it). Configure your fresh image to automatically import it before you place the card in your box.
-Use the [initialconfig](https://www.openhab.org/docs/installation/openhabian.html#initialconfig) option in `openhabian.conf`, see [these instructions](https://www.openhab.org/docs/installation/openhabian.html#first-boot-configuration).
+Now see [these instructions](https://www.openhab.org/docs/installation/openhabian.html#first-boot-configuration) how to edit `openhabian.conf`.
+Set `clonebranch=openHAB4` and `java_opt=Temurin21`.
+Configure your fresh image to automatically import it: make the [initialconfig](https://www.openhab.org/docs/installation/openhabian.html#initialconfig) option point to your configuration backup zipfile.
+To migrate your config, export ("backup") your working config using menu option 50 and copy it over to your PC - your openHABian box will provide a Windows share to access it. 
+
+Next place the card in your RPi and boot to start the installation process. You will be installed latest openHAB 4, 4.3.7 at the time of writing.
+Now finally, login and run openHABian menu option 03 to upgrade to OH 5. This process will migrate parts of your config where needed.
 
 <a name="package-based-installations">
 
