@@ -118,7 +118,7 @@ The following improvements were made to the core and the distro:
 |  | [5076](https://github.com/openhab/openhab-core/pull/5076) |  Fix event handling for embeded devices |
 |  | [5090](https://github.com/openhab/openhab-core/pull/5090) | IP add-on finder: resolve source IP before broadcast scan |
 |  | [5098](https://github.com/openhab/openhab-core/pull/5098) | Script DSL: do implicit `import java.time.temporal.ChronoUnit;` |
-|  | [5104](https://github.com/openhab/openhab-core/pull/5104) | : Change error code 500 to 400 |
+|  | [5104](https://github.com/openhab/openhab-core/pull/5104) | REST API: Change error code 500 to 400 |
 |  | [5132](https://github.com/openhab/openhab-core/pull/5132) | Make ConfigDescriptionParameter.stepsize serialize to "step" |
 |  | [5144](https://github.com/openhab/openhab-core/pull/5144) | Add missing 400 response documentation to REST API endpoints |
 |  | [5151](https://github.com/openhab/openhab-core/pull/5151) | Eliminate double localization of discovery results |
