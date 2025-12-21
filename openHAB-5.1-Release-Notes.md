@@ -418,8 +418,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **groheondus** | *Enhancements* | [19160](https://github.com/openhab/openhab-addons/pull/19160) |  Adapt to API changes |
 | | | | |
-| **groovyscripting** | *Enhancements* | [18988](https://github.com/openhab/openhab-addons/pull/18988) |  Upgrade Groovy to 4.0.28 |
-|  |  | [19511](https://github.com/openhab/openhab-addons/pull/19511) |  Upgrade Groovy to 4.0.29 |
+| **groovyscripting** | *Enhancements* | [19511](https://github.com/openhab/openhab-addons/pull/19511) |  Upgrade Groovy to 4.0.29 |
 | | | | |
 | **guntamatic** | *Bug Fixes* | [19557](https://github.com/openhab/openhab-addons/pull/19557) |  Fix spelling error in `interuption` channels |
 | | | | |
