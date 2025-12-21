@@ -588,9 +588,6 @@ The following improvements were made to the core and the distro:
 | **ring** | *Bug Fixes* | [19102](https://github.com/openhab/openhab-addons/pull/19102) |  Fix for passwords with special characters |
 |  |  | [19409](https://github.com/openhab/openhab-addons/pull/19409) |  Fix `HttpResponseException`: HTTP protocol violation |
 | | | | |
-| **roborock** | *Enhancements* | [19713](https://github.com/openhab/openhab-addons/pull/19713) |  Fix cleaning area value and add channel for cleaning progress |
-|  | *Bug Fixes* | [19760](https://github.com/openhab/openhab-addons/pull/19760) |  Update login to use new protocol |
-| | | | |
 | **rollershutterposition** | *Enhancements* | [18932](https://github.com/openhab/openhab-addons/pull/18932) |  Enhance position synchronization and emulation in handlers |
 | | | | |
 | **rrd4j** | *Bug Fixes* | [19855](https://github.com/openhab/openhab-addons/pull/19855) |  Fix RRD4J console commands |
