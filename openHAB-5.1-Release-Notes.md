@@ -483,6 +483,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **knx** | *Enhancements* | [18256](https://github.com/openhab/openhab-addons/pull/18256) |  Upgrade to Calimero 3.0-M1 |
 |  |  | [19031](https://github.com/openhab/openhab-addons/pull/19031) |  Refine default semantic tags |
+|  | *Bug Fixes* | [19839](https://github.com/openhab/openhab-addons/pull/19839) |  Prevent reconfiguration of Things during device discovery |
 | | | | |
 | **lgwebos** | *Enhancements* | [19024](https://github.com/openhab/openhab-addons/pull/19024) |  Add support for wakeonlan in docker |
 | | | | |
