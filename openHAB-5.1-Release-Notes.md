@@ -849,23 +849,13 @@ Update-openHAB -OHVersion 5.1.0
 
 ##### JavaScript Automation
 - The event object in UI-based environments has been aligned with the file-based event object. Properties are now pure JavaScript types and property names have changed. Blockly users need to resave their scripts.
-
-##### JavaScript Automation
 - Automatic injection of the openHAB JavaScript library now allows for more fine-grained control. It is recommended to manually import required namespaces from the openhab library in file-based scripts and transformations and disable automatic injection for file-based scripts and transformations.
 
 ##### PythonScripting Automation
 - Python "openhab.Timer" removed. Can be replaced with default Threading or Timer implementation.
-
-##### PythonScripting Automation
 - Changed parameter of "openhab.Registry.addItem"
-
-##### PythonScripting Automation
 - Replace "NotInitialisedException" with "NotFoundException" in "openhab.Registry.getItem, "openhab.Registry.removeItem", "openhab.Registry.getThing", "openhab.Registry.getChannel"
-
-##### PythonScripting Automation
 - "openhab.Registry.getItemMetadata", "openhab.Registry.setItemMetadata" and "openhab.Registry.removeItemMetadata" replaced by "<Item>.getMetadata().get", "<Item>.getMetadata().set" and "<Item>.getMetadata().remove"
-
-##### PythonScripting Automation
 - "openhab.Registry.safeItemName" move to "openhab.Item.buildSafeName"
 
 ##### Shelly Binding
