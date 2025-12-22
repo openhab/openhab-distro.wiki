@@ -315,7 +315,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **airq** | *Enhancements* | [19446](https://github.com/openhab/openhab-addons/pull/19446) |  Add support for mold and virus index |
 | | | | |
-| **airquality** | *Enhancements* | [19472](https://github.com/openhab/openhab-addons/pull/19472) |  Switch API access from http to https |
+| **airquality** | *Enhancements* | [19472](https://github.com/openhab/openhab-addons/pull/19472) |  Switch API access from http to https. |
 | | | | |
 | **allplay** | *Enhancements* | [19366](https://github.com/openhab/openhab-addons/pull/19366) |  Remove binding |
 | | | | |
@@ -383,7 +383,7 @@ The following improvements were made to the core and the distro:
 |  | *Bug Fixes* | [19623](https://github.com/openhab/openhab-addons/pull/19623) |  Fix calculations for quarter-hourly spot prices |
 | | | | |
 | **enocean** | *Enhancements* | [17450](https://github.com/openhab/openhab-addons/pull/17450) |  D2-01-0C implement support for pilot wire mode |
-|  | *Bug Fixes* | [19573](https://github.com/openhab/openhab-addons/pull/19573) |  D2-50 change units of supply and exhaust air fan flow rate |
+|  | *Bug Fixes* | [19573](https://github.com/openhab/openhab-addons/pull/19573) | : D2-50 change units of supply and exhaust air fan flow rate |
 | | | | |
 | **entsoe** | *Enhancements* | [19676](https://github.com/openhab/openhab-addons/pull/19676) |  Quarterly-hour prices |
 | | | | |
@@ -418,7 +418,8 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **groheondus** | *Enhancements* | [19160](https://github.com/openhab/openhab-addons/pull/19160) |  Adapt to API changes |
 | | | | |
-| **groovyscripting** | *Enhancements* | [19511](https://github.com/openhab/openhab-addons/pull/19511) |  Upgrade Groovy to 4.0.29 |
+| **groovyscripting** | *Enhancements* | [18988](https://github.com/openhab/openhab-addons/pull/18988) |  Upgrade Groovy to 4.0.28 |
+|  |  | [19511](https://github.com/openhab/openhab-addons/pull/19511) |  Upgrade Groovy to 4.0.29 |
 | | | | |
 | **guntamatic** | *Bug Fixes* | [19557](https://github.com/openhab/openhab-addons/pull/19557) |  Fix spelling error in `interuption` channels |
 | | | | |
@@ -483,7 +484,6 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **knx** | *Enhancements* | [18256](https://github.com/openhab/openhab-addons/pull/18256) |  Upgrade to Calimero 3.0-M1 |
 |  |  | [19031](https://github.com/openhab/openhab-addons/pull/19031) |  Refine default semantic tags |
-|  | *Bug Fixes* | [19839](https://github.com/openhab/openhab-addons/pull/19839) |  Prevent reconfiguration of Things during device discovery |
 | | | | |
 | **lgwebos** | *Enhancements* | [19024](https://github.com/openhab/openhab-addons/pull/19024) |  Add support for wakeonlan in docker |
 | | | | |
@@ -587,6 +587,9 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **ring** | *Bug Fixes* | [19102](https://github.com/openhab/openhab-addons/pull/19102) |  Fix for passwords with special characters |
 |  |  | [19409](https://github.com/openhab/openhab-addons/pull/19409) |  Fix `HttpResponseException`: HTTP protocol violation |
+| | | | |
+| **roborock** | *Enhancements* | [19713](https://github.com/openhab/openhab-addons/pull/19713) |  Fix cleaning area value and add channel for cleaning progress |
+|  | *Bug Fixes* | [19760](https://github.com/openhab/openhab-addons/pull/19760) |  Update login to use new protocol |
 | | | | |
 | **rollershutterposition** | *Enhancements* | [18932](https://github.com/openhab/openhab-addons/pull/18932) |  Enhance position synchronization and emulation in handlers |
 | | | | |
