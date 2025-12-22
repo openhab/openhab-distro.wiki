@@ -456,7 +456,9 @@ The following improvements were made to the core and the distro:
 | **hueemulation** | *Bug Fixes* | [19484](https://github.com/openhab/openhab-addons/pull/19484) |  Fix `IllegalArgumentException` |
 |  |  | [19589](https://github.com/openhab/openhab-addons/pull/19589) |  Fix `NullPointerException`s |
 | | | | |
-| **ipcamera** | *Enhancements* | [18996](https://github.com/openhab/openhab-addons/pull/18996) |  Add missing ONVIF event topics for TP Link Tapo cameras. |
+| **icloud** | *Enhancements* | [19832](https://github.com/openhab/openhab-addons/pull/19832) | Implement SRP authentication algorithm  |
+| | | | |
+| **ipcamera** | *Enhancements* | [18996](https://github.com/openhab/openhab-addons/pull/18996) |  Add missing ONVIF event topics for TP Link Tapo cameras |
 |  | *Bug Fixes* | [19095](https://github.com/openhab/openhab-addons/pull/19095) |  Fix Reolink needs changes to JSON formatting to work in newer firmwares |
 |  |  | [19514](https://github.com/openhab/openhab-addons/pull/19514) |  Change Absolute URLs to Relative so items can be used with HTTPS easier. |
 | | | | |
