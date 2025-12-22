@@ -851,7 +851,7 @@ Update-openHAB -OHVersion 5.1.0
 - The binding has been split from the main MQTT binding, and will not be auto-installed. If you use this binding, it will need to be manually re-installed.
 
 ##### JavaScript Automation
-- The event object in UI-based environments has been aligned with the file-based event object. Properties are now pure JavaScript types and property names have changed. Blockly users need to resave their scripts.
+- The event object in UI-based environments has been aligned with the file-based event object. Properties are now pure JavaScript types and property names have changed. Blockly users need to resave their scripts, other users should look into the docs and adjust their scripts. The event object will log deprecation warnings when accessing deprecated properties and hint the required change.
 - Automatic injection of the openHAB JavaScript library now allows for more fine-grained control. It is recommended to manually import required namespaces from the openhab library in file-based scripts and transformations and disable automatic injection for file-based scripts and transformations.
 
 ##### PythonScripting Automation
