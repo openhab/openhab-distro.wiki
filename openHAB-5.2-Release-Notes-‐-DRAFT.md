@@ -21,7 +21,7 @@ openHAB 5.2 is backward compatible to openHAB 5.x setups, though there are a few
 
 ## Relevant Changes
 
-<a name="newaddons">
+<a name="newaddons"></a>
 
 ### New Add-ons
 
@@ -50,7 +50,7 @@ The following add-ons are newly introduced:
 | [**yamlcomposer**](https://www.openhab.org/addons/ios/yamlcomposer/) | Io | [#20305](https://github.com/openhab/openhab-addons/pull/20305) |
 
 
-<a name="core-runtime">
+<a name="core-runtime"></a>
 
 ### Runtime
 
@@ -221,20 +221,13 @@ The following improvements were made to the core and the distro:
 |  | [5670](https://github.com/openhab/openhab-core/pull/5670) | ScriptTransformationService: Cleanup `ScriptEngine`s on corresponding `ScriptEngineFactory` removal |
 |  | [5672](https://github.com/openhab/openhab-core/pull/5672) |  AbstractScriptModuleHandler: Handle ScriptEngineFactory lifecycle |
 |  | [5677](https://github.com/openhab/openhab-core/pull/5677) | Use alternative method to get `userdata` folder |
-| | | |
-| *Enhancements* | [1842](https://github.com/openhab/openhab-distro/pull/1842) | Upgrade Karaf to 4.4.9 |
 |  | [1861](https://github.com/openhab/openhab-distro/pull/1861) | Backup script: Exclude heap dumps, crash dumps & voice add-on userdata directories |
 |  | [1884](https://github.com/openhab/openhab-distro/pull/1884) | gzip compress assets and images |
 |  | [1895](https://github.com/openhab/openhab-distro/pull/1895) | Backup script: Fix exclusions not working & Include Piper/Vosk/Whisper dirs in full backup |
 |  | [1896](https://github.com/openhab/openhab-distro/pull/1896) | Backup/Restore scripts: Add `--noroot` option to allow root-less exec |
-|  | [1913](https://github.com/openhab/openhab-distro/pull/1913) | Include core.model.yaml bundle to demo app |
-|  | [1925](https://github.com/openhab/openhab-distro/pull/1925) | Improve server startup messages |
-| *Bug Fixes* | [1857](https://github.com/openhab/openhab-distro/pull/1857) | Upgrade Maven and downgrade karaf-maven-plugin |
-|  | [1894](https://github.com/openhab/openhab-distro/pull/1894) | launch/app rename `demo.scripts` to `demo.script` |
 |  | [1914](https://github.com/openhab/openhab-distro/pull/1914) | Adjust setup of start levels to consider YAML providers |
-|  | [1922](https://github.com/openhab/openhab-distro/pull/1922) | Fix 'Terminal has been closed' error on OH initial startup |
 
-<a name="uis">
+<a name="uis"></a>
 
 ### User Interfaces
 
@@ -486,7 +479,7 @@ The following improvements were made to the core and the distro:
 |  |  | [4316](https://github.com/openhab/openhab-webui/pull/4316) | Add-ons store: Fix sections tab bar not displaying current tab |
 |  |  | [4322](https://github.com/openhab/openhab-webui/pull/4322) | Fix oh-context variables no longer defined or scoped |
 
-<a name="addons">
+<a name="addons"></a>
 
 ### Add-ons
 
@@ -1075,11 +1068,11 @@ The following improvements were made to the core and the distro:
 |  |  | [20402](https://github.com/openhab/openhab-addons/pull/20402) |  Fix connection recovery |
 
 
-<a name="upgrade-process">
+<a name="upgrade-process"></a>
 
 ## Upgrade Process
 
-<a name="backup">
+<a name="backup"></a>
 
 ### Backup your configuration
 
@@ -1090,13 +1083,13 @@ If you run a Raspberry, get another SD card (an "Endurance" labelled one) and cr
 `openhabian-config` menu option 54 will do for you on the live system, else there's tools such as `dd` or WinDiskImager. 
 Should you ever need to revert to your old openHAB system or to redo the upgrade process, simply change SD cards and start over from where you had started.
 
-<a name="openhabian">
+<a name="openhabian"></a>
 
 ### openHABian
 
 If you are working with an [openHABian](https://www.openhab.org/docs/installation/openhabian.html) setup,
 
-<a name="openhabian-compatibility">
+<a name="openhabian-compatibility"></a>
 
 #### check for compatibility</a>
 openHABian will refuse to install or upgrade to openHAB 5.2 when it detects a 32 bit operating system.
@@ -1107,7 +1100,7 @@ Check the output of `getconf LONG_BIT` to see what you're on.
 
 If you are on 64 bit, proceed to
 
-<a name="openhabian-upgrade">
+<a name="openhabian-upgrade"></a>
 
 #### upgrade</a>
 1. Use SSH to connect to the command line and run `sudo openhabian-config`.
@@ -1119,7 +1112,7 @@ If you are on 64 bit, proceed to
 
 If you are still on 32 bit OS, you can stay with your current openHAB 4 setup or do the upgrade to 64 bit as described in the [openHAB 5.0.0 Release Notes](https://github.com/openhab/openhab-distro/releases/tag/5.0.0).
 
-<a name="package-based-installations">
+<a name="package-based-installations"></a>
 
 ### Package-based Installations
 
@@ -1143,7 +1136,7 @@ sudo apt-get install openhab=5.2.0-1
 sudo apt-get install openhab-addons=5.2.0-1
 ```
 
-<a name="rpm">
+<a name="rpm"></a>
 
 #### RPM
 
@@ -1164,7 +1157,7 @@ sudo yum install openhab-5.2.0-1
 sudo yum install openhab-addons-5.2.0-1
 ```
 
-<a name="manual-installations">
+<a name="manual-installations"></a>
 
 ### Manual Installations
 
@@ -1191,7 +1184,7 @@ Official update scripts are available that let you update your 5.x installation 
 Update-openHAB -OHVersion 5.2.0
   ```
 
-<a name="breaking-changes-that-require-manual-interaction-after-the-upgrade">
+<a name="breaking-changes-that-require-manual-interaction-after-the-upgrade"></a>
 
 ### Breaking Changes that Require Manual Interaction after the Upgrade
 
