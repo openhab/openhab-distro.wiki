@@ -365,11 +365,6 @@ The following improvements were made to the core and the distro:
 |  |  | [20559](https://github.com/openhab/openhab-addons/pull/20559) |  Support DateTime in round profile |
 |  |  | [20929](https://github.com/openhab/openhab-addons/pull/20929) |  Add State Delay profile |
 | | | | |
-| **bluelink** | *Enhancements* | [19940](https://github.com/openhab/openhab-addons/pull/19940) |  Support for Hyundai/Kia/Genesis in EU/CA |
-|  |  | [20663](https://github.com/openhab/openhab-addons/pull/20663) |  Support setting AC/DC charge limits |
-|  |  | [20673](https://github.com/openhab/openhab-addons/pull/20673) |  Allow disabling force refresh |
-|  |  | [20698](https://github.com/openhab/openhab-addons/pull/20698) |  Various fixes related to refreshing data |
-| | | | |
 | **bluetooth** | *Enhancements* | [20880](https://github.com/openhab/openhab-addons/pull/20880) |  Support custom GATT specifications via a configurable folder |
 |  |  | [20882](https://github.com/openhab/openhab-addons/pull/20882) |  Fix BlueZ GATT service discovery for slow/reconnecting devices |
 |  |  | [20926](https://github.com/openhab/openhab-addons/pull/20926) |  Bump bluez-dbus-osgi to 0.3.5 |
@@ -385,9 +380,6 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **chatgpt** | *Enhancements* | [20408](https://github.com/openhab/openhab-addons/pull/20408) |  Add configurable request timeout |
 | | | | |
-| **coronastats** | *Enhancements* | [20129](https://github.com/openhab/openhab-addons/pull/20129) |  Remove binding |
-| | | | |
-| **dahuadoor** | *Enhancements* | [20508](https://github.com/openhab/openhab-addons/pull/20508) |  Add DHIP UDP multicast auto-discovery service |
 |  |  | [20513](https://github.com/openhab/openhab-addons/pull/20513) |  Add HTTPS support |
 |  |  | [20566](https://github.com/openhab/openhab-addons/pull/20566) |  Intercom: Add WebRTC sidecar foundation and wiring |
 |  |  | [20567](https://github.com/openhab/openhab-addons/pull/20567) |  Intercom: Add SIP baseline and call-state channels |
@@ -475,8 +467,6 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **gardena** | *Bug Fixes* | [21058](https://github.com/openhab/openhab-addons/pull/21058) |  Fix reconnection logic |
 | | | | |
-| **gemini** | *Enhancements* | [21048](https://github.com/openhab/openhab-addons/pull/21048) |  GeminiHLIService: Provide user-friendly, localized error messages |
-| | | | |
 | **googletts** | *Bug Fixes* | [20701](https://github.com/openhab/openhab-addons/pull/20701) |  Fix `NullPointerException` when API returns error response |
 | | | | |
 | **govee** | *Bug Fixes* | [20984](https://github.com/openhab/openhab-addons/pull/20984) |  Fix `NullPointerException` in discovery for non-scan and malformed packets |
@@ -502,8 +492,6 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **homeconnect** | *Enhancements* | [20733](https://github.com/openhab/openhab-addons/pull/20733) |  Add cleaning robot support |
 |  | *Bug Fixes* | [20993](https://github.com/openhab/openhab-addons/pull/20993) |  Fix bridge access after handler disposal |
-| | | | |
-| **homeconnectdirect** | *Bug Fixes* | [21056](https://github.com/openhab/openhab-addons/pull/21056) |  Fix `selected-program` channel shows program keys |
 | | | | |
 | **homekit** | *Bug Fixes* | [20796](https://github.com/openhab/openhab-addons/pull/20796) |  Improve stability against `NullPointerException` |
 |  |  | [20801](https://github.com/openhab/openhab-addons/pull/20801) |  Fix representation property. Fix config auto-update |
@@ -597,9 +585,6 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **lgwebos** | *Bug Fixes* | [20925](https://github.com/openhab/openhab-addons/pull/20925) |  Fix thing status description |
 | | | | |
-| **linkplay** | *Bug Fixes* | [20838](https://github.com/openhab/openhab-addons/pull/20838) |  Set correct thing status on UPNP sub changes |
-|  |  | [21025](https://github.com/openhab/openhab-addons/pull/21025) |  Stability fixes |
-| | | | |
 | **lutron** | *Bug Fixes* | [19886](https://github.com/openhab/openhab-addons/pull/19886) |  Fix infinite loop in switch status update |
 | | | | |
 | **mapdb** | *Enhancements* | [20153](https://github.com/openhab/openhab-addons/pull/20153) |  Improve shutdown handling and add tests |
@@ -623,9 +608,6 @@ The following improvements were made to the core and the distro:
 |  |  | [20904](https://github.com/openhab/openhab-addons/pull/20904) |  Fix very slow things initialization (Thread devices) |
 |  |  | [20905](https://github.com/openhab/openhab-addons/pull/20905) |  Fix Thread device commissioning regressions (matter.js 0.17) |
 |  |  | [20907](https://github.com/openhab/openhab-addons/pull/20907) |  Fix zombie matter.js Node process on restart |
-| | | | |
-| **mcp** | *Enhancements* | [20824](https://github.com/openhab/openhab-addons/pull/20824) |  New features and Improvements |
-|  |  | [20949](https://github.com/openhab/openhab-addons/pull/20949) |  Support additional content types for api calls |
 | | | | |
 | **melcloud** | *Enhancements* | [18850](https://github.com/openhab/openhab-addons/pull/18850) |  More data from the cloud |
 | | | | |
@@ -667,8 +649,6 @@ The following improvements were made to the core and the distro:
 | **mongodb** | *Enhancements* | [20725](https://github.com/openhab/openhab-addons/pull/20725) |  Upgrade dependencies |
 | | | | |
 | **mspa** | *Enhancements* | [20629](https://github.com/openhab/openhab-addons/pull/20629) |  Improve token error handling |
-| | | | |
-| **mybmw** | *Enhancements* | [20371](https://github.com/openhab/openhab-addons/pull/20371) |  Remove binding |
 | | | | |
 | **mynice** | *Bug Fixes* | [20205](https://github.com/openhab/openhab-addons/pull/20205) |  Enable legacy TLS protocols |
 | | | | |
@@ -846,9 +826,6 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **tibber** | *Enhancements* | [20699](https://github.com/openhab/openhab-addons/pull/20699) |  Introduce history values |
 | | | | |
-| **timescaledb** | *Enhancements* | [20464](https://github.com/openhab/openhab-addons/pull/20464) |  Add metadata tag support and JSONB config storage |
-|  | *Bug Fixes* | [20689](https://github.com/openhab/openhab-addons/pull/20689) |  Fix TimescaleDB JDBC URL validation |
-| | | | |
 | **tivo** | *Enhancements* | [20787](https://github.com/openhab/openhab-addons/pull/20787) |  Implement search channel |
 | | | | |
 | **transform.vat** | *Enhancements* | [20191](https://github.com/openhab/openhab-addons/pull/20191) |  Update rates |
@@ -898,8 +875,6 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **wled** | *Bug Fixes* | [20345](https://github.com/openhab/openhab-addons/pull/20345) |  Fix discovery inbox entry matching existing things |
 |  |  | [20427](https://github.com/openhab/openhab-addons/pull/20427) |  Fix segment discovery inbox auto remove |
-| | | | |
-| **worxlandroid** | *Bug Fixes* | [20697](https://github.com/openhab/openhab-addons/pull/20697) |  Address error 405 at startup |
 | | | | |
 | **xmppclient** | *Bug Fixes* | [20220](https://github.com/openhab/openhab-addons/pull/20220) |  Fix bundle load |
 |  |  | [20524](https://github.com/openhab/openhab-addons/pull/20524) |  Fix xml parse and muc |
