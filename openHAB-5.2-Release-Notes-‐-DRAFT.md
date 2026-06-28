@@ -59,8 +59,6 @@ The following improvements were made to the core and the distro:
 | Type | Issue | Change |
 |-|-|-|
 | | | |
-| *Bug Fixes* | [1864](https://github.com/openhab/openhab-distro/pull/1864) |  Reencode the doorbell.mp3 sample file |
-| | | |
 | *Enhancements* | [4633](https://github.com/openhab/openhab-core/pull/4633) | Rule file provider |
 |  | [4951](https://github.com/openhab/openhab-core/pull/4951) | Persistence extensions: preserve item unit in results |
 |  | [4995](https://github.com/openhab/openhab-core/pull/4995) | State machine to model lights in Thing handlers |
