@@ -56,6 +56,183 @@ The following add-ons are newly introduced:
 
 The following improvements were made to the core and the distro:
 
+| Type | Issue | Change |
+|-|-|-|
+| | | |
+| *Bug Fixes* | [1864](https://github.com/openhab/openhab-distro/pull/1864) |  Reencode the doorbell.mp3 sample file |
+| | | |
+| *Enhancements* | [4633](https://github.com/openhab/openhab-core/pull/4633) | Rule file provider |
+|  | [4951](https://github.com/openhab/openhab-core/pull/4951) | Persistence extensions: preserve item unit in results |
+|  | [4995](https://github.com/openhab/openhab-core/pull/4995) | State machine to model lights in Thing handlers |
+|  | [5004](https://github.com/openhab/openhab-core/pull/5004) | Implement a core sitemap registry |
+|  | [5043](https://github.com/openhab/openhab-core/pull/5043) | ChannelTransformation: log exact syntax errors in transformations |
+|  | [5069](https://github.com/openhab/openhab-core/pull/5069) | Make RuleManager.runNow() run in the dedicated rule thread |
+|  | [5101](https://github.com/openhab/openhab-core/pull/5101) |   use Instant instead of ZonedDateTime in Riemann sum methods |
+|  | [5116](https://github.com/openhab/openhab-core/pull/5116) | Add support for RegEx expressions in event WebSocket topic filter |
+|  | [5195](https://github.com/openhab/openhab-core/pull/5195) | Upgrade Karaf to 4.4.9 |
+|  | [5203](https://github.com/openhab/openhab-core/pull/5203) | Enhancements and corrections in openapi spec |
+|  | [5217](https://github.com/openhab/openhab-core/pull/5217) | Persistence health check for configuration from multiple providers |
+|  | [5231](https://github.com/openhab/openhab-core/pull/5231) |  Support conditions related to the ThingStatus |
+|  | [5232](https://github.com/openhab/openhab-core/pull/5232) | core/resources: Use geographic coordinates with precision 1 meter |
+|  | [5235](https://github.com/openhab/openhab-core/pull/5235) | Add time zone support for ZonedDateTime action inputs |
+|  | [5236](https://github.com/openhab/openhab-core/pull/5236) | Adjust REST HTTP response status codes |
+|  | [5250](https://github.com/openhab/openhab-core/pull/5250) | Add support for short-form metadata namespace in Item Yaml config |
+|  | [5252](https://github.com/openhab/openhab-core/pull/5252) | Add support for short-form expire property in Item Yaml config |
+|  | [5254](https://github.com/openhab/openhab-core/pull/5254) | Karaf features: Update supported schema versions |
+|  | [5280](https://github.com/openhab/openhab-core/pull/5280) |  Add INFO log for config TEXT param value not parsed a… |
+|  | [5282](https://github.com/openhab/openhab-core/pull/5282) |  Log warning on Thing config errors |
+|  | [5283](https://github.com/openhab/openhab-core/pull/5283) | Allow empty or null metadata values via the REST API |
+|  | [5295](https://github.com/openhab/openhab-core/pull/5295) |  API /file-format/parse: do not extend thing/channel config |
+|  | [5303](https://github.com/openhab/openhab-core/pull/5303) | Optimize `ZonedDateTime.now().toInstant()` |
+|  | [5305](https://github.com/openhab/openhab-core/pull/5305) |  Do not generate thing label if same as in thing type |
+|  | [5308](https://github.com/openhab/openhab-core/pull/5308) | Updated item and persistent REST services to use itemName vs. itemname. |
+|  | [5313](https://github.com/openhab/openhab-core/pull/5313) | Add support for short-form syntax in YAML Semantic Tags |
+|  | [5316](https://github.com/openhab/openhab-core/pull/5316) | Add StateOfCharge Semantic Tag Property  |
+|  | [5325](https://github.com/openhab/openhab-core/pull/5325) |  Decouple session & API token management from ManagedUser implementation & JaasAuthenticationProvider fixes |
+|  | [5327](https://github.com/openhab/openhab-core/pull/5327) | Add dimension for calorific value and related unit |
+|  | [5328](https://github.com/openhab/openhab-core/pull/5328) |  UserRegistryImpl: Allow registering additional ManagedProviders & Allow field access for subclasses of GenericUser  |
+|  | [5332](https://github.com/openhab/openhab-core/pull/5332) |  Allow "configuration" in syntax as alternative to "config" |
+|  | [5333](https://github.com/openhab/openhab-core/pull/5333) | Add utility method to cast profile configurations to specific classes |
+|  | [5341](https://github.com/openhab/openhab-core/pull/5341) |  Enhance removedModel method in all providers |
+|  | [5342](https://github.com/openhab/openhab-core/pull/5342) | Validate ThingUID part during ChannelUID construction |
+|  | [5349](https://github.com/openhab/openhab-core/pull/5349) | DSL: implicit RiemannType import |
+|  | [5352](https://github.com/openhab/openhab-core/pull/5352) | Support 'keywords' field in addon.xml schema |
+|  | [5355](https://github.com/openhab/openhab-core/pull/5355) | Add extra fields support to oAuth AccessTokenResponse |
+|  | [5361](https://github.com/openhab/openhab-core/pull/5361) | Clean retry queue when a thing is updated/removed in YAML thing provider |
+|  | [5372](https://github.com/openhab/openhab-core/pull/5372) | Schema update for configuration description |
+|  | [5379](https://github.com/openhab/openhab-core/pull/5379) | UpgradeTool add semantics upgrader and OH version |
+|  | [5390](https://github.com/openhab/openhab-core/pull/5390) | Item metadata REST endpoints: don't allow adding or removing semantics |
+|  | [5398](https://github.com/openhab/openhab-core/pull/5398) | Textual Rules: allow XBase between then … end |
+|  | [5400](https://github.com/openhab/openhab-core/pull/5400) |  PersistenceResource: Update OpenAPI annotation itemname => itemName |
+|  | [5404](https://github.com/openhab/openhab-core/pull/5404) |  Corrections in the annotations for several REST api calls |
+|  | [5416](https://github.com/openhab/openhab-core/pull/5416) | Check valid properties for channel |
+|  | [5418](https://github.com/openhab/openhab-core/pull/5418) | Add RadiationDoseRate dimension |
+|  | [5429](https://github.com/openhab/openhab-core/pull/5429) | Check channel profile value + add line number to validation errors in DSL item provider |
+|  | [5432](https://github.com/openhab/openhab-core/pull/5432) | Add support for HTTP401 in OAuth connector |
+|  | [5433](https://github.com/openhab/openhab-core/pull/5433) | Add line number to validation errors/warnings in DSL thing provider |
+|  | [5440](https://github.com/openhab/openhab-core/pull/5440) | Add time of day trigger to DSL Rule file syntax |
+|  | [5442](https://github.com/openhab/openhab-core/pull/5442) | Add tags to DSL Rule file syntax |
+|  | [5449](https://github.com/openhab/openhab-core/pull/5449) | Add optional rule UID to DSL Rule file syntax |
+|  | [5453](https://github.com/openhab/openhab-core/pull/5453) | Add conditions to DSL Rule file syntax |
+|  | [5457](https://github.com/openhab/openhab-core/pull/5457) | core.model.thing: switch serializer.Sequencer classes from Xtend to Java |
+|  | [5458](https://github.com/openhab/openhab-core/pull/5458) | Fix config deserialization for records |
+|  | [5459](https://github.com/openhab/openhab-core/pull/5459) | Sitemap DSL serialization and parsing |
+|  | [5462](https://github.com/openhab/openhab-core/pull/5462) | Allow rule with no trigger in DSL Rule file format |
+|  | [5463](https://github.com/openhab/openhab-core/pull/5463) | Fix how is called withTags in DSL Rule file provider |
+|  | [5464](https://github.com/openhab/openhab-core/pull/5464) |  Add cancel button, fix font in form & use SVG logo with dark/light variants for authorize page |
+|  | [5466](https://github.com/openhab/openhab-core/pull/5466) | Accept any number of sub-widgets in a sitemap frame/page |
+|  | [5467](https://github.com/openhab/openhab-core/pull/5467) | Rule UID syntax validation |
+|  | [5477](https://github.com/openhab/openhab-core/pull/5477) | Introduce webhook service |
+|  | [5478](https://github.com/openhab/openhab-core/pull/5478) | core.model/*.mwe2: Do not generate serializer stubs |
+|  | [5481](https://github.com/openhab/openhab-core/pull/5481) |  Add extra commands/abilities to DSL scripts/rules |
+|  | [5482](https://github.com/openhab/openhab-core/pull/5482) | Sitemap YAML serialization and parsing |
+|  | [5484](https://github.com/openhab/openhab-core/pull/5484) | DSL Scripts and Rules: allow usage of org.openhab.core.automation.RuleManager |
+|  | [5493](https://github.com/openhab/openhab-core/pull/5493) | Add file-based YAML support for UI pages and widgets |
+|  | [5503](https://github.com/openhab/openhab-core/pull/5503) | Generate{Persistence,Rule,Script}.mwe2: do not generate Validator.xtend stubs |
+|  | [5506](https://github.com/openhab/openhab-core/pull/5506) | Generate{Rule,Script}.mwe2: do not create ScopeProvider.xtend stubs |
+|  | [5508](https://github.com/openhab/openhab-core/pull/5508) | Generate{Item,Persistence,Sitemap,Thing}.mwe2: do not create Generator.xtend |
+|  | [5510](https://github.com/openhab/openhab-core/pull/5510) | Upgrade Karaf to 4.4.11 |
+|  | [5512](https://github.com/openhab/openhab-core/pull/5512) | Add wildcard support for ChannelEventTriggerHandler |
+|  | [5514](https://github.com/openhab/openhab-core/pull/5514) | Prune orphaned entries in automation_rules_disabled.json on start up |
+|  | [5518](https://github.com/openhab/openhab-core/pull/5518) |  PersistenceResource: Support transforming states to display states |
+|  | [5526](https://github.com/openhab/openhab-core/pull/5526) | Allow empty sitemap in DSL |
+|  | [5530](https://github.com/openhab/openhab-core/pull/5530) | Deprecate defining buttons as properties of a Butongrid widget |
+|  | [5531](https://github.com/openhab/openhab-core/pull/5531) | Allow multiple sitemaps in a DSL file |
+|  | [5533](https://github.com/openhab/openhab-core/pull/5533) | Serialize row/column as first properties of a Button widget (DSL site… |
+|  | [5539](https://github.com/openhab/openhab-core/pull/5539) | Reduce log level for loading/unloading isolated models |
+|  | [5544](https://github.com/openhab/openhab-core/pull/5544) | Update GenericEventTrigger label and requirements |
+|  | [5556](https://github.com/openhab/openhab-core/pull/5556) | Add parameter on Hysteresis Profile to exclude current Item State from calculation |
+|  | [5568](https://github.com/openhab/openhab-core/pull/5568) | Add support for env var resolution in Thing configuration |
+|  | [5572](https://github.com/openhab/openhab-core/pull/5572) | Rule and RuleTemplate file format conversion |
+|  | [5573](https://github.com/openhab/openhab-core/pull/5573) | Add semantic tags to conversion REST API |
+|  | [5590](https://github.com/openhab/openhab-core/pull/5590) | Support "new YAML" on the marketplace for rule templates, widgets and block libraries |
+|  | [5594](https://github.com/openhab/openhab-core/pull/5594) | Enhance error/warning messages for DSL sitemaps |
+|  | [5603](https://github.com/openhab/openhab-core/pull/5603) | Reference ReadyService in SitemapRegistry |
+|  | [5605](https://github.com/openhab/openhab-core/pull/5605) | Create ready markers for YAML providers |
+|  | [5614](https://github.com/openhab/openhab-core/pull/5614) | Disable Graal language cache |
+|  | [5620](https://github.com/openhab/openhab-core/pull/5620) |  Add conversations & LLM tools support |
+|  | [5622](https://github.com/openhab/openhab-core/pull/5622) |  MAC address resolver component |
+|  | [5625](https://github.com/openhab/openhab-core/pull/5625) |  Add additional rules to the StandardInterpreter |
+|  | [5626](https://github.com/openhab/openhab-core/pull/5626) |  Implement permissions for Item access from HLIs |
+|  | [5627](https://github.com/openhab/openhab-core/pull/5627) | Include rule UID in log message when rule execution fails |
+|  | [5633](https://github.com/openhab/openhab-core/pull/5633) |  Implement LLM tools get state & send command for Items |
+|  | [5635](https://github.com/openhab/openhab-core/pull/5635) |  Enable asynchronous execution of rules and lock engine lock when loading scripts |
+|  | [5636](https://github.com/openhab/openhab-core/pull/5636) |  Add created & lastUpdated timestamps to Conversation |
+|  | [5637](https://github.com/openhab/openhab-core/pull/5637) |  Add a LLMToolCall record to serialize calls and store into conversation |
+|  | [5638](https://github.com/openhab/openhab-core/pull/5638) |  ConfigUtil: Add method to apply defaults from `ConfigDescription` to configuration `Map<String, Object>` |
+|  | [5640](https://github.com/openhab/openhab-core/pull/5640) |  Add Celsius, Fahrenheit and other UoM single glyph aliases |
+|  | [5641](https://github.com/openhab/openhab-core/pull/5641) |  Add configurable system prompt & Config refactorings |
+|  | [5643](https://github.com/openhab/openhab-core/pull/5643) |  Provide the semantic model + non-semantic items as context to LLM HLIs |
+|  | [5645](https://github.com/openhab/openhab-core/pull/5645) |  Add REST endpoint & console command to list conversations |
+|  | [5654](https://github.com/openhab/openhab-core/pull/5654) |  Add REST endpoint to get LLM tools |
+|  | [5655](https://github.com/openhab/openhab-core/pull/5655) | Put locations first in semantic tags code |
+|  | [5657](https://github.com/openhab/openhab-core/pull/5657) | Save `Startlevel` to a file |
+|  | [5665](https://github.com/openhab/openhab-core/pull/5665) | Delay refresh of DSL scripts until start level 20 is reached |
+|  | [5673](https://github.com/openhab/openhab-core/pull/5673) |  ItemCommandLLMTool: Improve tool description |
+|  | [5678](https://github.com/openhab/openhab-core/pull/5678) |  LLMItemSerializer: Serialize to a token-optimized format instead of YAML |
+| *Bug Fixes* | [5086](https://github.com/openhab/openhab-core/pull/5086) | Textual Rules: evaluate global variables in the context of previous variables |
+|  | [5161](https://github.com/openhab/openhab-core/pull/5161) | Improvements config.serial bundle: Add JavaDoc & fix concurrency bug |
+|  | [5184](https://github.com/openhab/openhab-core/pull/5184) |  add metric area/volume units |
+|  | [5216](https://github.com/openhab/openhab-core/pull/5216) |  Add missing media type for output of /links/orphans API |
+|  | [5225](https://github.com/openhab/openhab-core/pull/5225) | Switch to using asynchronous send with Jetty websockets |
+|  | [5226](https://github.com/openhab/openhab-core/pull/5226) |  Fix UIResource GET endpoints require no auth if implicit user role disabled |
+|  | [5241](https://github.com/openhab/openhab-core/pull/5241) |  Use quotes for numbers stored as strings when generating YAML |
+|  | [5242](https://github.com/openhab/openhab-core/pull/5242) | Normalize thing/channel config in response of /file-format/parse API |
+|  | [5244](https://github.com/openhab/openhab-core/pull/5244) | Allow cross-binding bridges when generating code for a thing |
+|  | [5248](https://github.com/openhab/openhab-core/pull/5248) |  Add special handling to thing/channel config param of… |
+|  | [5257](https://github.com/openhab/openhab-core/pull/5257) | IconServlet: Suppress error logging when client disconnected while sending response |
+|  | [5272](https://github.com/openhab/openhab-core/pull/5272) |  Fix StartlevelTrigger triggers twice during startup & Passes wrong startlevel as payload |
+|  | [5273](https://github.com/openhab/openhab-core/pull/5273) |  Set config descriptions for SimpleRule & Improve null handling  |
+|  | [5296](https://github.com/openhab/openhab-core/pull/5296) | Fix `Instant` deserialization for action inputs |
+|  | [5304](https://github.com/openhab/openhab-core/pull/5304) | Fix `LogDTO.compareTo` to avoid overflow and contract violation |
+|  | [5310](https://github.com/openhab/openhab-core/pull/5310) | Fix time zone for `java.util.Date` action inputs |
+|  | [5334](https://github.com/openhab/openhab-core/pull/5334) | DSL Rule - allow using `org.openhab.core.persistence.extensions.PersistenceExtensions.RiemannType.TRAPEZOIDAL` |
+|  | [5336](https://github.com/openhab/openhab-core/pull/5336) | Persistence item info REST endpoint bug fixes and enhancements |
+|  | [5348](https://github.com/openhab/openhab-core/pull/5348) |  Only consider fully qualified discovery results |
+|  | [5351](https://github.com/openhab/openhab-core/pull/5351) | Restore model validation not to fail on diagnostic errors for rules and scripts |
+|  | [5376](https://github.com/openhab/openhab-core/pull/5376) | Fix community marketplace discourse parsing |
+|  | [5392](https://github.com/openhab/openhab-core/pull/5392) | Persistence group exclusion also exclude group members |
+|  | [5403](https://github.com/openhab/openhab-core/pull/5403) | Persistence timeseries fix updating Item state |
+|  | [5411](https://github.com/openhab/openhab-core/pull/5411) | Fix when "Unloading DSL model" is logged |
+|  | [5439](https://github.com/openhab/openhab-core/pull/5439) |  Fix and de-bounce service resolution |
+|  | [5446](https://github.com/openhab/openhab-core/pull/5446) |  Correct OpenAPI definition for ConfigDescriptionParameterDTO |
+|  | [5448](https://github.com/openhab/openhab-core/pull/5448) |  Correct OpenAPI definition for GET config description(s) endpoints |
+|  | [5460](https://github.com/openhab/openhab-core/pull/5460) | Sitemaps: Fix incorrect warning if Button has visibility defined |
+|  | [5501](https://github.com/openhab/openhab-core/pull/5501) | Adjust syntax for conditions in DSL Rule |
+|  | [5513](https://github.com/openhab/openhab-core/pull/5513) | Managed sitemaps fix conditions parsing |
+|  | [5516](https://github.com/openhab/openhab-core/pull/5516) | Align thread calculation with Jetty |
+|  | [5523](https://github.com/openhab/openhab-core/pull/5523) | Make all sitemap DTOs schema names specific to Sitemaps |
+|  | [5532](https://github.com/openhab/openhab-core/pull/5532) | Avoid DSL sitemap serializer generating "forceAsItem=false" |
+|  | [5551](https://github.com/openhab/openhab-core/pull/5551) | Fix managed sitemap rules |
+|  | [5567](https://github.com/openhab/openhab-core/pull/5567) | Fix keyword-identifier collisions in DSL rules |
+|  | [5574](https://github.com/openhab/openhab-core/pull/5574) | Fix registration of sitemap providers to its registry |
+|  | [5577](https://github.com/openhab/openhab-core/pull/5577) | Fix thing manager when thing is updated (particular timing case) |
+|  | [5588](https://github.com/openhab/openhab-core/pull/5588) | Various YAML fixes |
+|  | [5591](https://github.com/openhab/openhab-core/pull/5591) | Fix syntax for time in trigger/condition in DSL rule |
+|  | [5593](https://github.com/openhab/openhab-core/pull/5593) | Sitemap DTO fix backward compatibility |
+|  | [5595](https://github.com/openhab/openhab-core/pull/5595) | Fix handling of DSL .script files at openHAB startup |
+|  | [5604](https://github.com/openhab/openhab-core/pull/5604) | Create ready markers for proper managed providers |
+|  | [5606](https://github.com/openhab/openhab-core/pull/5606) | Fix crash when DSL script is empty |
+|  | [5621](https://github.com/openhab/openhab-core/pull/5621) |  Revert #4919 "Remove prefixes from context entries before injecting ctx into execution context" |
+|  | [5646](https://github.com/openhab/openhab-core/pull/5646) | Fix sitemap string serialization |
+|  | [5651](https://github.com/openhab/openhab-core/pull/5651) |  Fix missing defaults in VoiceManagerConfiguration |
+|  | [5653](https://github.com/openhab/openhab-core/pull/5653) | Fix missing regex replace escaping in DslRuleConverter |
+|  | [5666](https://github.com/openhab/openhab-core/pull/5666) | Make sure createIsolatedModel clean up cache in providers before retu… |
+|  | [5670](https://github.com/openhab/openhab-core/pull/5670) | ScriptTransformationService: Cleanup `ScriptEngine`s on corresponding `ScriptEngineFactory` removal |
+|  | [5672](https://github.com/openhab/openhab-core/pull/5672) |  AbstractScriptModuleHandler: Handle ScriptEngineFactory lifecycle |
+|  | [5677](https://github.com/openhab/openhab-core/pull/5677) | Use alternative method to get `userdata` folder |
+| | | |
+| *Enhancements* | [1842](https://github.com/openhab/openhab-distro/pull/1842) | Upgrade Karaf to 4.4.9 |
+|  | [1861](https://github.com/openhab/openhab-distro/pull/1861) | Backup script: Exclude heap dumps, crash dumps & voice add-on userdata directories |
+|  | [1884](https://github.com/openhab/openhab-distro/pull/1884) | gzip compress assets and images |
+|  | [1895](https://github.com/openhab/openhab-distro/pull/1895) | Backup script: Fix exclusions not working & Include Piper/Vosk/Whisper dirs in full backup |
+|  | [1896](https://github.com/openhab/openhab-distro/pull/1896) | Backup/Restore scripts: Add `--noroot` option to allow root-less exec |
+|  | [1913](https://github.com/openhab/openhab-distro/pull/1913) | Include core.model.yaml bundle to demo app |
+|  | [1925](https://github.com/openhab/openhab-distro/pull/1925) | Improve server startup messages |
+| *Bug Fixes* | [1857](https://github.com/openhab/openhab-distro/pull/1857) | Upgrade Maven and downgrade karaf-maven-plugin |
+|  | [1894](https://github.com/openhab/openhab-distro/pull/1894) | launch/app rename `demo.scripts` to `demo.script` |
+|  | [1914](https://github.com/openhab/openhab-distro/pull/1914) | Adjust setup of start levels to consider YAML providers |
+|  | [1922](https://github.com/openhab/openhab-distro/pull/1922) | Fix 'Terminal has been closed' error on OH initial startup |
 
 <a name="uis">
 
