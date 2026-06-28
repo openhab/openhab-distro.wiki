@@ -313,6 +313,615 @@ The following improvements were made to the core and the distro:
 
 ### Add-ons
 
+| Add-on | Type | Issue | Change |
+|-|-|-|-|
+| | | | |
+| **ahawastecollection** | *Enhancements* | [19834](https://github.com/openhab/openhab-addons/pull/19834) |  Add `christmasTree` channel |
+|  | *Bug Fixes* | [20417](https://github.com/openhab/openhab-addons/pull/20417) |  Fix upgrade instructions |
+| | | | |
+| **airparif** | *Bug Fixes* | [20242](https://github.com/openhab/openhab-addons/pull/20242) |  Resolve DepartmentDb loading error when already initialized |
+|  |  | [20357](https://github.com/openhab/openhab-addons/pull/20357) |  Fix `NullPointerException` on startup |
+|  |  | [20370](https://github.com/openhab/openhab-addons/pull/20370) |  Remove pollens |
+|  |  | [20438](https://github.com/openhab/openhab-addons/pull/20438) |  Fix `NullPointerException` in pollutant concentrations |
+| | | | |
+| **airq** | *Enhancements* | [20146](https://github.com/openhab/openhab-addons/pull/20146) |  Add Radon sensor and correct spelling mistake |
+|  |  | [20448](https://github.com/openhab/openhab-addons/pull/20448) |  Add mDNS auto-discovery for air-Q devices |
+| | | | |
+| **amberelectric** | *Bug Fixes* | [20956](https://github.com/openhab/openhab-addons/pull/20956) |  Code Improvements |
+| | | | |
+| **ambientweather** | *Enhancements* | [20159](https://github.com/openhab/openhab-addons/pull/20159) |  Change ambient server domain |
+| | | | |
+| **androidtv** | *Bug Fixes* | [19985](https://github.com/openhab/openhab-addons/pull/19985) |  Add configuration option `skipPowerRefresh` |
+|  |  | [20845](https://github.com/openhab/openhab-addons/pull/20845) |  Fix color conversion in setAmbilightPixel |
+| | | | |
+| **astro** | *Enhancements* | [19789](https://github.com/openhab/openhab-addons/pull/19789) |  Add Circadian light |
+|  |  | [19830](https://github.com/openhab/openhab-addons/pull/19830) |  Refresh zodiac handling |
+|  |  | [19875](https://github.com/openhab/openhab-addons/pull/19875) |  Refresh SeasonCalc and add icon package |
+|  |  | [19949](https://github.com/openhab/openhab-addons/pull/19949) |  Switching radiation to immutable and Instant |
+|  |  | [19974](https://github.com/openhab/openhab-addons/pull/19974) |  Refactor Moon Distance |
+|  |  | [19981](https://github.com/openhab/openhab-addons/pull/19981) |  Add solar midnight event |
+|  |  | [20007](https://github.com/openhab/openhab-addons/pull/20007) |  Adds dynamic icons for Sun Eclipses |
+|  |  | [20063](https://github.com/openhab/openhab-addons/pull/20063) |  Tweak sun and moon position classes |
+|  |  | [20066](https://github.com/openhab/openhab-addons/pull/20066) |  Adds moon_day and moon_phase icon sets |
+|  |  | [20077](https://github.com/openhab/openhab-addons/pull/20077) |  Review Eclipses calculations |
+|  |  | [20104](https://github.com/openhab/openhab-addons/pull/20104) |  Rework Moon Phase calculations |
+|  |  | [20138](https://github.com/openhab/openhab-addons/pull/20138) |  Factor standard Meeus calculations |
+|  | *Bug Fixes* | [19843](https://github.com/openhab/openhab-addons/pull/19843) |  Don't attempt to publish state to trigger channels on linked |
+|  |  | [19982](https://github.com/openhab/openhab-addons/pull/19982) |  Fix premature event scheduling |
+|  |  | [20078](https://github.com/openhab/openhab-addons/pull/20078) |  Refactor event scheduling |
+|  |  | [20085](https://github.com/openhab/openhab-addons/pull/20085) |  Fix circadian luminosity bounds |
+| | | | |
+| **automower** | *Bug Fixes* | [19959](https://github.com/openhab/openhab-addons/pull/19959) |  Fix `NullPointerException` for POI mode |
+| | | | |
+| **avmfritz** | *Bug Fixes* | [20071](https://github.com/openhab/openhab-addons/pull/20071) |  Fix unit for energy values while polling |
+|  |  | [20330](https://github.com/openhab/openhab-addons/pull/20330) |  Filter invalid energy values in high refresh polling |
+| | | | |
+| **bambulab** | *Enhancements* | [20234](https://github.com/openhab/openhab-addons/pull/20234) |  Add `layer-total` channel |
+|  |  | [20607](https://github.com/openhab/openhab-addons/pull/20607) |  Add support for tray type: ASA-CF |
+|  |  | [20670](https://github.com/openhab/openhab-addons/pull/20670) |  Add support for PLA-S |
+| | | | |
+| **basicprofiles** | *Enhancements* | [19753](https://github.com/openhab/openhab-addons/pull/19753) |  Add time-weighted average profile |
+|  |  | [20423](https://github.com/openhab/openhab-addons/pull/20423) |  Add `precision` parameter to Round Profile |
+|  |  | [20559](https://github.com/openhab/openhab-addons/pull/20559) |  Support DateTime in round profile |
+|  |  | [20929](https://github.com/openhab/openhab-addons/pull/20929) |  Add State Delay profile |
+| | | | |
+| **bluelink** | *Enhancements* | [19940](https://github.com/openhab/openhab-addons/pull/19940) |  Support for Hyundai/Kia/Genesis in EU/CA |
+|  |  | [20663](https://github.com/openhab/openhab-addons/pull/20663) |  Support setting AC/DC charge limits |
+|  |  | [20673](https://github.com/openhab/openhab-addons/pull/20673) |  Allow disabling force refresh |
+|  |  | [20698](https://github.com/openhab/openhab-addons/pull/20698) |  Various fixes related to refreshing data |
+| | | | |
+| **bluetooth** | *Enhancements* | [20880](https://github.com/openhab/openhab-addons/pull/20880) |  Support custom GATT specifications via a configurable folder |
+|  |  | [20882](https://github.com/openhab/openhab-addons/pull/20882) |  Fix BlueZ GATT service discovery for slow/reconnecting devices |
+|  |  | [20926](https://github.com/openhab/openhab-addons/pull/20926) |  Bump bluez-dbus-osgi to 0.3.5 |
+|  | *Bug Fixes* | [20903](https://github.com/openhab/openhab-addons/pull/20903) |  Recover BlueZ devices after object removal |
+| | | | |
+| **bluetooth.bluez** | *Bug Fixes* | [20434](https://github.com/openhab/openhab-addons/pull/20434) |  Fix exception when stopping Thing |
+| | | | |
+| **boschshc** | *Enhancements* | [19956](https://github.com/openhab/openhab-addons/pull/19956) |  Support Door/Window Contact II [+M] |
+|  |  | [19960](https://github.com/openhab/openhab-addons/pull/19960) |  Support Radiator Thermostat II (with and w/o Matter) |
+|  |  | [20139](https://github.com/openhab/openhab-addons/pull/20139) |  Support TemperatureOffset service for thermostats |
+| | | | |
+| **broadlink** | *Bug Fixes* | [20643](https://github.com/openhab/openhab-addons/pull/20643) |  Fix RM4 Pro RF frequency learning logic |
+| | | | |
+| **chatgpt** | *Enhancements* | [20408](https://github.com/openhab/openhab-addons/pull/20408) |  Add configurable request timeout |
+| | | | |
+| **coronastats** | *Enhancements* | [20129](https://github.com/openhab/openhab-addons/pull/20129) |  Remove binding |
+| | | | |
+| **dahuadoor** | *Enhancements* | [20508](https://github.com/openhab/openhab-addons/pull/20508) |  Add DHIP UDP multicast auto-discovery service |
+|  |  | [20513](https://github.com/openhab/openhab-addons/pull/20513) |  Add HTTPS support |
+|  |  | [20566](https://github.com/openhab/openhab-addons/pull/20566) |  Intercom: Add WebRTC sidecar foundation and wiring |
+|  |  | [20567](https://github.com/openhab/openhab-addons/pull/20567) |  Intercom: Add SIP baseline and call-state channels |
+|  |  | [20568](https://github.com/openhab/openhab-addons/pull/20568) |  Intercom: Add SIP call-control servlet delegation |
+|  |  | [20569](https://github.com/openhab/openhab-addons/pull/20569) |  Intercom: Add SIP SDP parser package and tests |
+|  |  | [20570](https://github.com/openhab/openhab-addons/pull/20570) |  Intercom: Final SIP relay lifecycle wiring |
+|  |  | [20628](https://github.com/openhab/openhab-addons/pull/20628) |  Use DHIP invite for SIP button mapping |
+|  |  | [20681](https://github.com/openhab/openhab-addons/pull/20681) |  Multi-client SIP handling and WebRTC session routing |
+|  |  | [20692](https://github.com/openhab/openhab-addons/pull/20692) |  Restore snapshots and enforce retention |
+|  |  | [20759](https://github.com/openhab/openhab-addons/pull/20759) |  Extend snapshot handling and align WebRTC URL |
+| | | | |
+| **daikin** | *Bug Fixes* | [20957](https://github.com/openhab/openhab-addons/pull/20957) |  Implement code improvements |
+| | | | |
+| **danfossairunit** | *Bug Fixes* | [20533](https://github.com/openhab/openhab-addons/pull/20533) |  Fix TCP read handling and improve value parsing precision |
+| | | | |
+| **deconz** | *Bug Fixes* | [20963](https://github.com/openhab/openhab-addons/pull/20963) |  Calculate the correct channel value for soil moisture |
+| | | | |
+| **dirigera** | *Enhancements* | [20123](https://github.com/openhab/openhab-addons/pull/20123) |  Support IKEA devices based on Matter standard |
+|  |  | [20484](https://github.com/openhab/openhab-addons/pull/20484) |  Add matter plugs  |
+|  |  | [20691](https://github.com/openhab/openhab-addons/pull/20691) |  Add device set support |
+|  | *Bug Fixes* | [20184](https://github.com/openhab/openhab-addons/pull/20184) |  Bugfix startup synchronization |
+|  |  | [20404](https://github.com/openhab/openhab-addons/pull/20404) |  Avoid permanent discovery warnings |
+|  |  | [20421](https://github.com/openhab/openhab-addons/pull/20421) |  Bugfix illuminance measurements |
+| | | | |
+| **easee** | *Enhancements* | [20176](https://github.com/openhab/openhab-addons/pull/20176) |  Add ability to retrieve total consumption per user |
+|  |  | [20891](https://github.com/openhab/openhab-addons/pull/20891) |  Fix offline detection and recovery on connection loss |
+|  | *Bug Fixes* | [20189](https://github.com/openhab/openhab-addons/pull/20189) |  Adopt allowed values for currents since easee also allows 1-5A. |
+| | | | |
+| **ecoflow** | *Bug Fixes* | [20442](https://github.com/openhab/openhab-addons/pull/20442) |  Fix `NullPointerException` in discovery service |
+| | | | |
+| **ecovacs** | *Enhancements* | [20016](https://github.com/openhab/openhab-addons/pull/20016) |  Catch more exceptions when parsing vacuum data |
+|  | *Bug Fixes* | [20017](https://github.com/openhab/openhab-addons/pull/20017) |  Fix device definition for T50 PRO OMNI |
+| | | | |
+| **ecowatt** | *Enhancements* | [20282](https://github.com/openhab/openhab-addons/pull/20282) |  Handle Http error 500 more gracefully. |
+| | | | |
+| **electroluxappliance** | *Bug Fixes* | [20452](https://github.com/openhab/openhab-addons/pull/20452) |  Fix sendCommand() rejecting HTTP 202 Accepted responses |
+|  |  | [20453](https://github.com/openhab/openhab-addons/pull/20453) |  Fix commands reverting immediately due to premature state refresh |
+|  |  | [21055](https://github.com/openhab/openhab-addons/pull/21055) |  Fix bridge going offline after restart |
+| | | | |
+| **energidataservice** | *Enhancements* | [19553](https://github.com/openhab/openhab-addons/pull/19553) |  Add support for hourly spot prices as calculated average |
+|  |  | [19917](https://github.com/openhab/openhab-addons/pull/19917) |  Add semantic tags for prices |
+|  | *Bug Fixes* | [20899](https://github.com/openhab/openhab-addons/pull/20899) |  Consider `Retry-After` header |
+| | | | |
+| **enocean** | *Enhancements* | [19614](https://github.com/openhab/openhab-addons/pull/19614) |  Add proper constraint for serial port `path` parameter |
+|  |  | [20218](https://github.com/openhab/openhab-addons/pull/20218) |  Add generic state machine infrastructure |
+|  |  | [20219](https://github.com/openhab/openhab-addons/pull/20219) |  Add FSB14 blind control with state machine |
+|  |  | [20230](https://github.com/openhab/openhab-addons/pull/20230) |  Add explicit senderId support for RS485 actuators |
+|  |  | [20235](https://github.com/openhab/openhab-addons/pull/20235) |  Add injector pattern to emulate sensors for Eltako bus actuators |
+|  | *Bug Fixes* | [20024](https://github.com/openhab/openhab-addons/pull/20024) |  Fix SenderIdOffset issue during teach-in |
+|  |  | [20449](https://github.com/openhab/openhab-addons/pull/20449) |  Refactor transceiver receiver |
+|  |  | [20791](https://github.com/openhab/openhab-addons/pull/20791) |  Restore datagram injector outbound telegrams |
+| | | | |
+| **entsoe** | *Bug Fixes* | [19867](https://github.com/openhab/openhab-addons/pull/19867) |  Fix XML error handling |
+| | | | |
+| **epsonprojector** | *Enhancements* | [20474](https://github.com/openhab/openhab-addons/pull/20474) |  Update powerstate when Thing is offline |
+|  |  | [20852](https://github.com/openhab/openhab-addons/pull/20852) |  Add password authentication |
+| | | | |
+| **evcc** | *Enhancements* | [19822](https://github.com/openhab/openhab-addons/pull/19822) |  Add plan thing, make repeating plans and one-time vehicle plans configurable |
+|  |  | [20008](https://github.com/openhab/openhab-addons/pull/20008) |  Add forecast thing for storing forecast data from evcc |
+|  |  | [20309](https://github.com/openhab/openhab-addons/pull/20309) |  Battery values are not shown anymore |
+|  |  | [20406](https://github.com/openhab/openhab-addons/pull/20406) |  Migrate vehicle Thing property |
+|  | *Bug Fixes* | [20500](https://github.com/openhab/openhab-addons/pull/20500) |  Fix `ClassCastException` when battery is null |
+| | | | |
+| **evohome** | *Bug Fixes* | [20298](https://github.com/openhab/openhab-addons/pull/20298) |  Fix deprecated Honeywell URL |
+| | | | |
+| **fineoffsetweatherstation** | *Enhancements* | [20483](https://github.com/openhab/openhab-addons/pull/20483) |  Add PM1, PM4 measurements and battery level for WH46 |
+|  |  | [20795](https://github.com/openhab/openhab-addons/pull/20795) |  Add support for WS85 sensor |
+|  |  | [20915](https://github.com/openhab/openhab-addons/pull/20915) |  Add support for new sensors |
+|  |  | [20916](https://github.com/openhab/openhab-addons/pull/20916) |  Add Ecowitt HTTP API support |
+|  |  | [20928](https://github.com/openhab/openhab-addons/pull/20928) |  Add 10-min avg wind direction and 24h rainfall |
+|  |  | [20941](https://github.com/openhab/openhab-addons/pull/20941) |  Add WN38 black globe sensor and fix lightning distance in miles |
+|  | *Bug Fixes* | [20942](https://github.com/openhab/openhab-addons/pull/20942) |  Fix dynamically created channels disappearing |
+|  |  | [21000](https://github.com/openhab/openhab-addons/pull/21000) |  Fix false low battery for voltage sensors on HTTP API |
+| | | | |
+| **freeboxos** | *Bug Fixes* | [20280](https://github.com/openhab/openhab-addons/pull/20280) |  Review WebSocketManager to avoid IllegalStateException |
+|  |  | [20611](https://github.com/openhab/openhab-addons/pull/20611) |  Mark unknown freeplug mac as OFFLINE |
+| | | | |
+| **fronius** | *Enhancements* | [19994](https://github.com/openhab/openhab-addons/pull/19994) |  Improve logging in FroniusSymoInverterHandler |
+|  |  | [20378](https://github.com/openhab/openhab-addons/pull/20378) |  Replace global request lock with per‑bridge locking and non‑blocking polling |
+|  |  | [20650](https://github.com/openhab/openhab-addons/pull/20650) |  Add `battery` Thing type |
+| | | | |
+| **froniuswattpilot** | *Enhancements* | [20103](https://github.com/openhab/openhab-addons/pull/20103) |  Upgrade wattpilot4j to 2.3.0 & OSGi-ify it |
+|  |  | [20609](https://github.com/openhab/openhab-addons/pull/20609) |  Add channel to control authorization state |
+|  | *Bug Fixes* | [20711](https://github.com/openhab/openhab-addons/pull/20711) |  Fix disposal and increase thread-safety of reconnectJob scheduling |
+| | | | |
+| **gardena** | *Bug Fixes* | [21058](https://github.com/openhab/openhab-addons/pull/21058) |  Fix reconnection logic |
+| | | | |
+| **gemini** | *Enhancements* | [21048](https://github.com/openhab/openhab-addons/pull/21048) |  GeminiHLIService: Provide user-friendly, localized error messages |
+| | | | |
+| **googletts** | *Bug Fixes* | [20701](https://github.com/openhab/openhab-addons/pull/20701) |  Fix `NullPointerException` when API returns error response |
+| | | | |
+| **govee** | *Bug Fixes* | [20984](https://github.com/openhab/openhab-addons/pull/20984) |  Fix `NullPointerException` in discovery for non-scan and malformed packets |
+| | | | |
+| **gpstracker** | *Enhancements* | [20804](https://github.com/openhab/openhab-addons/pull/20804) |  Improve Owntracks Android ≥ 2.5.x support |
+| | | | |
+| **gridbox** | *Enhancements* | [19808](https://github.com/openhab/openhab-addons/pull/19808) |  Enable authentication with E.ON API client #19772  |
+| | | | |
+| **groheondus** | *Enhancements* | [20615](https://github.com/openhab/openhab-addons/pull/20615) |  Add Sense Guard pause duration channel |
+| | | | |
+| **groovyscripting** | *Enhancements* | [20143](https://github.com/openhab/openhab-addons/pull/20143) |  Upgrade Groovy to 4.0.30 |
+|  |  | [20495](https://github.com/openhab/openhab-addons/pull/20495) |  Upgrade Groovy to 4.0.31 |
+|  | *Bug Fixes* | [19587](https://github.com/openhab/openhab-addons/pull/19587) |  For enum values do `import static` |
+| | | | |
+| **hdpowerview** | *Enhancements* | [20630](https://github.com/openhab/openhab-addons/pull/20630) |  Update shade database |
+| | | | |
+| **heliosventilation** | *Bug Fixes* | [20475](https://github.com/openhab/openhab-addons/pull/20475) |  Correct channel id typo for `adjustInveral` |
+| | | | |
+| **heos** | *Bug Fixes* | [20025](https://github.com/openhab/openhab-addons/pull/20025) |  Fix decoding of favorite names |
+|  |  | [20514](https://github.com/openhab/openhab-addons/pull/20514) |  Fix `RuntimeException` during initialization |
+| | | | |
+| **homeassistant** | *Enhancements* | [20225](https://github.com/openhab/openhab-addons/pull/20225) |  Support device-level configuration |
+| | | | |
+| **homeconnect** | *Enhancements* | [20733](https://github.com/openhab/openhab-addons/pull/20733) |  Add cleaning robot support |
+|  | *Bug Fixes* | [20993](https://github.com/openhab/openhab-addons/pull/20993) |  Fix bridge access after handler disposal |
+| | | | |
+| **homeconnectdirect** | *Bug Fixes* | [21056](https://github.com/openhab/openhab-addons/pull/21056) |  Fix `selected-program` channel shows program keys |
+| | | | |
+| **homekit** | *Bug Fixes* | [20796](https://github.com/openhab/openhab-addons/pull/20796) |  Improve stability against `NullPointerException` |
+|  |  | [20801](https://github.com/openhab/openhab-addons/pull/20801) |  Fix representation property. Fix config auto-update |
+| | | | |
+| **homekit.binding** | *Enhancements* | [20035](https://github.com/openhab/openhab-addons/pull/20035) |  Add camera snapshot channel |
+|  |  | [20212](https://github.com/openhab/openhab-addons/pull/20212) |  Increase maximum permitted HTTP content length |
+|  | *Bug Fixes* | [19965](https://github.com/openhab/openhab-addons/pull/19965) |  Support bridges with hardware embedded accessory things |
+|  |  | [20004](https://github.com/openhab/openhab-addons/pull/20004) |  Improve thread synchronization |
+|  |  | [20034](https://github.com/openhab/openhab-addons/pull/20034) |  Fix UoM for state updates |
+|  |  | [20052](https://github.com/openhab/openhab-addons/pull/20052) |  Fix HTTP Host Header |
+|  |  | [20083](https://github.com/openhab/openhab-addons/pull/20083) |  Support accessory Things that have children |
+|  |  | [20106](https://github.com/openhab/openhab-addons/pull/20106) |  Improve I/O streaming |
+|  |  | [20183](https://github.com/openhab/openhab-addons/pull/20183) |  Suppress discovery of accessories with 'null' ip address |
+|  |  | [20245](https://github.com/openhab/openhab-addons/pull/20245) |  Clean handler state if configuration changes |
+| | | | |
+| **homekit.io** | *Enhancements* | [20213](https://github.com/openhab/openhab-addons/pull/20213) |  Add AirPurifier accessory |
+| | | | |
+| **homematic** | *Bug Fixes* | [19932](https://github.com/openhab/openhab-addons/pull/19932) |  Properly consider special values in DP value validation |
+|  |  | [19975](https://github.com/openhab/openhab-addons/pull/19975) |  Convert to use AbstractStorageProvider |
+|  |  | [20658](https://github.com/openhab/openhab-addons/pull/20658) |  Set status description if software update pending |
+|  |  | [20790](https://github.com/openhab/openhab-addons/pull/20790) |  Fix deadlock on stopping discovery |
+|  |  | [20850](https://github.com/openhab/openhab-addons/pull/20850) |  Fix gateway deadlock on reconnect when handling newDevices |
+| | | | |
+| **homewizard** | *Enhancements* | [19967](https://github.com/openhab/openhab-addons/pull/19967) |  Add support for the system API |
+| | | | |
+| **hue** | *Enhancements* | [19838](https://github.com/openhab/openhab-addons/pull/19838) |  Support new bridge v3 features |
+|  |  | [20380](https://github.com/openhab/openhab-addons/pull/20380) |  Support API  v2 motion and light sensor groups |
+|  |  | [20400](https://github.com/openhab/openhab-addons/pull/20400) |  Fix bridge certificate handling |
+|  |  | [20456](https://github.com/openhab/openhab-addons/pull/20456) |  Support Zigbee Green Power connectivity state |
+|  |  | [20459](https://github.com/openhab/openhab-addons/pull/20459) |  Add support for button `long_press` events |
+|  |  | [20498](https://github.com/openhab/openhab-addons/pull/20498) |  Support software updating |
+|  |  | [20520](https://github.com/openhab/openhab-addons/pull/20520) |  Add support for service groups |
+|  | *Bug Fixes* | [20439](https://github.com/openhab/openhab-addons/pull/20439) |  Remove TTL from discovery results |
+| | | | |
+| **hueemulation** | *Enhancements* | [19922](https://github.com/openhab/openhab-addons/pull/19922) |  Add support for semantic model |
+|  |  | [19948](https://github.com/openhab/openhab-addons/pull/19948) |  Upgrade JUPnP to 3.0.4 |
+|  |  | [20930](https://github.com/openhab/openhab-addons/pull/20930) |  Map semantic equipment tags to archetypes |
+|  | *Bug Fixes* | [20917](https://github.com/openhab/openhab-addons/pull/20917) |  Preserve brightness precision for low dimming levels |
+| | | | |
+| **huesync** | *Bug Fixes* | [20512](https://github.com/openhab/openhab-addons/pull/20512) |  Scheduled runnable ended with an exception |
+| | | | |
+| **iaqualink** | *Enhancements* | [17671](https://github.com/openhab/openhab-addons/pull/17671) |  Add Support for AWS MQTT based IAqualink devices, such as Zodiac Hydroxinator |
+|  | *Bug Fixes* | [20638](https://github.com/openhab/openhab-addons/pull/20638) |  Fix updates to Filter_Pump/Production |
+| | | | |
+| **icalendar** | *Enhancements* | [20150](https://github.com/openhab/openhab-addons/pull/20150) |  Add location channels to read the location field of events |
+| | | | |
+| **icloud** | *Enhancements* | [20672](https://github.com/openhab/openhab-addons/pull/20672) |  Implement iMessage/SMS-based 2FA verification codes |
+| | | | |
+| **influx** | *Enhancements* | [20724](https://github.com/openhab/openhab-addons/pull/20724) |  Upgrade dependencies |
+| | | | |
+| **influxdb** | *Enhancements* | [20654](https://github.com/openhab/openhab-addons/pull/20654) |  Move keep() after ordering/pagination for ~1000x query performance improvement |
+|  | *Bug Fixes* | [20885](https://github.com/openhab/openhab-addons/pull/20885) |  Fix InfluxDB 2 selectors and pagination on multi-series measurements |
+| | | | |
+| **intesis** | *Bug Fixes* | [20401](https://github.com/openhab/openhab-addons/pull/20401) |  Correctly handles empty enum message |
+|  |  | [20471](https://github.com/openhab/openhab-addons/pull/20471) |  Fix type collision |
+| | | | |
+| **ipobserver** | *Enhancements* | [20734](https://github.com/openhab/openhab-addons/pull/20734) |  Filter out bad sensor values from low battery or corrupt RF packets. |
+| | | | |
+| **ipp** | *Bug Fixes* | [19915](https://github.com/openhab/openhab-addons/pull/19915) |  Prevent `NullPointerException` if printer UUID is missing |
+| | | | |
+| **jablotron** | *Bug Fixes* | [20256](https://github.com/openhab/openhab-addons/pull/20256) |  fix parsing blank event date |
+| | | | |
+| **jdbc** | *Enhancements* | [19925](https://github.com/openhab/openhab-addons/pull/19925) |  Upgrade MySQL Connector/J to 9.5.0 |
+|  |  | [20722](https://github.com/openhab/openhab-addons/pull/20722) |  Upgrade dependencies |
+| | | | |
+| **jellyfin** | *Enhancements* | [18628](https://github.com/openhab/openhab-addons/pull/18628) |  Add support for server versions > 10.8 |
+| | | | |
+| **jpa** | *Bug Fixes* | [19995](https://github.com/openhab/openhab-addons/pull/19995) |  Fix querying of DimmerItems |
+|  |  | [20645](https://github.com/openhab/openhab-addons/pull/20645) |  Don't rollback failed transactions |
+| | | | |
+| **jrubyscripting** | *Enhancements* | [20951](https://github.com/openhab/openhab-addons/pull/20951) |  Upgrade to JRuby 10.0.6.0 |
+|  | *Bug Fixes* | [20227](https://github.com/openhab/openhab-addons/pull/20227) |  Fix karaf console command newline |
+| | | | |
+| **jsscripting** | *Enhancements* | [20440](https://github.com/openhab/openhab-addons/pull/20440) |  Implement debugger support |
+|  |  | [20908](https://github.com/openhab/openhab-addons/pull/20908) |  Upgrade to openhab-js 5.18.2 |
+|  | *Bug Fixes* | [20435](https://github.com/openhab/openhab-addons/pull/20435) |  Fix incorrect line numbers in JS stacktrace due to code injection |
+|  |  | [20853](https://github.com/openhab/openhab-addons/pull/20853) |  Prevent deadlock in ThreadsafeSimpleRuleDelegate |
+|  |  | [21042](https://github.com/openhab/openhab-addons/pull/21042) |  Await activation of OSGiScriptExtensionProvider before registering ScriptEngineFactory |
+| | | | |
+| **kaleidescape** | *Enhancements* | [20485](https://github.com/openhab/openhab-addons/pull/20485) |  Update readiness_state when Thing is offline |
+|  |  | [20789](https://github.com/openhab/openhab-addons/pull/20789) |  Implement search channel |
+|  | *Bug Fixes* | [20809](https://github.com/openhab/openhab-addons/pull/20809) |  Fix EOTF mapping |
+| | | | |
+| **knx** | *Enhancements* | [20332](https://github.com/openhab/openhab-addons/pull/20332) |  Show raw ASDU as hex string |
+|  |  | [20718](https://github.com/openhab/openhab-addons/pull/20718) |  Upgrade to Calimero 3.0-M2 |
+|  |  | [20740](https://github.com/openhab/openhab-addons/pull/20740) |  Allow disabling device polling |
+| | | | |
+| **kostalinverter** | *Enhancements* | [20466](https://github.com/openhab/openhab-addons/pull/20466) |  Fix autoreconnect after network outage |
+| | | | |
+| **lgthinq** | *Bug Fixes* | [21021](https://github.com/openhab/openhab-addons/pull/21021) |  Enforce uppercase `manualCountry` being send |
+| | | | |
+| **lgwebos** | *Bug Fixes* | [20925](https://github.com/openhab/openhab-addons/pull/20925) |  Fix thing status description |
+| | | | |
+| **linkplay** | *Bug Fixes* | [20838](https://github.com/openhab/openhab-addons/pull/20838) |  Set correct thing status on UPNP sub changes |
+|  |  | [21025](https://github.com/openhab/openhab-addons/pull/21025) |  Stability fixes |
+| | | | |
+| **lutron** | *Bug Fixes* | [19886](https://github.com/openhab/openhab-addons/pull/19886) |  Fix infinite loop in switch status update |
+| | | | |
+| **mapdb** | *Enhancements* | [20153](https://github.com/openhab/openhab-addons/pull/20153) |  Improve shutdown handling and add tests |
+| | | | |
+| **matter** | *Enhancements* | [19386](https://github.com/openhab/openhab-addons/pull/19386) |  Add support for door lock bolting (EU style locks) |
+|  |  | [19896](https://github.com/openhab/openhab-addons/pull/19896) |  Add `pushAsActive` parameter for the OTBR pushDataset action |
+|  |  | [19897](https://github.com/openhab/openhab-addons/pull/19897) |  Add Smoke, CO and CO2 client device support |
+|  |  | [20009](https://github.com/openhab/openhab-addons/pull/20009) |  Implement all concentration measurement clusters |
+|  |  | [20070](https://github.com/openhab/openhab-addons/pull/20070) |  matter.js V0.16, Matter 1.4.2, OTA Update support |
+|  |  | [20257](https://github.com/openhab/openhab-addons/pull/20257) |  Remove most polling |
+|  |  | [20816](https://github.com/openhab/openhab-addons/pull/20816) |  matter.js 0.17 and various fixes |
+|  |  | [20996](https://github.com/openhab/openhab-addons/pull/20996) |  Upgrade matter.js to 0.17.3 |
+|  | *Bug Fixes* | [20096](https://github.com/openhab/openhab-addons/pull/20096) |  Map JS undefined to Java Null |
+|  |  | [20229](https://github.com/openhab/openhab-addons/pull/20229) |  Add missing Diagnostic Clusters |
+|  |  | [20291](https://github.com/openhab/openhab-addons/pull/20291) |  Fix roller shutter percentage conversion |
+|  |  | [20382](https://github.com/openhab/openhab-addons/pull/20382) |  Fixes various OTA updates bugs |
+|  |  | [20384](https://github.com/openhab/openhab-addons/pull/20384) |  Report correct Illuminance Measurement Value |
+|  |  | [20604](https://github.com/openhab/openhab-addons/pull/20604) |  Deduplicate request data calls |
+|  |  | [20788](https://github.com/openhab/openhab-addons/pull/20788) |  Map contact sensor channels correctly |
+|  |  | [20901](https://github.com/openhab/openhab-addons/pull/20901) |  Handle matter.js 0.17 file locking |
+|  |  | [20904](https://github.com/openhab/openhab-addons/pull/20904) |  Fix very slow things initialization (Thread devices) |
+|  |  | [20905](https://github.com/openhab/openhab-addons/pull/20905) |  Fix Thread device commissioning regressions (matter.js 0.17) |
+|  |  | [20907](https://github.com/openhab/openhab-addons/pull/20907) |  Fix zombie matter.js Node process on restart |
+| | | | |
+| **mcp** | *Enhancements* | [20824](https://github.com/openhab/openhab-addons/pull/20824) |  New features and Improvements |
+|  |  | [20949](https://github.com/openhab/openhab-addons/pull/20949) |  Support additional content types for api calls |
+| | | | |
+| **melcloud** | *Enhancements* | [18850](https://github.com/openhab/openhab-addons/pull/18850) |  More data from the cloud |
+| | | | |
+| **mercedesme** | *Enhancements* | [20555](https://github.com/openhab/openhab-addons/pull/20555) |  Add new charge status options for newer vehicles |
+|  | *Bug Fixes* | [20249](https://github.com/openhab/openhab-addons/pull/20249) |  Door lock status bugfix |
+|  |  | [20468](https://github.com/openhab/openhab-addons/pull/20468) |  Adjust logging |
+| | | | |
+| **meross** | *Bug Fixes* | [20939](https://github.com/openhab/openhab-addons/pull/20939) |  Fix mqtt cloud connection fallback |
+| | | | |
+| **meteofrance** | *Bug Fixes* | [20263](https://github.com/openhab/openhab-addons/pull/20263) |  Avoid false assumption that rain forecast is provided |
+| | | | |
+| **mideaac** | *Enhancements* | [20665](https://github.com/openhab/openhab-addons/pull/20665) |  Add Midea Dehumidifier to Midea AC binding |
+|  | *Bug Fixes* | [20065](https://github.com/openhab/openhab-addons/pull/20065) |  Add Fan Speed Option for Version 3 |
+| | | | |
+| **miio** | *Enhancements* | [20775](https://github.com/openhab/openhab-addons/pull/20775) |  QR, Captcha, 2FA cloud login method enhancements. |
+|  | *Bug Fixes* | [20776](https://github.com/openhab/openhab-addons/pull/20776) |  fixing lint issues in on readme |
+| | | | |
+| **mikrotik** | *Enhancements* | [20507](https://github.com/openhab/openhab-addons/pull/20507) |  Add PoE support |
+|  |  | [20661](https://github.com/openhab/openhab-addons/pull/20661) |  More interface support and ability to disable interfaces. |
+| | | | |
+| **misc** | *Enhancements* | [19818](https://github.com/openhab/openhab-addons/pull/19818) | Upgrade Karaf to 4.4.9 |
+|  |  | [20174](https://github.com/openhab/openhab-addons/pull/20174) | Add semantic tags for prices |
+|  |  | [20200](https://github.com/openhab/openhab-addons/pull/20200) | getItemInfo enhancement |
+|  |  | [20294](https://github.com/openhab/openhab-addons/pull/20294) | Add `mac-address` context for configuration parameters |
+|  |  | [20323](https://github.com/openhab/openhab-addons/pull/20323) | Change deprecated `required` element to attribute |
+|  | *Bug Fixes* | [20075](https://github.com/openhab/openhab-addons/pull/20075) | [hueemulation Fix group creation/deletion |
+|  |  | [20217](https://github.com/openhab/openhab-addons/pull/20217) | Allow sub-bindings to be found in UI Add-on Store |
+|  |  | [20554](https://github.com/openhab/openhab-addons/pull/20554) | Prevent duplicate event listeners |
+| | | | |
+| **modbus.lambda** | *Enhancements* | [19835](https://github.com/openhab/openhab-addons/pull/19835) |  Add handling DWord-Swapping for VdaE and VdAQ |
+|  |  | [20596](https://github.com/openhab/openhab-addons/pull/20596) |  Fix unit of volumetric flows in heatpump part |
+|  | *Bug Fixes* | [19901](https://github.com/openhab/openhab-addons/pull/19901) |  Fix inconsistencies in three channel id's |
+|  |  | [19928](https://github.com/openhab/openhab-addons/pull/19928) |  Prevent overwriting modbus binding details |
+| | | | |
+| **modbus.stiebeleltron** | *Bug Fixes* | [19951](https://github.com/openhab/openhab-addons/pull/19951) |  Fix ability to change hotwater temperatue setpoints |
+| | | | |
+| **modbus.sungrow** | *Enhancements* | [18364](https://github.com/openhab/openhab-addons/pull/18364) |  Add support for more registers |
+| | | | |
+| **mongodb** | *Enhancements* | [20725](https://github.com/openhab/openhab-addons/pull/20725) |  Upgrade dependencies |
+| | | | |
+| **mspa** | *Enhancements* | [20629](https://github.com/openhab/openhab-addons/pull/20629) |  Improve token error handling |
+| | | | |
+| **mybmw** | *Enhancements* | [20371](https://github.com/openhab/openhab-addons/pull/20371) |  Remove binding |
+| | | | |
+| **mynice** | *Bug Fixes* | [20205](https://github.com/openhab/openhab-addons/pull/20205) |  Enable legacy TLS protocols |
+| | | | |
+| **myuplink** | *Bug Fixes* | [19906](https://github.com/openhab/openhab-addons/pull/19906) |  Fix support for decimal commands |
+| | | | |
+| **netatmo** | *Enhancements* | [20286](https://github.com/openhab/openhab-addons/pull/20286) |  Avoid sending refresh requests twice |
+|  |  | [20287](https://github.com/openhab/openhab-addons/pull/20287) |  Use cache for event update requests |
+|  |  | [20296](https://github.com/openhab/openhab-addons/pull/20296) |  Potential redundancies in Capability tree |
+|  |  | [20315](https://github.com/openhab/openhab-addons/pull/20315) |  Simplify time zone handling for Home/Weather Station |
+|  | *Bug Fixes* | [18029](https://github.com/openhab/openhab-addons/pull/18029) |  Enforce API reconnect delay |
+|  |  | [20254](https://github.com/openhab/openhab-addons/pull/20254) |  Solving IAE in CameraCapability |
+|  |  | [20314](https://github.com/openhab/openhab-addons/pull/20314) |  Avoid rushing server APIs |
+| | | | |
+| **nuvo** | *Bug Fixes* | [21049](https://github.com/openhab/openhab-addons/pull/21049) |  Fix encoding of accented characters |
+| | | | |
+| **opengarage** | *Enhancements* | [20980](https://github.com/openhab/openhab-addons/pull/20980) |  Move to jetty httpclient and other small improvements |
+| | | | |
+| **openhabcloud** | *Enhancements* | [20238](https://github.com/openhab/openhab-addons/pull/20238) |  Handle WebSocket connections to server |
+|  |  | [20486](https://github.com/openhab/openhab-addons/pull/20486) |  Add webhook service |
+|  |  | [20748](https://github.com/openhab/openhab-addons/pull/20748) |  Provide core WebhookService |
+|  | *Bug Fixes* | [20247](https://github.com/openhab/openhab-addons/pull/20247) |  Fix bugs and add logging related to notification actions |
+| | | | |
+| **openweathermap** | *Enhancements* | [20180](https://github.com/openhab/openhab-addons/pull/20180) |  Add unit hints for pollution channels |
+|  |  | [20794](https://github.com/openhab/openhab-addons/pull/20794) |  Add TimeSeries support for Air Pollution forecast data |
+|  |  | [20799](https://github.com/openhab/openhab-addons/pull/20799) |  Add UV-Index to hourly forecast with TimeSeries |
+| | | | |
+| **oppo** | *Enhancements* | [20488](https://github.com/openhab/openhab-addons/pull/20488) |  Set playback status channels to UNDEF when Thing is off or offline |
+| | | | |
+| **panasonicbdp** | *Enhancements* | [20489](https://github.com/openhab/openhab-addons/pull/20489) |  Update player-status when Thing is offline |
+| | | | |
+| **paradoxalarm** | *Enhancements* | [20679](https://github.com/openhab/openhab-addons/pull/20679) |  Add panel system trouble channels |
+|  |  | [20744](https://github.com/openhab/openhab-addons/pull/20744) |  Add SYNC_TIME command to sync panel clock on demand |
+|  | *Bug Fixes* | [20678](https://github.com/openhab/openhab-addons/pull/20678) |  Fix binding not polling data correctly after restart |
+|  |  | [20934](https://github.com/openhab/openhab-addons/pull/20934) |  Fix channel-type UID collision across thing types |
+| | | | |
+| **pihole** | *Bug Fixes* | [20394](https://github.com/openhab/openhab-addons/pull/20394) |  Discrepencies between dashboard and channels |
+| | | | |
+| **pipertts** | *Enhancements* | [20201](https://github.com/openhab/openhab-addons/pull/20201) |  Add quality to UID/label & Code improvements |
+|  |  | [20292](https://github.com/openhab/openhab-addons/pull/20292) |  Upgrade to Piper 1.4.1 & Download from JFrog |
+|  | *Bug Fixes* | [20362](https://github.com/openhab/openhab-addons/pull/20362) |  Fix dependency unpack on Windows |
+| | | | |
+| **powermax** | *Bug Fixes* | [20708](https://github.com/openhab/openhab-addons/pull/20708) |  Improve scheduled job handling |
+| | | | |
+| **pythonscripting** | *Enhancements* | [20289](https://github.com/openhab/openhab-addons/pull/20289) |  Simplify configuration and update helper lib to version 1.0.18 |
+|  |  | [20443](https://github.com/openhab/openhab-addons/pull/20443) |  Implement debugger support |
+| | | | |
+| **radiothermostat** | *Enhancements* | [20207](https://github.com/openhab/openhab-addons/pull/20207) |  Implement remote temperature deadband |
+|  | *Bug Fixes* | [20134](https://github.com/openhab/openhab-addons/pull/20134) |  Fix thermostat schedule error handling |
+| | | | |
+| **renault** | *Enhancements* | [20773](https://github.com/openhab/openhab-addons/pull/20773) |  Several improvements related to updating channels/documentation |
+|  | *Bug Fixes* | [20573](https://github.com/openhab/openhab-addons/pull/20573) |  Fix hvac start data format bug |
+|  |  | [20769](https://github.com/openhab/openhab-addons/pull/20769) |  Consolidate EU Gigya API key into shared constant |
+| | | | |
+| **ring** | *Enhancements* | [20152](https://github.com/openhab/openhab-addons/pull/20152) |  Add support for snapshots from camera devices |
+|  |  | [20226](https://github.com/openhab/openhab-addons/pull/20226) |  Add status and control of light and siren functionality for supported devices |
+|  |  | [20352](https://github.com/openhab/openhab-addons/pull/20352) |  Add extended description of events |
+|  |  | [20521](https://github.com/openhab/openhab-addons/pull/20521) |  Add 'open door' functionaility of the Ring Intercom |
+|  |  | [20539](https://github.com/openhab/openhab-addons/pull/20539) |  Add support for toggling 'Motion Detection' to supported stickup cams and doorbells |
+|  |  | [20572](https://github.com/openhab/openhab-addons/pull/20572) |  Detect dual batteries and report status correctly |
+|  | *Bug Fixes* | [20166](https://github.com/openhab/openhab-addons/pull/20166) |  Fix download of videos |
+|  |  | [20167](https://github.com/openhab/openhab-addons/pull/20167) |  Fix rediscovery of objects |
+|  |  | [20285](https://github.com/openhab/openhab-addons/pull/20285) |  Fix ShutdownNow() invoked on a shared thread pool 'ring' |
+|  |  | [20797](https://github.com/openhab/openhab-addons/pull/20797) |  Fix intercom battery level |
+|  |  | [20943](https://github.com/openhab/openhab-addons/pull/20943) |  Fix multiple stability issues |
+| | | | |
+| **roborock** | *Enhancements* | [19916](https://github.com/openhab/openhab-addons/pull/19916) |  Add available routines as options on the actions#routine channel |
+|  |  | [20284](https://github.com/openhab/openhab-addons/pull/20284) |  Add Roborock map rendering support |
+|  |  | [20731](https://github.com/openhab/openhab-addons/pull/20731) |  Add local protocol support and refresh controls |
+|  |  | [20847](https://github.com/openhab/openhab-addons/pull/20847) |  Add support for Roborock Q7 vacuums |
+|  |  | [20895](https://github.com/openhab/openhab-addons/pull/20895) |  Add basic support for the Roborock Q10 vacs |
+|  | *Bug Fixes* | [19831](https://github.com/openhab/openhab-addons/pull/19831) |  Fix update after disposal |
+|  |  | [20013](https://github.com/openhab/openhab-addons/pull/20013) |  Fix login for accounts not yet upgraded to new authentication protocol |
+|  |  | [20022](https://github.com/openhab/openhab-addons/pull/20022) |  Fix warning about invalid channel `fw-features` |
+|  |  | [20023](https://github.com/openhab/openhab-addons/pull/20023) |  Fix `NullPointerException` |
+|  |  | [20028](https://github.com/openhab/openhab-addons/pull/20028) |  Fix rediscovery of existing `vacuum` Things |
+|  |  | [20046](https://github.com/openhab/openhab-addons/pull/20046) |  Fix Room mapping channel |
+|  |  | [20111](https://github.com/openhab/openhab-addons/pull/20111) |  Fix status#clean-area channel |
+|  |  | [20192](https://github.com/openhab/openhab-addons/pull/20192) |  Fix `NumberFormatException` when handling REFRESH  |
+|  |  | [20457](https://github.com/openhab/openhab-addons/pull/20457) |  Fix `JsonSyntaxException` |
+|  |  | [20599](https://github.com/openhab/openhab-addons/pull/20599) |  Avoid exception during discovery |
+|  |  | [20920](https://github.com/openhab/openhab-addons/pull/20920) |  Fixes for Q7/Q10 robots |
+| | | | |
+| **roku** | *Enhancements* | [20090](https://github.com/openhab/openhab-addons/pull/20090) |  Refactor discovery to use UPnP |
+|  |  | [20110](https://github.com/openhab/openhab-addons/pull/20110) |  Improve refresh job timing |
+|  |  | [20490](https://github.com/openhab/openhab-addons/pull/20490) |  Update powerState when TV is offline |
+|  |  | [20561](https://github.com/openhab/openhab-addons/pull/20561) |  Improve polling for TV status |
+|  | *Bug Fixes* | [20208](https://github.com/openhab/openhab-addons/pull/20208) |  Unable to connect via host name |
+| | | | |
+| **sbus** | *Enhancements* | [20693](https://github.com/openhab/openhab-addons/pull/20693) |  Add DateTime thing and allow on/off commands for color-channel |
+| | | | |
+| **sensebox** | *Enhancements* | [20188](https://github.com/openhab/openhab-addons/pull/20188) |  Add unit hints for air pollution channels |
+| | | | |
+| **senseenergy** | *Bug Fixes* | [20482](https://github.com/openhab/openhab-addons/pull/20482) |  Implement dirty on senseDevices to limit number of thing updates |
+| | | | |
+| **sensibo** | *Bug Fixes* | [20169](https://github.com/openhab/openhab-addons/pull/20169) |  Fix initialization for half-included devices |
+| | | | |
+| **sensorcommunity** | *Enhancements* | [20369](https://github.com/openhab/openhab-addons/pull/20369) |  Add radiation sensor |
+| | | | |
+| **shelly** | *Enhancements* | [20268](https://github.com/openhab/openhab-addons/pull/20268) |  WebSocket keep alive for Gen2+ devices staying always connected |
+|  |  | [20632](https://github.com/openhab/openhab-addons/pull/20632) |  Add support for Shelly Plug M Gen3 |
+|  |  | [20813](https://github.com/openhab/openhab-addons/pull/20813) |  Add support for Shelly Plug US Gen4 and Plus Plug CPM (Gen4) |
+|  |  | [20856](https://github.com/openhab/openhab-addons/pull/20856) |  Add support for Shelly Pro Dimmer 2PM (SPDM-002PE01EU) |
+|  |  | [20888](https://github.com/openhab/openhab-addons/pull/20888) |  Refactor initialization of boolean variables |
+|  |  | [20945](https://github.com/openhab/openhab-addons/pull/20945) |  Provide unit hints for UoM channels |
+|  |  | [20967](https://github.com/openhab/openhab-addons/pull/20967) |  Add support for Shelly BLU  Motion ZB, BLU H&T Display ZB, BLU For/Window ZB, BLU Remote ZB |
+|  | *Bug Fixes* | [19229](https://github.com/openhab/openhab-addons/pull/19229) |  Improve error handling for Gen1 (CoAP/CoIoT) |
+|  |  | [19894](https://github.com/openhab/openhab-addons/pull/19894) |  Fix `NullPointerException` for PM Mini updates |
+|  |  | [19969](https://github.com/openhab/openhab-addons/pull/19969) |  Refactor ShellyManagerCache cleanup |
+|  |  | [20069](https://github.com/openhab/openhab-addons/pull/20069) |  Fix Shelly2RpcSocket concurrency issues |
+|  |  | [20248](https://github.com/openhab/openhab-addons/pull/20248) |  Fix "duplicate id" in device log |
+|  |  | [20336](https://github.com/openhab/openhab-addons/pull/20336) |  Misc fixes on ApiResult handling |
+|  |  | [20347](https://github.com/openhab/openhab-addons/pull/20347) |  Fix DST issue |
+|  |  | [20396](https://github.com/openhab/openhab-addons/pull/20396) |  Improve stability through better thread safety |
+|  |  | [20409](https://github.com/openhab/openhab-addons/pull/20409) |  Fix thing lookup for inbound Gen2+ if FQDN name is used as device address |
+|  |  | [20463](https://github.com/openhab/openhab-addons/pull/20463) |  Do not create WebSocket for Gen2 battery devices |
+|  |  | [20562](https://github.com/openhab/openhab-addons/pull/20562) |  Fix state check when Gen2 battery device is online on API request |
+|  |  | [20811](https://github.com/openhab/openhab-addons/pull/20811) |  Power Meter related descriptions and units fixed |
+|  |  | [20886](https://github.com/openhab/openhab-addons/pull/20886) |  Fix BLU event reception after WiFi disconnect of gateway device |
+|  |  | [20932](https://github.com/openhab/openhab-addons/pull/20932) |  Fix stopping sensor updates when using combo sensor connected to Shelly Addon |
+|  |  | [20965](https://github.com/openhab/openhab-addons/pull/20965) |  Fix Shelly Plug S Gen 2 discovery |
+|  |  | [20995](https://github.com/openhab/openhab-addons/pull/20995) |  Fix addon sensor read errors causing spurious 0 °C spike |
+|  |  | [21031](https://github.com/openhab/openhab-addons/pull/21031) |  Add BLU packet time threshold |
+| | | | |
+| **siemensrds** | *Bug Fixes* | [20747](https://github.com/openhab/openhab-addons/pull/20747) |  Fix url escaping |
+| | | | |
+| **smhi** | *Enhancements* | [20642](https://github.com/openhab/openhab-addons/pull/20642) |  Use parameter API endpoint |
+|  | *Bug Fixes* | [20591](https://github.com/openhab/openhab-addons/pull/20591) |  Fix channel `thunderstorm_probability` scale |
+| | | | |
+| **snmp** | *Enhancements* | [20835](https://github.com/openhab/openhab-addons/pull/20835) |  Upgrade to snmp4j 3.10.0 |
+| | | | |
+| **solaredge** | *Bug Fixes* | [20216](https://github.com/openhab/openhab-addons/pull/20216) |  Fix EOFException during temporary internet connection loss (Live Data polling) |
+| | | | |
+| **solarman** | *Bug Fixes* | [20113](https://github.com/openhab/openhab-addons/pull/20113) |  Fix definition for Deye SG01HP3 |
+|  |  | [20303](https://github.com/openhab/openhab-addons/pull/20303) |  Improve writing to Solarman registers |
+| | | | |
+| **solax** | *Enhancements* | [20660](https://github.com/openhab/openhab-addons/pull/20660) |  Add missing channels for X1 Hybrid G4 inverter |
+|  | *Bug Fixes* | [20675](https://github.com/openhab/openhab-addons/pull/20675) |  Add handler integration tests and fix missing X3 Mic/Pro G2 temperature channels |
+| | | | |
+| **somfytahoma** | *Enhancements* | [20432](https://github.com/openhab/openhab-addons/pull/20432) |  Add closure channel and scaling for RS100 shutter motors |
+| | | | |
+| **sonnen** | *Enhancements* | [20337](https://github.com/openhab/openhab-addons/pull/20337) |  Enable battery discharge to grid, add channel to vary battery charge/discharge rate |
+| | | | |
+| **sonos** | *Bug Fixes* | [20815](https://github.com/openhab/openhab-addons/pull/20815) |  Remove undocumented `Contact` command support |
+| | | | |
+| **sunsynk** | *Bug Fixes* | [20431](https://github.com/openhab/openhab-addons/pull/20431) |  Token refresh method changed to account sign in |
+| | | | |
+| **synopanalyzer** | *Enhancements* | [20193](https://github.com/openhab/openhab-addons/pull/20193) |  Add IconProvider |
+| | | | |
+| **systeminfo** | *Enhancements* | [20558](https://github.com/openhab/openhab-addons/pull/20558) |  Upgrade oshi-core to 6.11.1 |
+|  | *Bug Fixes* | [20543](https://github.com/openhab/openhab-addons/pull/20543) |  Fix storage name reporting |
+|  |  | [20544](https://github.com/openhab/openhab-addons/pull/20544) |  Prevent noisy hostname-resolution logging |
+| | | | |
+| **tado** | *Enhancements* | [19766](https://github.com/openhab/openhab-addons/pull/19766) |  Add rate limit info channels |
+|  | *Bug Fixes* | [21022](https://github.com/openhab/openhab-addons/pull/21022) |  Fix `NullPointerException` causing binding to stop refreshing |
+| | | | |
+| **tapocontrol** | *Enhancements* | [19924](https://github.com/openhab/openhab-addons/pull/19924) |  Add TP-Link HS200 Kasa Smart Wi-Fi Light Switch |
+|  |  | [20320](https://github.com/openhab/openhab-addons/pull/20320) |  Recover automatically from expired KlapProtocol session |
+| | | | |
+| **tasmotaplug** | *Bug Fixes* | [20109](https://github.com/openhab/openhab-addons/pull/20109) |  Fix command mapping for power channel 3 |
+| | | | |
+| **telegram** | *Enhancements* | [20765](https://github.com/openhab/openhab-addons/pull/20765) |  Persist message and callback IDs across restarts |
+| | | | |
+| **teleinfo** | *Enhancements* | [18738](https://github.com/openhab/openhab-addons/pull/18738) |  Add support for D2L wifi dongle |
+| | | | |
+| **tesla** | *Enhancements* | [20144](https://github.com/openhab/openhab-addons/pull/20144) |  Add a new "share" channel for setting navigation destinations |
+|  |  | [20737](https://github.com/openhab/openhab-addons/pull/20737) |  Add representation property information |
+|  |  | [20892](https://github.com/openhab/openhab-addons/pull/20892) |  Improve OFFLINE status description |
+| | | | |
+| **teslapowerwall** | *Bug Fixes* | [20979](https://github.com/openhab/openhab-addons/pull/20979) |  Fix for binding staying offline after 401 and other small changes |
+| | | | |
+| **teslascope** | *Enhancements* | [20461](https://github.com/openhab/openhab-addons/pull/20461) |  Support Personal Access Tokens in lieu of apikey |
+|  | *Bug Fixes* | [20045](https://github.com/openhab/openhab-addons/pull/20045) |  Fix rediscovery of existing `vehicle` Things |
+|  |  | [20557](https://github.com/openhab/openhab-addons/pull/20557) |  Improve handling of http 500/502 errors |
+|  |  | [20944](https://github.com/openhab/openhab-addons/pull/20944) |  Fix multiple bugs and stability improvements |
+| | | | |
+| **tibber** | *Enhancements* | [20699](https://github.com/openhab/openhab-addons/pull/20699) |  Introduce history values |
+| | | | |
+| **timescaledb** | *Enhancements* | [20464](https://github.com/openhab/openhab-addons/pull/20464) |  Add metadata tag support and JSONB config storage |
+|  | *Bug Fixes* | [20689](https://github.com/openhab/openhab-addons/pull/20689) |  Fix TimescaleDB JDBC URL validation |
+| | | | |
+| **tivo** | *Enhancements* | [20787](https://github.com/openhab/openhab-addons/pull/20787) |  Implement search channel |
+| | | | |
+| **transform.vat** | *Enhancements* | [20191](https://github.com/openhab/openhab-addons/pull/20191) |  Update rates |
+| | | | |
+| **tuya** | *Enhancements* | [20428](https://github.com/openhab/openhab-addons/pull/20428) |  Add missing "bitmap" DS type |
+|  |  | [20580](https://github.com/openhab/openhab-addons/pull/20580) |  Add configurable TCP port |
+|  |  | [20680](https://github.com/openhab/openhab-addons/pull/20680) |  Improve protocol 3.1 decryption detection |
+|  |  | [20760](https://github.com/openhab/openhab-addons/pull/20760) |  Improve handling of battery devices |
+|  |  | [20836](https://github.com/openhab/openhab-addons/pull/20836) |  Immediate discover after cloud login |
+|  |  | [20940](https://github.com/openhab/openhab-addons/pull/20940) |  Improve channel categories |
+|  | *Bug Fixes* | [19930](https://github.com/openhab/openhab-addons/pull/19930) |  Avoid refresh if there are no measurables |
+|  |  | [20042](https://github.com/openhab/openhab-addons/pull/20042) |  Remove extraneous toLowerCase |
+|  |  | [20617](https://github.com/openhab/openhab-addons/pull/20617) |  Fix unitHint set on non-dimension item types |
+|  |  | [20933](https://github.com/openhab/openhab-addons/pull/20933) |  Percent channels can be dimmers |
+|  |  | [20937](https://github.com/openhab/openhab-addons/pull/20937) |  Always update Channel list when initializing Things |
+|  |  | [21040](https://github.com/openhab/openhab-addons/pull/21040) |  Avoid leaking polling jobs |
+| | | | |
+| **unifi** | *Enhancements* | [20598](https://github.com/openhab/openhab-addons/pull/20598) |  Unifi family of addons |
+|  | *Bug Fixes* | [20534](https://github.com/openhab/openhab-addons/pull/20534) |  Fix for CSRF error on Unifi OS |
+| | | | |
+| **unifiprotect** | *Enhancements* | [20480](https://github.com/openhab/openhab-addons/pull/20480) |   Private API Refactor |
+|  | *Bug Fixes* | [19882](https://github.com/openhab/openhab-addons/pull/19882) |  Various fixes |
+|  |  | [19968](https://github.com/openhab/openhab-addons/pull/19968) |  Fix camera and doorbell motion events |
+|  |  | [20107](https://github.com/openhab/openhab-addons/pull/20107) |  Don't recreate RTSP streams |
+| | | | |
+| **velbus** | *Enhancements* | [19919](https://github.com/openhab/openhab-addons/pull/19919) |  New functionality & Bug fix |
+|  | *Bug Fixes* | [20151](https://github.com/openhab/openhab-addons/pull/20151) |  Fix system types in update instructions |
+| | | | |
+| **verisure** | *Bug Fixes* | [20353](https://github.com/openhab/openhab-addons/pull/20353) |  Fix `NullPointerException` for specific case in climate devices |
+| | | | |
+| **vesync** | *Bug Fixes* | [20236](https://github.com/openhab/openhab-addons/pull/20236) |  Add auth V2 support |
+| | | | |
+| **viessmann** | *Enhancements* | [20300](https://github.com/openhab/openhab-addons/pull/20300) |  refactor channel commands and add units |
+|  | *Bug Fixes* | [19942](https://github.com/openhab/openhab-addons/pull/19942) |  Fix parsing of unit milliAmpere |
+|  |  | [19970](https://github.com/openhab/openhab-addons/pull/19970) |  Fix parsing of unit KiloJoule |
+|  |  | [19973](https://github.com/openhab/openhab-addons/pull/19973) |  Fix ViessmannAccountHandler tried updating when disposed |
+|  |  | [19983](https://github.com/openhab/openhab-addons/pull/19983) |  Fix parsing of unit cubic meters per hour |
+|  |  | [20411](https://github.com/openhab/openhab-addons/pull/20411) |  Fix parsing of unit Seconds |
+| | | | |
+| **vigicrues** | *Enhancements* | [20264](https://github.com/openhab/openhab-addons/pull/20264) |  Adapt to new vigicrues api |
+| | | | |
+| **visualcrossing** | *Bug Fixes* | [19931](https://github.com/openhab/openhab-addons/pull/19931) |  `preciptype` is a list of strings not a single value |
+| | | | |
+| **volvooncall** | *Bug Fixes* | [20784](https://github.com/openhab/openhab-addons/pull/20784) |  Fix thing status text  |
+| | | | |
+| **wlanthermo** | *Bug Fixes* | [20842](https://github.com/openhab/openhab-addons/pull/20842) |  Deprecations |
+| | | | |
+| **wled** | *Bug Fixes* | [20345](https://github.com/openhab/openhab-addons/pull/20345) |  Fix discovery inbox entry matching existing things |
+|  |  | [20427](https://github.com/openhab/openhab-addons/pull/20427) |  Fix segment discovery inbox auto remove |
+| | | | |
+| **worxlandroid** | *Bug Fixes* | [20697](https://github.com/openhab/openhab-addons/pull/20697) |  Address error 405 at startup |
+| | | | |
+| **xmppclient** | *Bug Fixes* | [20220](https://github.com/openhab/openhab-addons/pull/20220) |  Fix bundle load |
+|  |  | [20524](https://github.com/openhab/openhab-addons/pull/20524) |  Fix xml parse and muc |
+| | | | |
+| **yamahamusiccast** | *Bug Fixes* | [19895](https://github.com/openhab/openhab-addons/pull/19895) |  Fix NPE/instability on UDP state update |
+| | | | |
+| **Zigbee** | *Enhancements* | [923](https://github.com/openhab/org.openhab.binding.zigbee/pull/923) | Provide serial speed options for 230k and 460k for Ember |
+|  |  | [928](https://github.com/openhab/org.openhab.binding.zigbee/pull/928) | Add network backup support to data store |
+|  |  | [935](https://github.com/openhab/org.openhab.binding.zigbee/pull/935) | Increase maximum configurable Ember power to 20dBm |
+|  | *Bug Fixes* | [929](https://github.com/openhab/org.openhab.binding.zigbee/pull/929) | Update On/Off Cluster configuration definition |
+| | | | |
+| **ZWave** | *Enhancements* | [2010](https://github.com/openhab/org.openhab.binding.zwave/pull/2010) | Add reactive power and energy channel types |
+|  |  | [2012](https://github.com/openhab/org.openhab.binding.zwave/pull/2012) | Add support for Z-Wave Meter Command Class v4+ scale 8 |
+|  |  | [2015](https://github.com/openhab/org.openhab.binding.zwave/pull/2015) | Migrate controller & device node actions from config actions to Thing actions |
+|  |  | [2020](https://github.com/openhab/org.openhab.binding.zwave/pull/2020) | Refactor ZWave node actions to return status messages |
+|  |  | [2021](https://github.com/openhab/org.openhab.binding.zwave/pull/2021) | Add device actions; replace failed node and ping node |
+|  |  | [2022](https://github.com/openhab/org.openhab.binding.zwave/pull/2022) | Add Refresh Channel Thing Action |
+|  | *Bug Fixes* | [2016](https://github.com/openhab/org.openhab.binding.zwave/pull/2016) | Correct the device Action IsFailedNode |
+| | | | |
+| **zwavejs** | *Bug Fixes* | [19934](https://github.com/openhab/openhab-addons/pull/19934) |  Keep properties up-to-date (especially lastSeen) |
+|  |  | [20402](https://github.com/openhab/openhab-addons/pull/20402) |  Fix connection recovery |
+
 
 <a name="upgrade-process">
 
