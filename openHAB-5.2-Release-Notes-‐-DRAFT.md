@@ -67,7 +67,6 @@ The following improvements were made to the core and the distro:
 |  | [5069](https://github.com/openhab/openhab-core/pull/5069) | Make RuleManager.runNow() run in the dedicated rule thread |
 |  | [5101](https://github.com/openhab/openhab-core/pull/5101) |   use Instant instead of ZonedDateTime in Riemann sum methods |
 |  | [5116](https://github.com/openhab/openhab-core/pull/5116) | Add support for RegEx expressions in event WebSocket topic filter |
-|  | [5195](https://github.com/openhab/openhab-core/pull/5195) | Upgrade Karaf to 4.4.9 |
 |  | [5203](https://github.com/openhab/openhab-core/pull/5203) | Enhancements and corrections in openapi spec |
 |  | [5217](https://github.com/openhab/openhab-core/pull/5217) | Persistence health check for configuration from multiple providers |
 |  | [5231](https://github.com/openhab/openhab-core/pull/5231) |  Support conditions related to the ThingStatus |
@@ -697,7 +696,8 @@ The following improvements were made to the core and the distro:
 | **hueemulation** | *Enhancements* | [19922](https://github.com/openhab/openhab-addons/pull/19922) |  Add support for semantic model |
 |  |  | [19948](https://github.com/openhab/openhab-addons/pull/19948) |  Upgrade JUPnP to 3.0.4 |
 |  |  | [20930](https://github.com/openhab/openhab-addons/pull/20930) |  Map semantic equipment tags to archetypes |
-|  | *Bug Fixes* | [20917](https://github.com/openhab/openhab-addons/pull/20917) |  Preserve brightness precision for low dimming levels |
+|  | *Bug Fixes* | [20075](https://github.com/openhab/openhab-addons/pull/20075) | Fix group creation/deletion |
+|  |  | [20917](https://github.com/openhab/openhab-addons/pull/20917) |  Preserve brightness precision for low dimming levels |
 | | | | |
 | **huesync** | *Bug Fixes* | [20512](https://github.com/openhab/openhab-addons/pull/20512) |  Scheduled runnable ended with an exception |
 | | | | |
@@ -796,13 +796,11 @@ The following improvements were made to the core and the distro:
 | **mikrotik** | *Enhancements* | [20507](https://github.com/openhab/openhab-addons/pull/20507) |  Add PoE support |
 |  |  | [20661](https://github.com/openhab/openhab-addons/pull/20661) |  More interface support and ability to disable interfaces. |
 | | | | |
-| **misc** | *Enhancements* | [19818](https://github.com/openhab/openhab-addons/pull/19818) | Upgrade Karaf to 4.4.9 |
-|  |  | [20174](https://github.com/openhab/openhab-addons/pull/20174) | Add semantic tags for prices |
+| **misc** | *Enhancements* | [20174](https://github.com/openhab/openhab-addons/pull/20174) | Add semantic tags for prices |
 |  |  | [20200](https://github.com/openhab/openhab-addons/pull/20200) | getItemInfo enhancement |
 |  |  | [20294](https://github.com/openhab/openhab-addons/pull/20294) | Add `mac-address` context for configuration parameters |
 |  |  | [20323](https://github.com/openhab/openhab-addons/pull/20323) | Change deprecated `required` element to attribute |
-|  | *Bug Fixes* | [20075](https://github.com/openhab/openhab-addons/pull/20075) | [hueemulation Fix group creation/deletion |
-|  |  | [20217](https://github.com/openhab/openhab-addons/pull/20217) | Allow sub-bindings to be found in UI Add-on Store |
+|  | *Bug Fixes* | [20217](https://github.com/openhab/openhab-addons/pull/20217) | Allow sub-bindings to be found in UI Add-on Store |
 |  |  | [20554](https://github.com/openhab/openhab-addons/pull/20554) | Prevent duplicate event listeners |
 | | | | |
 | **modbus.lambda** | *Enhancements* | [19835](https://github.com/openhab/openhab-addons/pull/19835) |  Add handling DWord-Swapping for VdaE and VdAQ |
