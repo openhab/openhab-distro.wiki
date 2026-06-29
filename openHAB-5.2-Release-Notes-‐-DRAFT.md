@@ -38,7 +38,7 @@ The following add-ons are newly introduced:
 | [**Google Gemini**](https://www.openhab.org/addons/bindings/gemini/) | Binding | [#20922](https://github.com/openhab/openhab-addons/pull/20922) |
 | [**Home Connect Direct**](https://www.openhab.org/addons/bindings/homeconnectdirect/) | Binding | [#20653](https://github.com/openhab/openhab-addons/pull/20653) |
 | [**LinkPlay**](https://www.openhab.org/addons/bindings/linkplay/) | Binding | [#19554](https://github.com/openhab/openhab-addons/pull/19554) |
-| [**mcp**](https://www.openhab.org/addons/ios/mcp/) | Io | [#20636](https://github.com/openhab/openhab-addons/pull/20636) |
+| [**mcp**](https://www.openhab.org/addons/ios/mcp/) | IO | [#20636](https://github.com/openhab/openhab-addons/pull/20636) |
 | [**Ntfy**](https://www.openhab.org/addons/bindings/ntfy/) | Binding | [#20560](https://github.com/openhab/openhab-addons/pull/20560) |
 | [**Pirate Weather**](https://www.openhab.org/addons/bindings/pirateweather/) | Binding | [#18877](https://github.com/openhab/openhab-addons/pull/18877) |
 | [**RemehaHeating**](https://www.openhab.org/addons/bindings/remehaheating/) | Binding | [#19494](https://github.com/openhab/openhab-addons/pull/19494) |
@@ -47,7 +47,7 @@ The following add-ons are newly introduced:
 | [**Twilio**](https://www.openhab.org/addons/bindings/twilio/) | Binding | [#20487](https://github.com/openhab/openhab-addons/pull/20487) |
 | [**unifiaccess**](https://www.openhab.org/addons/bindings/unifiaccess/) | Binding | [#19412](https://github.com/openhab/openhab-addons/pull/19412) |
 | [**WorxLandroid**](https://www.openhab.org/addons/bindings/Worxlandroid/) | Binding | [#16893](https://github.com/openhab/openhab-addons/pull/16893) |
-| [**yamlcomposer**](https://www.openhab.org/addons/ios/yamlcomposer/) | Io | [#20305](https://github.com/openhab/openhab-addons/pull/20305) |
+| [**yamlcomposer**](https://www.openhab.org/addons/ios/yamlcomposer/) | IO | [#20305](https://github.com/openhab/openhab-addons/pull/20305) |
 
 
 <a name="core-runtime"></a>
