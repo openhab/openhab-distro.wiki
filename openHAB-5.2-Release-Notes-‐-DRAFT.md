@@ -474,6 +474,7 @@ The following improvements were made to the core and the distro:
 |  |  | [4313](https://github.com/openhab/openhab-webui/pull/4313) | Setup wizard: Fix persistence strategy selection showing invalid translations |
 |  |  | [4314](https://github.com/openhab/openhab-webui/pull/4314) | oh-nav-content: Fallback to localised backLink label |
 |  |  | [4316](https://github.com/openhab/openhab-webui/pull/4316) | Add-ons store: Fix sections tab bar not displaying current tab |
+|  |  | [4320](https://github.com/openhab/openhab-webui/pull/4320) | useWidgetAction: Fix actionConfirmation config obj regression |
 |  |  | [4322](https://github.com/openhab/openhab-webui/pull/4322) | Fix oh-context variables no longer defined or scoped |
 
 <a name="addons"></a>
