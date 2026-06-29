@@ -340,6 +340,7 @@ The following improvements were made to the core and the distro:
 |  |  | [4281](https://github.com/openhab/openhab-webui/pull/4281) | Add permission config to voiceSystem metadata editor |
 |  |  | [4282](https://github.com/openhab/openhab-webui/pull/4282) | Regenerate REST API client |
 |  |  | [4317](https://github.com/openhab/openhab-webui/pull/4317) | Chat page: Show a splash screen if no LLM-based HLI is available |
+|  |  | [4321](https://github.com/openhab/openhab-webui/pull/4321) | Setup wizard: Improve button labels & fill on intro page |
 |  | *Bug Fixes* | [3626](https://github.com/openhab/openhab-webui/pull/3626) | Set options on cronstrue to treat 1 as sunday |
 |  |  | [3627](https://github.com/openhab/openhab-webui/pull/3627) | Charts: Fix oh-time-axis doesn't adjust begin/end for series with offset |
 |  |  | [3642](https://github.com/openhab/openhab-webui/pull/3642) | Fix groups not saved when adding points or equipment to model |
