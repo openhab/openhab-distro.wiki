@@ -218,6 +218,7 @@ The following improvements were made to the core and the distro:
 |  | [5670](https://github.com/openhab/openhab-core/pull/5670) | ScriptTransformationService: Cleanup `ScriptEngine`s on corresponding `ScriptEngineFactory` removal |
 |  | [5672](https://github.com/openhab/openhab-core/pull/5672) |  AbstractScriptModuleHandler: Handle ScriptEngineFactory lifecycle |
 |  | [5677](https://github.com/openhab/openhab-core/pull/5677) | Use alternative method to get `userdata` folder |
+|  | [5687](https://github.com/openhab/openhab-core/pull/5687) | Log WebSocket: Require ADMIN role |
 |  | [1861](https://github.com/openhab/openhab-distro/pull/1861) | Backup script: Exclude heap dumps, crash dumps & voice add-on userdata directories |
 |  | [1884](https://github.com/openhab/openhab-distro/pull/1884) | gzip compress assets and images |
 |  | [1895](https://github.com/openhab/openhab-distro/pull/1895) | Backup script: Fix exclusions not working & Include Piper/Vosk/Whisper dirs in full backup |
