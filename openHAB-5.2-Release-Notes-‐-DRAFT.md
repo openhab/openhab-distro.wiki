@@ -624,6 +624,8 @@ The following improvements were made to the core and the distro:
 |  | *Bug Fixes* | [20942](https://github.com/openhab/openhab-addons/pull/20942) |  Fix dynamically created channels disappearing |
 |  |  | [21000](https://github.com/openhab/openhab-addons/pull/21000) |  Fix false low battery for voltage sensors on HTTP API |
 | | | | |
+| **freeathome** | *Bug Fixes* | [21065](https://github.com/openhab/openhab-addons/pull/21065) |  Fix periodic WebSocket disconnect in ping keep-alive mode |
+| | | | |
 | **freeboxos** | *Bug Fixes* | [20280](https://github.com/openhab/openhab-addons/pull/20280) |  Review WebSocketManager to avoid IllegalStateException |
 |  |  | [20611](https://github.com/openhab/openhab-addons/pull/20611) |  Mark unknown freeplug mac as OFFLINE |
 | | | | |
@@ -779,6 +781,7 @@ The following improvements were made to the core and the distro:
 |  |  | [20904](https://github.com/openhab/openhab-addons/pull/20904) |  Fix very slow things initialization (Thread devices) |
 |  |  | [20905](https://github.com/openhab/openhab-addons/pull/20905) |  Fix Thread device commissioning regressions (matter.js 0.17) |
 |  |  | [20907](https://github.com/openhab/openhab-addons/pull/20907) |  Fix zombie matter.js Node process on restart |
+|  |  | [21076](https://github.com/openhab/openhab-addons/pull/21076) |  Fix crash for some Thread devices |
 | | | | |
 | **melcloud** | *Enhancements* | [18850](https://github.com/openhab/openhab-addons/pull/18850) |  More data from the cloud |
 | | | | |
