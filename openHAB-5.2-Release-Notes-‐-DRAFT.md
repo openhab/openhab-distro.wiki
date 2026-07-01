@@ -727,7 +727,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **ipp** | *Bug Fixes* | [19915](https://github.com/openhab/openhab-addons/pull/19915) |  Prevent `NullPointerException` if printer UUID is missing |
 | | | | |
-| **jablotron** | *Bug Fixes* | [20256](https://github.com/openhab/openhab-addons/pull/20256) |  fix parsing blank event date |
+| **jablotron** | *Bug Fixes* | [20256](https://github.com/openhab/openhab-addons/pull/20256) |  Fix parsing blank event date |
 | | | | |
 | **jdbc** | *Enhancements* | [19925](https://github.com/openhab/openhab-addons/pull/19925) |  Upgrade MySQL Connector/J to 9.5.0 |
 |  |  | [20722](https://github.com/openhab/openhab-addons/pull/20722) |  Upgrade dependencies |
