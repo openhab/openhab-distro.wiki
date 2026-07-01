@@ -538,10 +538,10 @@ The following improvements were made to the core and the distro:
 |  |  | [20929](https://github.com/openhab/openhab-addons/pull/20929) |  Add State Delay profile |
 | | | | |
 | **bluetooth** | *Enhancements* | [20880](https://github.com/openhab/openhab-addons/pull/20880) |  Support custom GATT specifications via a configurable folder |
-|  |  | [20882](https://github.com/openhab/openhab-addons/pull/20882) |  Fix BlueZ GATT service discovery for slow/reconnecting devices |
 | | | | |
 | **bluetooth.bluez** | *Enhancements* | [20926](https://github.com/openhab/openhab-addons/pull/20926) |  Bump bluez-dbus-osgi to 0.3.5 |
 |  | *Bug Fixes* | [20434](https://github.com/openhab/openhab-addons/pull/20434) |  Fix exception when stopping Thing |
+|  |  | [20882](https://github.com/openhab/openhab-addons/pull/20882) |  Fix BlueZ GATT service discovery for slow/reconnecting devices |
 |  |  | [20903](https://github.com/openhab/openhab-addons/pull/20903) |  Recover BlueZ devices after object removal |
 | | | | |
 | **boschshc** | *Enhancements* | [19956](https://github.com/openhab/openhab-addons/pull/19956) |  Support Door/Window Contact II [+M] |
