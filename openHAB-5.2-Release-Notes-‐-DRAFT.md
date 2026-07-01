@@ -585,7 +585,7 @@ The following improvements were made to the core and the distro:
 | **ecovacs** | *Enhancements* | [20016](https://github.com/openhab/openhab-addons/pull/20016) |  Catch more exceptions when parsing vacuum data |
 |  | *Bug Fixes* | [20017](https://github.com/openhab/openhab-addons/pull/20017) |  Fix device definition for T50 PRO OMNI |
 | | | | |
-| **ecowatt** | *Enhancements* | [20282](https://github.com/openhab/openhab-addons/pull/20282) |  Handle Http error 500 more gracefully. |
+| **ecowatt** | *Enhancements* | [20282](https://github.com/openhab/openhab-addons/pull/20282) |  Handle HTTP error 500 more gracefully |
 | | | | |
 | **electroluxappliance** | *Bug Fixes* | [20452](https://github.com/openhab/openhab-addons/pull/20452) |  Fix sendCommand() rejecting HTTP 202 Accepted responses |
 |  |  | [20453](https://github.com/openhab/openhab-addons/pull/20453) |  Fix commands reverting immediately due to premature state refresh |
