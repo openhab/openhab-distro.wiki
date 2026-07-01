@@ -1032,7 +1032,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **vesync** | *Bug Fixes* | [20236](https://github.com/openhab/openhab-addons/pull/20236) |  Add auth V2 support |
 | | | | |
-| **viessmann** | *Enhancements* | [20300](https://github.com/openhab/openhab-addons/pull/20300) |  refactor channel commands and add units |
+| **viessmann** | *Enhancements* | [20300](https://github.com/openhab/openhab-addons/pull/20300) |  Refactor channel commands and add units |
 |  | *Bug Fixes* | [19942](https://github.com/openhab/openhab-addons/pull/19942) |  Fix parsing of unit milliAmpere |
 |  |  | [19970](https://github.com/openhab/openhab-addons/pull/19970) |  Fix parsing of unit KiloJoule |
 |  |  | [19973](https://github.com/openhab/openhab-addons/pull/19973) |  Fix ViessmannAccountHandler tried updating when disposed |
