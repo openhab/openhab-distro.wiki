@@ -691,7 +691,7 @@ The following improvements were made to the core and the distro:
 | | | | |
 | **homewizard** | *Enhancements* | [19967](https://github.com/openhab/openhab-addons/pull/19967) |  Add support for the system API |
 | | | | |
-| **hue** | *Enhancements* | [19838](https://github.com/openhab/openhab-addons/pull/19838) |  Support new bridge v3 features |
+| **hue** | *Enhancements* | [19838](https://github.com/openhab/openhab-addons/pull/19838) |  Support new Bridge Pro features |
 |  |  | [20380](https://github.com/openhab/openhab-addons/pull/20380) |  Support API  v2 motion and light sensor groups |
 |  |  | [20400](https://github.com/openhab/openhab-addons/pull/20400) |  Fix bridge certificate handling |
 |  |  | [20456](https://github.com/openhab/openhab-addons/pull/20456) |  Support Zigbee Green Power connectivity state |
