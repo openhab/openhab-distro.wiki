@@ -771,7 +771,7 @@ The following improvements were made to the core and the distro:
 |  |  | [20070](https://github.com/openhab/openhab-addons/pull/20070) |  matter.js V0.16, Matter 1.4.2, OTA Update support |
 |  |  | [20257](https://github.com/openhab/openhab-addons/pull/20257) |  Remove most polling |
 |  |  | [20816](https://github.com/openhab/openhab-addons/pull/20816) |  matter.js 0.17 and various fixes |
-|  |  | [20996](https://github.com/openhab/openhab-addons/pull/20996) |  Upgrade matter.js to 0.17.3 |
+|  |  | [20996](https://github.com/openhab/openhab-addons/pull/21088) |  Upgrade matter.js to 0.17.4 |
 |  | *Bug Fixes* | [20096](https://github.com/openhab/openhab-addons/pull/20096) |  Map JS undefined to Java Null |
 |  |  | [20229](https://github.com/openhab/openhab-addons/pull/20229) |  Add missing Diagnostic Clusters |
 |  |  | [20291](https://github.com/openhab/openhab-addons/pull/20291) |  Fix roller shutter percentage conversion |
